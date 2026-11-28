@@ -23,10 +23,15 @@ public class TornPaperOfMagicSpellbook : ItemAbility
     {
         if (!target.GetComponent<DamageReceiver>()) return;
 
-        damageInfo.DamageAmount = _damageAmount;
-        damageInfo.DamageType = DamageType.Fire;
+        DamageInfo tpomsDamageInfo = new DamageInfo
+        {
+            DamageAmount = _damageAmount,
+            DamageType = DamageType.Fire,
+            DamageDirection = damageInfo.DamageDirection,
+            DamageSource = damageInfo.DamageSource
+        };
         
-        target.GetComponent<DamageReceiver>().TakeDamageOverTime(damageInfo, _time);
+        target.GetComponent<DamageReceiver>().TakeDamageOverTime(tpomsDamageInfo, _time);
         ReportActivated();
     }
 }
