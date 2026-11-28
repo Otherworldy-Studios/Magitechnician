@@ -77,6 +77,7 @@ public class GameManager : MGR<GameManager>
     /// <summary>Fires when a scene's player registers, with its PlayerRoot.</summary>
     public event Action<PlayerRoot> OnPlayerRegistered;
     public event Action<Room> OnRoomEntered;
+    public event Action OnRoomClear;
 
     /// <summary>Time.time when the current run started.</summary>
     public float StartTime { get; private set; }
@@ -462,13 +463,14 @@ public class GameManager : MGR<GameManager>
         _rewardPool.ResetObtained();
         ClearPendingRewards();
 
+        RunStats.Begin(_player.GetComponent<PlayerRoot>(), _waveManager);
+        
         // EnterRoom calls ChangeRoom and fires the room's OnRoomEntered.
         Room startRoom = _generator.StartRoom;
         startRoom.EnterRoom();
 
         // UIManager.Instance.ShowLoading(false);   // Turn on when the loading screen exists.
         ChangeState(GameState.Playing);
-        RunStats.Begin(_player.GetComponent<PlayerRoot>(), _waveManager);
         StartTime = Time.time;
         OnRunStarted?.Invoke();
     }
@@ -492,6 +494,8 @@ public class GameManager : MGR<GameManager>
             UIManager.Instance.HandleRewards(rewards);
             return;
         }
+        
+        OnRoomClear?.Invoke();
 
         _pendingRewards = rewards;
     }
