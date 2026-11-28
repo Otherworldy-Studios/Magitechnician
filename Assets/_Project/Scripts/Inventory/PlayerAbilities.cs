@@ -155,18 +155,6 @@ public class PlayerAbilities : MonoBehaviour
     /// <summary>
     /// Adds the selected test item's ability for the specified duration.
     /// </summary>
-    [Button("Add Test Charm")]
-    [EnableIf("@UnityEngine.Application.isPlaying")]
-    private void AddTestCharm()
-    {
-        if (!_testCharm) return;
-
-        Add(_testCharm, _testDuration);
-    }
-    
-    /// <summary>
-    /// Adds the selected test item's ability for the specified duration.
-    /// </summary>
     [Button("Add Test Consumable")]
     [EnableIf("@UnityEngine.Application.isPlaying")]
     private void AddTestConsumable()
@@ -174,6 +162,18 @@ public class PlayerAbilities : MonoBehaviour
         if (!_testConsumable) return;
 
         Add(_testConsumable, _testDuration);
+    }
+    
+    /// <summary>
+    /// Adds the selected test item's ability for the specified duration.
+    /// </summary>
+    [Button("Add Test Charm")]
+    [EnableIf("@UnityEngine.Application.isPlaying")]
+    private void AddTestCharm()
+    {
+        if (!_testCharm) return;
+
+        Add(_testCharm, _testDuration);
     }
 
     /// <summary>
