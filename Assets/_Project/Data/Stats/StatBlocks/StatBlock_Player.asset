@@ -37,3 +37,7 @@ MonoBehaviour:
     _baseValue: 0.8
   - _stat: {fileID: 11400000, guid: 966e8bb65ed5dda41a44a39f4ff9d278, type: 2}
     _baseValue: 10
+  - _stat: {fileID: 11400000, guid: 07fa7dcfeeca86d419c66d99d41d3db8, type: 2}
+    _baseValue: 1
+  - _stat: {fileID: 11400000, guid: 24ed61b27ec3d7c42b31bf35b6f1f3d2, type: 2}
+    _baseValue: 1

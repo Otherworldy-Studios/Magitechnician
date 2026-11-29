@@ -35,6 +35,8 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private Stats _playerStats;
     [Tooltip("Which stat in Player Stats is the move speed.")]
     [SerializeField] private StatDefinition _moveSpeedStat;
+    [SerializeField] private StatDefinition _jumpHeightStat;
+    [SerializeField] private StatDefinition _fallGravityStat;
 
     private CharacterController _controller;
     private Vector2 _moveInput;          // This frame's Move input.
@@ -71,6 +73,9 @@ public class PlayerMovement : MonoBehaviour
 
     /// <summary>The move speed stat from the player's Stats, or the settings' LocomotionSpeed if the stat isn't set.</summary>
     public float MoveSpeed => ReadStat(_moveSpeedStat, _settings.LocomotionSpeed);
+    
+    public float JumpHeightMultiplier => ReadStat(_jumpHeightStat, 1f);
+    public float FallGravityMultiplier => ReadStat(_fallGravityStat, 1f);
 
     /// <summary>Hands over the player's Stats, unless one is already assigned. PlayerRoot calls this in Awake.</summary>
     public void SetStats(Stats playerStats)
@@ -193,6 +198,10 @@ public class PlayerMovement : MonoBehaviour
         {
             gravity *= _settings.MinJumpHeight / _settings.MaxJumpHeight;
         }
+        else if (!_controller.isGrounded && _velocity.y <= 0f)
+        {
+            gravity *= FallGravityMultiplier;
+        }
 
         _velocity.y += gravity * Time.deltaTime;
     }
@@ -262,7 +271,7 @@ public class PlayerMovement : MonoBehaviour
         _coyoteTimeTimer = 0f;
 
         OnJumped?.Invoke();
-        _velocity.y = Mathf.Sqrt(_settings.MinJumpHeight * -2f * _settings.Gravity);
+        _velocity.y = Mathf.Sqrt(_settings.MinJumpHeight * JumpHeightMultiplier * -2f * _settings.Gravity);
     }
 
     /// <summary>Refreshes coyote time while grounded, and counts down the jump buffer.</summary>
