@@ -17,6 +17,11 @@ MonoBehaviour:
   _description: 
   _icon: {fileID: 0}
   _rarity: 0
-  _modifiers: []
+  _modifiers:
+  - _stat: {fileID: 11400000, guid: 966e8bb65ed5dda41a44a39f4ff9d278, type: 2}
+    _operation: 0
+    _value: 0
+    _duration: 0
+    _permanent: 0
   _abilityPrefab: {fileID: 0}
   _damageType: 0
