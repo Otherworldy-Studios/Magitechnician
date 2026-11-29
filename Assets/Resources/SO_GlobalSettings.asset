@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GlobalSettings
   _rarityColors:
     _common: {r: 1, g: 1, b: 1, a: 1}
-    _uncommon: {r: 0.023534894, g: 1, b: 0, a: 1}
-    _rare: {r: 0, g: 1, b: 0.86376, a: 0}
-    _epic: {r: 0.575233, g: 0, b: 1, a: 0}
+    _uncommon: {r: 0.21176472, g: 0.42352945, b: 0.23529413, a: 1}
+    _rare: {r: 0.19215688, g: 0.38431376, b: 0.49411768, a: 1}
+    _epic: {r: 0.43921572, g: 0.26666668, b: 0.46274513, a: 1}
   totalCharms: 0
