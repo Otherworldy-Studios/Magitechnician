@@ -29,6 +29,7 @@ public class CharmScreen : UIScreen
     [Header("Text")]
     [Tooltip("How many charm slots are used, for example \"Slots: 2/3\".")]
     [SerializeField] private TMP_Text _slotsText;
+    [SerializeField] private TMP_Text _collectedText;
     [Tooltip("Why the last equip didn't work.")]
     [SerializeField] private TMP_Text _messageText;
     
@@ -72,8 +73,9 @@ public class CharmScreen : UIScreen
         else
         {
             _inventory.OnInventoryChanged += Refresh;
+            _collectedText.text = _inventory.OwnedCharms.Count.ToString() + " Collected";
         }
-
+       
         SetMessage("");
         Refresh();
     }
@@ -106,7 +108,7 @@ public class CharmScreen : UIScreen
                 }
             }
         }
-
+        _collectedText.text = owned.Count.ToString() + " Collected";
         FillGrid(_ownedGrid, _ownedSlots, owned);
         FillGrid(_equippedGrid, _equippedSlots, equipped);
 
@@ -264,7 +266,7 @@ public class CharmScreen : UIScreen
 
         if (_errorFeedback != null)
         {
-            _errorFeedback.PlayFeedbacks();
+            _errorFeedback?.PlayFeedbacks();
         }
     }
 }

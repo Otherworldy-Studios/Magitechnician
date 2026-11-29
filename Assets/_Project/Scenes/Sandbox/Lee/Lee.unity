@@ -480,25 +480,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 3728353355518272773, guid: e6909122899989a4fb12e9948d66f070, type: 3}
-      propertyPath: m_Value
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 4329375822443827515, guid: e6909122899989a4fb12e9948d66f070, type: 3}
       propertyPath: m_Name
       value: Managers
       objectReference: {fileID: 0}
-    - target: {fileID: 6821018950494958101, guid: e6909122899989a4fb12e9948d66f070, type: 3}
+    - target: {fileID: 6872860690914892127, guid: e6909122899989a4fb12e9948d66f070, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 6821018950494958101, guid: e6909122899989a4fb12e9948d66f070, type: 3}
+    - target: {fileID: 6872860690914892127, guid: e6909122899989a4fb12e9948d66f070, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 6821018950494958101, guid: e6909122899989a4fb12e9948d66f070, type: 3}
-      propertyPath: m_AnchorMin.y
-      value: 0
+    - target: {fileID: 7565150256263149051, guid: e6909122899989a4fb12e9948d66f070, type: 3}
+      propertyPath: _charmScreen
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 7565150256263149051, guid: e6909122899989a4fb12e9948d66f070, type: 3}
+      propertyPath: '_screenList.Array.data[7]'
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 8374480624223953854, guid: e6909122899989a4fb12e9948d66f070, type: 3}
       propertyPath: m_LocalPosition.x
@@ -539,10 +539,6 @@ PrefabInstance:
     - target: {fileID: 8374480624223953854, guid: e6909122899989a4fb12e9948d66f070, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8494510099490517288, guid: e6909122899989a4fb12e9948d66f070, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: 0.000061035156
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

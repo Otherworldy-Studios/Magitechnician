@@ -25,7 +25,7 @@ public class ItemSlotUI : MonoBehaviour, IPointerClickHandler
     [SerializeField] private MMF_Player _selectionFeedback;
     [SerializeField] private TMP_Text _rarity;
     [SerializeField] private TMP_Text _name;
-
+    [SerializeField] bool shopSlot;
     private IInventoryItem _item;
     private Color _emptyBorderColor; // The border color set in the prefab, used when empty.
     private Color _emptyNameColor; // The border color set in the prefab, used when empty.
@@ -118,18 +118,19 @@ public class ItemSlotUI : MonoBehaviour, IPointerClickHandler
                 _rarity.text = item != null ? item.Rarity.ToString() + " • " + part.PartType.ToString() : "";
                 _rarity.color = _rarityBorder.color;
             }
-            else if(item.Category == ItemCategory.Consumable)
+            else if (item.Category == ItemCategory.Charm && shopSlot)
+            {
+                
+                Charm ch = item as Charm;
+                _rarity.text = item != null ? ch.Price.ToString() : string.Empty;
+                _rarity.color = _crystalColor;
+                
+            }
+            else
             {
                 _rarity.text = item != null ? item.Rarity.ToString() : "";
                 _rarity.color = _rarityBorder.color;
             }
-            else
-            {
-                Charm ch = item as Charm;
-                _rarity.text = item != null ? ch.Price.ToString() : string.Empty;
-                _rarity.color = _crystalColor;
-            }
-
         }
 
         if(_name != null)

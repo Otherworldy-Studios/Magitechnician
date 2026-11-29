@@ -441,7 +441,7 @@ GameObject:
   - component: {fileID: 1772928404683974341}
   - component: {fileID: 7535927679118227398}
   m_Layer: 0
-  m_Name: UpdatedItemSlot 1
+  m_Name: ShopSlot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -524,6 +524,7 @@ MonoBehaviour:
   _selectionFeedback: {fileID: 0}
   _rarity: {fileID: 5220131127834481520}
   _name: {fileID: 176713445648871048}
+  shopSlot: 1
   _crystalColor: {r: 0.3921569, g: 0.7137255, b: 0.6745098, a: 1}
 --- !u!1 &8434521123060508432
 GameObject:
