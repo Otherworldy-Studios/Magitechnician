@@ -169,15 +169,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.02249
+      value: 1.633
       objectReference: {fileID: 0}
     - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.80272
+      value: 0.62600005
       objectReference: {fileID: 0}
     - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.2988099
+      value: -0.73800015
+      objectReference: {fileID: 0}
+    - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7357744756683246077, guid: f7529fa31f785364580e94043da7fd01, type: 3}
       propertyPath: m_Name
@@ -220,6 +236,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a5c3a7d8baf948698b8958310e356c73, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.LevelGenerator.LevelGenerator
+  _shouldPersist: 0
+  _navMeshSurface: {fileID: 0}
   _roomGridWidth: 9
   _roomGridHeight: 5
   _minCombatRooms: 4
@@ -228,6 +246,7 @@ MonoBehaviour:
   _generateSeed: 1
   _baseGenerationChance: 100
   _generationChanceDelta: -10
+  _roomGap: 5
   _startRooms:
   - _room: {fileID: 3258258008276050672, guid: 7d52a0f428bdfab4e925b4ee99841a98, type: 3}
     _weight: 1
@@ -241,6 +260,7 @@ MonoBehaviour:
   _generatedCombatRooms: []
   _endRoom: {fileID: 0}
   _generationChance: 0
+  GenerationComplete: 0
 --- !u!65 &1078091718
 BoxCollider:
   m_ObjectHideFlags: 0
