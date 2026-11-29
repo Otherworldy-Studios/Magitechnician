@@ -73,7 +73,7 @@ public class CharmScreen : UIScreen
         else
         {
             _inventory.OnInventoryChanged += Refresh;
-            _collectedText.text = _inventory.OwnedCharms.Count.ToString() + " Collected";
+            _collectedText.text = (_inventory.OwnedCharms.Count + _inventory.EquippedCharms.Count).ToString() + " Collected";
         }
        
         SetMessage("");
@@ -108,7 +108,7 @@ public class CharmScreen : UIScreen
                 }
             }
         }
-        _collectedText.text = owned.Count.ToString() + " Collected";
+        _collectedText.text = (owned.Count + equipped.Count).ToString() + " Collected";
         FillGrid(_ownedGrid, _ownedSlots, owned);
         FillGrid(_equippedGrid, _equippedSlots, equipped);
 
