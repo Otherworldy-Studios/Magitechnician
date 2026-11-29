@@ -53,14 +53,14 @@ public class DeathScreen : UIScreen
         _totalScoreText.text = $"Total Score: {score}";
         if (stats.RoomTimes.Count == 0)
         {
-            _statsText.text = "Room Times: N/A";
+           // _statsText.text = "Room Times: N/A";
         }
         else
         {
-            string roomTimes = string.Join(", ",
-                stats.RoomTimes.Select(time => $"{time:F1}s"));
-
-            _statsText.text = $"Room Times: {roomTimes}";
+           // string roomTimes = string.Join(", ",
+              //  stats.RoomTimes.Select(time => $"{time:F1}s"));
+            //
+           // _statsText.text = $"Room Times: {roomTimes}";
         }
         
         _finalRankImage.sprite = GetRankSprite(score);

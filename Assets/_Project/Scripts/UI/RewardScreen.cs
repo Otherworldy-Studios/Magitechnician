@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-using MoreMountains.Feedbacks;
 
 /// <summary>
 /// The screen for picking one of the gun parts a cleared room rolled. UIManager.HandleRewards opens it and calls
@@ -24,8 +23,7 @@ public class RewardScreen : UIScreen
     [SerializeField] private TMP_Text _errorText;
 
     [SerializeField] private GunStatsPanel _gunStatsPanel;
-    
-    [SerializeField] private MMF_Player _errorFeedback;
+    [SerializeField] private CurrentGunPanel _currentGunPanel;
 
     private const string NoSelectionMessage = "Pick a part first.";
 
@@ -58,7 +56,9 @@ public class RewardScreen : UIScreen
         _equipFailed = false;
         HideError();
 
-        if (_gunStatsPanel != null) _gunStatsPanel.Show(FindPlayerGun());
+        Gun gun = FindPlayerGun();
+        if (_gunStatsPanel != null) _gunStatsPanel.Show(gun);
+        if (_currentGunPanel != null) _currentGunPanel.Show(gun);
 
         for (int i = 0; i < _itemSlots.Length; i++)
         {
@@ -88,6 +88,7 @@ public class RewardScreen : UIScreen
         HideError();
 
         if (_gunStatsPanel != null) _gunStatsPanel.Preview(null);
+        if (_currentGunPanel != null) _currentGunPanel.Highlight(null);
     }
 
     /// <summary>
@@ -101,6 +102,7 @@ public class RewardScreen : UIScreen
         HideError();
 
         if (_gunStatsPanel != null) _gunStatsPanel.Preview(_rewards[index].Item);
+        if (_currentGunPanel != null) _currentGunPanel.Highlight(_rewards[index].Item);
     }
 
     private void OnResume()
@@ -126,7 +128,6 @@ public class RewardScreen : UIScreen
             return;
         }
 
-        SoundController.Instance.PlayUI("UI Confirm");
         Close();
     }
 
@@ -150,6 +151,7 @@ public class RewardScreen : UIScreen
         HideError();
 
         if (_gunStatsPanel != null) _gunStatsPanel.Hide();
+        if (_currentGunPanel != null) _currentGunPanel.Hide();
 
         UIManager.Instance.ResumeButtonPressed();
     }
@@ -160,13 +162,6 @@ public class RewardScreen : UIScreen
 
         _errorText.text = message;
         _errorText.gameObject.SetActive(true);
-        
-        SoundController.Instance.PlayUI("UI Error");
-
-        if (_errorFeedback != null)
-        {
-            _errorFeedback.PlayFeedbacks();
-        }
     }
 
     private void HideError()
