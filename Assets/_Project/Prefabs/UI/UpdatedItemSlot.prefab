@@ -524,6 +524,7 @@ MonoBehaviour:
   _selectionFeedback: {fileID: 0}
   _rarity: {fileID: 5220131127834481520}
   _name: {fileID: 176713445648871048}
+  _crystalColor: {r: 0.3921569, g: 0.7137255, b: 0.6745098, a: 1}
 --- !u!1 &8434521123060508432
 GameObject:
   m_ObjectHideFlags: 0

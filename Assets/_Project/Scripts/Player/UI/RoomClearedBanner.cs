@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class RoomClearedBanner : MonoBehaviour
 {
-    void Start()
+    void OnEnable()
     {
         SoundController.Instance.PlaySFX("Gun Shot", transform.position);
         StartCoroutine(Display());

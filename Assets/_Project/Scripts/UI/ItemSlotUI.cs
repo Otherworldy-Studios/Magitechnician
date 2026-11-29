@@ -30,6 +30,7 @@ public class ItemSlotUI : MonoBehaviour, IPointerClickHandler
     private Color _emptyBorderColor; // The border color set in the prefab, used when empty.
     private Color _emptyNameColor; // The border color set in the prefab, used when empty.
     private Color _emptyRarityColor; // The border color set in the prefab, used when empty.
+    [SerializeField]private Color _crystalColor; 
 
     /// <summary>True while the slot is selected. Set by ItemGridUI.</summary>
     [ShowInInspector, ReadOnly] public bool Selected { get; private set; }
@@ -117,10 +118,16 @@ public class ItemSlotUI : MonoBehaviour, IPointerClickHandler
                 _rarity.text = item != null ? item.Rarity.ToString() + " • " + part.PartType.ToString() : "";
                 _rarity.color = _rarityBorder.color;
             }
-            else
+            else if(item.Category == ItemCategory.Consumable)
             {
                 _rarity.text = item != null ? item.Rarity.ToString() : "";
                 _rarity.color = _rarityBorder.color;
+            }
+            else
+            {
+                Charm ch = item as Charm;
+                _rarity.text = item != null ? ch.Price.ToString() : string.Empty;
+                _rarity.color = _crystalColor;
             }
 
         }
