@@ -14,6 +14,7 @@ public abstract class ItemAbility : MonoBehaviour
 
     protected PlayerRoot Player { get; private set; }
     protected Gun PlayerGun { get; private set; }
+    protected Health PlayerHealth { get; private set; }
 
     /// <summary>The charm, gun part, or consumable that granted this ability. PlayerAbilities sets it.</summary>
     public IInventoryItem SourceItem { get; private set; }
@@ -21,9 +22,13 @@ public abstract class ItemAbility : MonoBehaviour
     protected virtual void Awake()
     {
         Player = GetComponentInParent<PlayerRoot>();
+        
 
         if (Player)
+        {
             PlayerGun = Player.Gun;
+            PlayerHealth = Player.PlayerHealth;
+        }
         else
             Debug.LogError("No player root found in ability", this);
     }

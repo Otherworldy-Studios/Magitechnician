@@ -1298,8 +1298,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dde68494c01749d47af1c93a36ab3cf1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAbilities
-  _testItem: {fileID: 11400000, guid: 9a731fab99a23aa42b73c8e17caa92ac, type: 2}
-  _testDuration: 5
+  _testGunPart: {fileID: 0}
+  _testConsumable: {fileID: 0}
+  _testCharm: {fileID: 0}
+  _testDuration: 1000
 --- !u!114 &8713052468444065285
 MonoBehaviour:
   m_ObjectHideFlags: 0
