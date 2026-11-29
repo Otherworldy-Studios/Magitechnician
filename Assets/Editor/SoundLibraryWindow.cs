@@ -1,10 +1,10 @@
 using System;
 using System.Collections.Generic;
 using System.Globalization;
+using System.IO;
 using System.Linq;
 using System.Reflection;
 using System.Text.RegularExpressions;
-using MoreMountains.Feedbacks;
 using Sirenix.OdinInspector;
 using Sirenix.OdinInspector.Editor;
 using Sirenix.Utilities.Editor;
@@ -14,7 +14,6 @@ using UnityEngine;
 public class SoundLibraryWindow : OdinEditorWindow
 {
     private const BindingFlags AnyInstance = BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic;
-    private const string FeedbacksGroup = "Feedbacks";
 
     private static readonly string[] SharedSettings =
     {
@@ -22,7 +21,7 @@ public class SoundLibraryWindow : OdinEditorWindow
         "MinDistance", "MaxDistance", "RolloffMode", "DopplerLevel", "Spread"
     };
 
-    private static readonly string[] GroupFilters = { "All", "SFX", "Music", "UI", FeedbacksGroup };
+    private static readonly string[] TrackFilters = { "All", "SFX", "Music", "UI" };
 
     private static SoundLibraryWindow _open;
     private static AudioSource _preview;
@@ -50,11 +49,9 @@ public class SoundLibraryWindow : OdinEditorWindow
 
     private class SoundEntry
     {
-        public string Group;
-        public string Owner;
-        public UnityEngine.Object Target;
-        public string DataPath;
-        public string NamePath;
+        public Track Track;
+        public int Index;
+        public ScriptableObject Data;
         public bool Checked;
     }
 
@@ -72,26 +69,33 @@ public class SoundLibraryWindow : OdinEditorWindow
 
     private readonly List<SoundEntry> _entries = new();
     private readonly Dictionary<UnityEngine.Object, SerializedObject> _serialized = new();
+    private Dictionary<(Track, string), int> _nameCounts = new();
     private SoundEntry _selected;
     private string _filterSearch = "";
-    private int _filterGroup;
+    private int _filterTrack;
     private Vector2 _listScroll;
     private bool _showAllSettings;
-    private Dictionary<(string, string), int> _nameCounts = new();
 
     [TabGroup("Tabs", "All Sounds"), OnInspectorGUI]
     private void DrawAllSounds()
     {
+        if (_controller == null)
+        {
+            EditorGUILayout.HelpBox("Assign the Sound Controller at the top of the window.", MessageType.Info);
+            return;
+        }
+
         EditorGUILayout.BeginHorizontal();
         _filterSearch = EditorGUILayout.TextField(_filterSearch, EditorStyles.toolbarSearchField);
-        _filterGroup = GUILayout.Toolbar(_filterGroup, GroupFilters, GUILayout.Width(330));
+        _filterTrack = GUILayout.Toolbar(_filterTrack, TrackFilters, GUILayout.Width(260));
         if (GUILayout.Button("Rescan", GUILayout.Width(70))) Scan();
         EditorGUILayout.EndHorizontal();
 
-        List<SoundEntry> shown = _entries.Where(Matches).ToList();
-        _nameCounts = _entries.Where(entry => entry.Group != FeedbacksGroup)
-            .GroupBy(entry => (entry.Group, NameOf(entry)))
+        ControllerObject().Update();
+        _nameCounts = _entries.GroupBy(entry => (entry.Track, NameOf(entry)))
             .ToDictionary(group => group.Key, group => group.Count());
+
+        List<SoundEntry> shown = _entries.Where(Matches).ToList();
         EditorGUILayout.LabelField($"{shown.Count} of {_entries.Count} sounds. Click a name to edit it.", EditorStyles.miniLabel);
 
         _listScroll = EditorGUILayout.BeginScrollView(_listScroll, GUILayout.Height(260));
@@ -104,7 +108,7 @@ public class SoundLibraryWindow : OdinEditorWindow
         EditorGUILayout.EndHorizontal();
 
         EditorGUILayout.Space(8);
-        if (_selected == null || _selected.Target == null)
+        if (_selected == null)
         {
             EditorGUILayout.HelpBox("Select a sound in the list to edit its clips, volume, pitch, and spatial settings.", MessageType.Info);
             return;
@@ -115,10 +119,10 @@ public class SoundLibraryWindow : OdinEditorWindow
 
     private bool Matches(SoundEntry entry)
     {
-        if (_filterGroup > 0 && entry.Group != GroupFilters[_filterGroup]) return false;
+        if (_filterTrack > 0 && entry.Track.ToString() != TrackFilters[_filterTrack]) return false;
         if (string.IsNullOrWhiteSpace(_filterSearch)) return true;
 
-        string text = $"{DisplayName(entry)} {entry.Owner} {ClipNames(entry)}";
+        string text = $"{NameOf(entry)} {ClipNames(entry)} {(entry.Data != null ? entry.Data.name : "")}";
         return text.IndexOf(_filterSearch, StringComparison.OrdinalIgnoreCase) >= 0;
     }
 
@@ -129,7 +133,7 @@ public class SoundLibraryWindow : OdinEditorWindow
 
         EditorGUILayout.BeginHorizontal(EditorStyles.helpBox);
         entry.Checked = EditorGUILayout.Toggle(entry.Checked, GUILayout.Width(16));
-        EditorGUILayout.LabelField(entry.Group, EditorStyles.miniBoldLabel, GUILayout.Width(66));
+        EditorGUILayout.LabelField(entry.Track.ToString(), EditorStyles.miniBoldLabel, GUILayout.Width(44));
         if (GUILayout.Button(DisplayName(entry), EditorStyles.label, GUILayout.MinWidth(120))) Select(entry);
         EditorGUILayout.LabelField(ClipNames(entry), EditorStyles.miniLabel, GUILayout.MinWidth(120));
 
@@ -156,29 +160,56 @@ public class SoundLibraryWindow : OdinEditorWindow
 
     private void DrawEditor(SoundEntry entry)
     {
-        SerializedObject serialized = Serialized(entry.Target);
-        serialized.Update();
-        SerializedProperty Find(string field) => serialized.FindProperty($"{entry.DataPath}.{field}");
+        SerializedObject controller = ControllerObject();
+        SerializedProperty element = Element(entry);
+        if (element == null)
+        {
+            _selected = null;
+            return;
+        }
 
-        SirenixEditorGUI.Title(DisplayName(entry), entry.Owner, TextAlignment.Left, true);
+        SirenixEditorGUI.Title(DisplayName(entry), $"{entry.Track} track", TextAlignment.Left, true);
 
         EditorGUILayout.BeginHorizontal();
         if (GUILayout.Button("Play")) PlayEntry(entry);
         if (GUILayout.Button("Stop")) StopPreview();
-        if (GUILayout.Button("Ping Owner")) EditorGUIUtility.PingObject(entry.Target);
-        if (entry.Group != FeedbacksGroup && GUILayout.Button("Copy Code"))
+        using (new EditorGUI.DisabledScope(entry.Data == null))
         {
-            string method = entry.Group == "Music" ? "PlayMusic" : entry.Group == "UI" ? "PlayUI" : "PlaySFX";
-            EditorGUIUtility.systemCopyBuffer = $"SoundController.Instance.{method}(\"{DisplayName(entry)}\");";
+            if (GUILayout.Button("Ping Sound Data")) EditorGUIUtility.PingObject(entry.Data);
+        }
+
+        if (GUILayout.Button("Copy Code"))
+        {
+            string method = entry.Track == Track.Music ? "PlayMusic" : entry.Track == Track.UI ? "PlayUI" : "PlaySFX";
+            EditorGUIUtility.systemCopyBuffer = $"SoundController.Instance.{method}(\"{NameOf(entry)}\");";
         }
 
         EditorGUILayout.EndHorizontal();
 
-        if (entry.NamePath != null)
+        EditorGUILayout.PropertyField(element.FindPropertyRelative("_name"), new GUIContent("Name"));
+        EditorGUI.BeginChangeCheck();
+        EditorGUILayout.PropertyField(element.FindPropertyRelative("_soundData"), new GUIContent("Sound Data"));
+        bool dataChanged = EditorGUI.EndChangeCheck();
+
+        if (controller.ApplyModifiedProperties() && dataChanged)
         {
-            SerializedProperty name = serialized.FindProperty(entry.NamePath);
-            if (name != null) EditorGUILayout.PropertyField(name, new GUIContent(entry.Group == FeedbacksGroup ? "Label" : "Name"));
+            Scan();
+            return;
         }
+
+        if (entry.Data == null)
+        {
+            EditorGUILayout.HelpBox("This sound has no Sound Data, so it has no clip or settings.", MessageType.Warning);
+            if (GUILayout.Button("Create Sound Data")) CreateMissingData(entry);
+            return;
+        }
+
+        if (_entries.Any(other => other != entry && other.Data == entry.Data))
+            EditorGUILayout.HelpBox("Other sounds use this Sound Data too. Changes here change them as well.", MessageType.Info);
+
+        SerializedObject data = DataObject(entry);
+        data.Update();
+        SerializedProperty Find(string field) => data.FindProperty(field);
 
         SirenixEditorGUI.BeginBox("Clips");
         Field(Find("Sfx"), "Clip");
@@ -210,17 +241,12 @@ public class SoundLibraryWindow : OdinEditorWindow
         Field(Find("MaximumConcurrentInstances"), "Max At Once (-1 = no limit)");
         SirenixEditorGUI.EndBox();
 
-        _showAllSettings = EditorGUILayout.Foldout(_showAllSettings, "All Feel Settings", true);
-        if (_showAllSettings)
-        {
-            SerializedProperty all = serialized.FindProperty(entry.DataPath);
-            if (all != null && entry.Group != FeedbacksGroup) EditorGUILayout.PropertyField(all, GUIContent.none, true);
-            else if (all != null) DrawChildren(all);
-        }
+        _showAllSettings = EditorGUILayout.Foldout(_showAllSettings, "All Sound Data Settings", true);
+        if (_showAllSettings) DrawAll(data);
 
-        if (serialized.ApplyModifiedProperties()) Repaint();
+        if (data.ApplyModifiedProperties()) Repaint();
 
-        int checkedCount = _entries.Count(other => other.Checked && other != entry);
+        int checkedCount = _entries.Count(other => other.Checked && other.Data != null && other.Data != entry.Data);
         using (new EditorGUI.DisabledScope(checkedCount == 0))
         {
             if (GUILayout.Button($"Copy Volume, Pitch, and Spatial Settings to {checkedCount} Checked Sound(s)", GUILayout.Height(26)))
@@ -230,22 +256,38 @@ public class SoundLibraryWindow : OdinEditorWindow
 
     private void CopySettingsToChecked(SoundEntry source)
     {
-        SerializedObject from = Serialized(source.Target);
-        foreach (SoundEntry target in _entries.Where(other => other.Checked && other != source))
+        SerializedObject from = DataObject(source);
+        HashSet<ScriptableObject> done = new() { source.Data };
+
+        foreach (SoundEntry target in _entries.Where(other => other.Checked && other.Data != null))
         {
-            SerializedObject to = Serialized(target.Target);
+            if (!done.Add(target.Data)) continue;
+
+            SerializedObject to = DataObject(target);
             to.Update();
             foreach (string field in SharedSettings)
             {
-                SerializedProperty a = from.FindProperty($"{source.DataPath}.{field}");
-                SerializedProperty b = to.FindProperty($"{target.DataPath}.{field}");
+                SerializedProperty a = from.FindProperty(field);
+                SerializedProperty b = to.FindProperty(field);
                 if (a != null && b != null && a.propertyType == b.propertyType) b.boxedValue = a.boxedValue;
             }
 
             to.ApplyModifiedProperties();
         }
 
-        Debug.Log($"Sound Library: copied the settings of {DisplayName(source)} to the checked sounds.");
+        Debug.Log($"Sound Library: copied the settings of {NameOf(source)} to the checked sounds.");
+    }
+
+    private void CreateMissingData(SoundEntry entry)
+    {
+        ScriptableObject data = CreateDataAsset(NameOf(entry), null);
+        if (data == null) return;
+
+        SerializedObject controller = ControllerObject();
+        controller.Update();
+        Element(entry).FindPropertyRelative("_soundData").objectReferenceValue = data;
+        controller.ApplyModifiedProperties();
+        Scan();
     }
 
     private void Scan()
@@ -254,77 +296,34 @@ public class SoundLibraryWindow : OdinEditorWindow
         _entries.Clear();
         _serialized.Clear();
         _selected = null;
+        if (_controller == null) return;
 
-        if (_controller != null)
+        SerializedObject controller = ControllerObject();
+        controller.Update();
+        foreach (Track track in Enum.GetValues(typeof(Track)))
         {
-            SerializedObject serialized = Serialized(_controller);
-            foreach (Track track in Enum.GetValues(typeof(Track)))
-            {
-                SerializedProperty list = serialized.FindProperty(ListField(track));
-                if (list == null) continue;
+            SerializedProperty list = controller.FindProperty(ListField(track));
+            if (list == null) continue;
 
-                for (int i = 0; i < list.arraySize; i++)
+            for (int i = 0; i < list.arraySize; i++)
+            {
+                SerializedProperty data = list.GetArrayElementAtIndex(i).FindPropertyRelative("_soundData");
+                _entries.Add(new SoundEntry
                 {
-                    string element = list.GetArrayElementAtIndex(i).propertyPath;
-                    _entries.Add(new SoundEntry
-                    {
-                        Group = track.ToString(),
-                        Owner = "Sound Controller",
-                        Target = _controller,
-                        DataPath = element + "._soundData",
-                        NamePath = element + "._name"
-                    });
-                }
+                    Track = track,
+                    Index = i,
+                    Data = data?.objectReferenceValue as ScriptableObject
+                });
             }
-        }
-
-        string folder = AssetDatabase.IsValidFolder("Assets/_Project") ? "Assets/_Project" : "Assets";
-        foreach (string guid in AssetDatabase.FindAssets("t:Prefab", new[] { folder }))
-        {
-            GameObject prefab = AssetDatabase.LoadAssetAtPath<GameObject>(AssetDatabase.GUIDToAssetPath(guid));
-            if (prefab == null) continue;
-
-            foreach (MMF_Player player in prefab.GetComponentsInChildren<MMF_Player>(true))
-            {
-                if (PrefabUtility.GetCorrespondingObjectFromSource(player) != null) continue;
-                AddFeedbackSounds(player, $"{prefab.name} > {player.name}");
-            }
-        }
-
-        foreach (MMF_Player player in FindObjectsByType<MMF_Player>(FindObjectsInactive.Include, FindObjectsSortMode.None))
-        {
-            if (PrefabUtility.IsPartOfPrefabInstance(player)) continue;
-            AddFeedbackSounds(player, $"Scene {player.gameObject.scene.name} > {player.name}");
         }
 
         if (previous != null)
-            _selected = _entries.FirstOrDefault(entry => entry.Target == previous.Target && entry.DataPath == previous.DataPath);
+            _selected = _entries.FirstOrDefault(entry => entry.Track == previous.Track && entry.Index == previous.Index);
     }
 
-    private void AddFeedbackSounds(MMF_Player player, string owner)
-    {
-        SerializedObject serialized = Serialized(player);
-        SerializedProperty list = serialized.FindProperty("FeedbacksList");
-        if (list == null) return;
+    private SerializedObject ControllerObject() => Serialized(_controller);
 
-        for (int i = 0; i < list.arraySize; i++)
-        {
-            SerializedProperty feedback = list.GetArrayElementAtIndex(i);
-            if (feedback.propertyType != SerializedPropertyType.ManagedReference) continue;
-
-            string typeName = feedback.managedReferenceFullTypename ?? "";
-            if (!typeName.EndsWith("MMF_MMSoundManagerSound") && !typeName.EndsWith("MMF_Sound")) continue;
-
-            _entries.Add(new SoundEntry
-            {
-                Group = FeedbacksGroup,
-                Owner = owner,
-                Target = player,
-                DataPath = feedback.propertyPath,
-                NamePath = feedback.propertyPath + ".Label"
-            });
-        }
-    }
+    private SerializedObject DataObject(SoundEntry entry) => entry.Data != null ? Serialized(entry.Data) : null;
 
     private SerializedObject Serialized(UnityEngine.Object target)
     {
@@ -337,21 +336,24 @@ public class SoundLibraryWindow : OdinEditorWindow
         return serialized;
     }
 
-    private SerializedProperty Data(SoundEntry entry, string field)
+    private SerializedProperty Element(SoundEntry entry)
     {
-        if (entry.Target == null) return null;
-        return Serialized(entry.Target).FindProperty($"{entry.DataPath}.{field}");
+        SerializedProperty list = ControllerObject().FindProperty(ListField(entry.Track));
+        return list != null && entry.Index < list.arraySize ? list.GetArrayElementAtIndex(entry.Index) : null;
     }
+
+    private string NameOf(SoundEntry entry) => Element(entry)?.FindPropertyRelative("_name")?.stringValue;
 
     private string DisplayName(SoundEntry entry)
     {
         string name = NameOf(entry);
-        if (string.IsNullOrWhiteSpace(name)) name = "(no name)";
-        return entry.Group == FeedbacksGroup ? $"{name}  ({entry.Owner})" : name;
+        return string.IsNullOrWhiteSpace(name) ? "(no name)" : name;
     }
 
     private string ClipNames(SoundEntry entry)
     {
+        if (entry.Data == null) return "no sound data";
+
         List<AudioClip> clips = ClipsOf(entry);
         if (clips.Count == 0) return "no clip";
         return clips.Count == 1 ? clips[0].name : $"{clips.Count} random clips";
@@ -360,7 +362,10 @@ public class SoundLibraryWindow : OdinEditorWindow
     private List<AudioClip> ClipsOf(SoundEntry entry)
     {
         List<AudioClip> clips = new();
-        SerializedProperty random = Data(entry, "RandomSfx");
+        SerializedObject data = DataObject(entry);
+        if (data == null) return clips;
+
+        SerializedProperty random = data.FindProperty("RandomSfx");
         if (random != null && random.isArray)
         {
             for (int i = 0; i < random.arraySize; i++)
@@ -369,24 +374,18 @@ public class SoundLibraryWindow : OdinEditorWindow
             }
         }
 
-        if (clips.Count == 0 && Data(entry, "Sfx")?.objectReferenceValue is AudioClip single) clips.Add(single);
+        if (clips.Count == 0 && data.FindProperty("Sfx")?.objectReferenceValue is AudioClip single) clips.Add(single);
         return clips;
     }
 
     private string ProblemOf(SoundEntry entry)
     {
-        if (ClipsOf(entry).Count == 0) return "No clip";
-        if (entry.Group == FeedbacksGroup) return null;
-
         string name = NameOf(entry);
         if (string.IsNullOrWhiteSpace(name)) return "No name";
+        if (entry.Data == null) return "No sound data";
+        if (ClipsOf(entry).Count == 0) return "No clip";
 
-        return _nameCounts.TryGetValue((entry.Group, name), out int count) && count > 1 ? "Duplicate name" : null;
-    }
-
-    private string NameOf(SoundEntry entry)
-    {
-        return entry.NamePath != null && entry.Target != null ? Serialized(entry.Target).FindProperty(entry.NamePath)?.stringValue : null;
+        return _nameCounts.TryGetValue((entry.Track, name), out int count) && count > 1 ? "Duplicate name" : null;
     }
 
     private void PlayEntry(SoundEntry entry)
@@ -394,8 +393,9 @@ public class SoundLibraryWindow : OdinEditorWindow
         List<AudioClip> clips = ClipsOf(entry);
         if (clips.Count == 0) return;
 
-        Vector2 volume = new(Data(entry, "MinVolume")?.floatValue ?? 1f, Data(entry, "MaxVolume")?.floatValue ?? 1f);
-        Vector2 pitch = new(Data(entry, "MinPitch")?.floatValue ?? 1f, Data(entry, "MaxPitch")?.floatValue ?? 1f);
+        SerializedObject data = DataObject(entry);
+        Vector2 volume = new(data.FindProperty("MinVolume")?.floatValue ?? 1f, data.FindProperty("MaxVolume")?.floatValue ?? 1f);
+        Vector2 pitch = new(data.FindProperty("MinPitch")?.floatValue ?? 1f, data.FindProperty("MaxPitch")?.floatValue ?? 1f);
         PlayPreview(clips[UnityEngine.Random.Range(0, clips.Count)], volume, pitch);
     }
 
@@ -433,17 +433,16 @@ public class SoundLibraryWindow : OdinEditorWindow
         max.floatValue = Mathf.Max(low, high);
     }
 
-    private static void DrawChildren(SerializedProperty parent)
+    private static void DrawAll(SerializedObject serialized)
     {
-        SerializedProperty child = parent.Copy();
-        SerializedProperty end = parent.GetEndProperty();
-        if (!child.NextVisible(true)) return;
+        SerializedProperty property = serialized.GetIterator();
+        if (!property.NextVisible(true)) return;
 
-        while (!SerializedProperty.EqualContents(child, end))
+        do
         {
-            EditorGUILayout.PropertyField(child, true);
-            if (!child.NextVisible(false)) break;
+            if (property.propertyPath != "m_Script") EditorGUILayout.PropertyField(property, true);
         }
+        while (property.NextVisible(false));
     }
 
     #endregion
@@ -453,6 +452,10 @@ public class SoundLibraryWindow : OdinEditorWindow
     [TabGroup("Tabs", "Add Sounds")]
     [SerializeField, EnumToggleButtons, LabelText("Add To"), OnValueChanged(nameof(Validate))]
     private Track _track = Track.SFX;
+
+    [TabGroup("Tabs", "Add Sounds")]
+    [SerializeField, FolderPath(RequireExistingPath = true), LabelText("Save Sound Data In")]
+    private string _dataFolder;
 
     [TabGroup("Tabs", "Add Sounds"), OnInspectorGUI]
     private void DrawDropArea()
@@ -542,25 +545,28 @@ public class SoundLibraryWindow : OdinEditorWindow
         Validate();
         List<NewSound> ready = _newSounds.Where(sound => string.IsNullOrEmpty(sound.Problem)).ToList();
 
-        SerializedObject serialized = Serialized(_controller);
-        serialized.Update();
-        SerializedProperty list = serialized.FindProperty(ListField(_track));
+        SerializedObject controller = ControllerObject();
+        controller.Update();
+        SerializedProperty list = controller.FindProperty(ListField(_track));
+        List<NewSound> added = new();
+
         foreach (NewSound sound in ready)
         {
-            object entry = CreateSound(sound.Name, sound.Clip);
-            if (entry == null) return;
+            ScriptableObject data = CreateDataAsset(sound.Name, sound.Clip);
+            if (data == null) break;
 
             list.InsertArrayElementAtIndex(list.arraySize);
             SerializedProperty element = list.GetArrayElementAtIndex(list.arraySize - 1);
-            element.boxedValue = entry;
-            ApplySettings(element.FindPropertyRelative("_soundData"));
+            element.FindPropertyRelative("_name").stringValue = sound.Name.Trim();
+            element.FindPropertyRelative("_soundData").objectReferenceValue = data;
+            added.Add(sound);
         }
 
-        serialized.ApplyModifiedProperties();
+        controller.ApplyModifiedProperties();
         if (EditorUtility.IsPersistent(_controller)) AssetDatabase.SaveAssetIfDirty(_controller);
 
-        Debug.Log($"Sound Library: added {ready.Count} sound(s) to {_track}.", _controller);
-        _newSounds.RemoveAll(ready.Contains);
+        Debug.Log($"Sound Library: added {added.Count} sound(s) to {_track}.", _controller);
+        _newSounds.RemoveAll(added.Contains);
         Validate();
         Scan();
     }
@@ -573,15 +579,43 @@ public class SoundLibraryWindow : OdinEditorWindow
 
     private bool Is3D => _spatialBlend > 0f;
 
-    private bool CanAdd => _controller != null && _newSounds.Any(sound => string.IsNullOrEmpty(sound.Problem));
+    private bool CanAdd => _controller != null && AssetDatabase.IsValidFolder(_dataFolder) &&
+                           _newSounds.Any(sound => string.IsNullOrEmpty(sound.Problem));
 
-    private void ApplySettings(SerializedProperty data)
+    private static Type DataType => typeof(SoundController.Sound).GetField("_soundData", AnyInstance)?.FieldType;
+
+    private ScriptableObject CreateDataAsset(string soundName, AudioClip clip)
     {
-        if (data == null) return;
+        if (DataType == null || !typeof(ScriptableObject).IsAssignableFrom(DataType))
+        {
+            Debug.LogError("Sound Library: SoundController.Sound._soundData is no longer a ScriptableObject field.");
+            return null;
+        }
 
+        if (!AssetDatabase.IsValidFolder(_dataFolder))
+        {
+            Debug.LogWarning("Sound Library: pick a folder for the Sound Data on the Add Sounds tab.");
+            return null;
+        }
+
+        ScriptableObject data = CreateInstance(DataType);
+        string fileName = Regex.Replace(string.IsNullOrWhiteSpace(soundName) ? "Sound" : soundName.Trim(), @"[^\w\- ]", "");
+        AssetDatabase.CreateAsset(data, AssetDatabase.GenerateUniqueAssetPath($"{_dataFolder}/SD_{fileName}.asset"));
+
+        SerializedObject serialized = new SerializedObject(data);
+        SerializedProperty clipProperty = serialized.FindProperty("Sfx");
+        if (clipProperty != null) clipProperty.objectReferenceValue = clip;
+        ApplySettings(serialized);
+        serialized.ApplyModifiedPropertiesWithoutUndo();
+        AssetDatabase.SaveAssetIfDirty(data);
+        return data;
+    }
+
+    private void ApplySettings(SerializedObject data)
+    {
         void SetFloat(string field, float value)
         {
-            SerializedProperty property = data.FindPropertyRelative(field);
+            SerializedProperty property = data.FindProperty(field);
             if (property != null) property.floatValue = value;
         }
 
@@ -593,10 +627,10 @@ public class SoundLibraryWindow : OdinEditorWindow
         SetFloat("MinDistance", _minDistance);
         SetFloat("MaxDistance", _maxDistance);
 
-        SerializedProperty rolloff = data.FindPropertyRelative("RolloffMode");
+        SerializedProperty rolloff = data.FindProperty("RolloffMode");
         if (rolloff != null) rolloff.intValue = (int)_rolloff;
 
-        SerializedProperty loop = data.FindPropertyRelative("Loop");
+        SerializedProperty loop = data.FindProperty("Loop");
         if (loop != null) loop.boolValue = _loop;
     }
 
@@ -626,6 +660,7 @@ public class SoundLibraryWindow : OdinEditorWindow
     {
         base.OnEnable();
         _open = this;
+        if (string.IsNullOrEmpty(_dataFolder)) _dataFolder = DefaultDataFolder();
         if (_controller == null) FindController();
         else Scan();
     }
@@ -668,6 +703,17 @@ public class SoundLibraryWindow : OdinEditorWindow
         OnControllerChanged();
     }
 
+    private static string DefaultDataFolder()
+    {
+        if (DataType != null)
+        {
+            string guid = AssetDatabase.FindAssets("t:" + DataType.Name).FirstOrDefault();
+            if (guid != null) return Path.GetDirectoryName(AssetDatabase.GUIDToAssetPath(guid))?.Replace('\\', '/');
+        }
+
+        return AssetDatabase.IsValidFolder("Assets/_Project/Audio") ? "Assets/_Project/Audio" : "Assets";
+    }
+
     private static void PlayPreview(AudioClip clip, Vector2 volume, Vector2 pitch)
     {
         if (clip == null) return;
@@ -700,27 +746,6 @@ public class SoundLibraryWindow : OdinEditorWindow
             Track.UI => "_uiSounds",
             _ => "_sfxSounds"
         };
-    }
-
-    private static object CreateSound(string soundName, AudioClip clip)
-    {
-        Type soundType = typeof(SoundController.Sound);
-        FieldInfo nameField = soundType.GetField("_name", AnyInstance);
-        FieldInfo dataField = soundType.GetField("_soundData", AnyInstance);
-        FieldInfo clipField = dataField?.FieldType.GetFields(AnyInstance).FirstOrDefault(field => field.FieldType == typeof(AudioClip));
-
-        if (nameField == null || clipField == null)
-        {
-            Debug.LogError("Sound Library: SoundController.Sound no longer has _name and _soundData with an AudioClip field.");
-            return null;
-        }
-
-        object sound = Activator.CreateInstance(soundType);
-        object data = Activator.CreateInstance(dataField.FieldType);
-        clipField.SetValue(data, clip);
-        dataField.SetValue(sound, data);
-        nameField.SetValue(sound, soundName.Trim());
-        return sound;
     }
 
     private static IEnumerable<AudioClip> ClipsFrom(IEnumerable<UnityEngine.Object> dropped)
