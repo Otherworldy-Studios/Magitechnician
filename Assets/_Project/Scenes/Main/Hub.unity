@@ -255,6 +255,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: a97ec71ef2cba7549bc7535ace783916, type: 2}
   - {fileID: 11400000, guid: 7b2a8c76ce76616459443a7682431735, type: 2}
   - {fileID: 11400000, guid: 5c354571bbf384a489d310e06a8460fa, type: 2}
+  - {fileID: 11400000, guid: 09dcd8d6eb396ef479fc7d6b8aa94d3f, type: 2}
   - {fileID: 11400000, guid: 247f6c4b36962e64cb6352b785262766, type: 2}
   - {fileID: 11400000, guid: fd80c4ea98f34f94eaf4434d5c02e566, type: 2}
   - {fileID: 11400000, guid: aafbf4bbff2b78e49bb0db4832a6fbdb, type: 2}
@@ -262,6 +263,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 8bc439252529de341b96b8c50131ad62, type: 2}
   - {fileID: 11400000, guid: 5388af173ab6b2f48bbcf89f87778e19, type: 2}
   - {fileID: 11400000, guid: e57b56a5297aeac40a9c655704402a98, type: 2}
+  - {fileID: 11400000, guid: cc2ebc2a0abafb340842cfa3b3c5f212, type: 2}
   _promptText: Shop
 --- !u!65 &44660833
 BoxCollider:
@@ -961,15 +963,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.6330001
+      value: 1.4829998
       objectReference: {fileID: 0}
     - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.62599945
+      value: 0.5760002
       objectReference: {fileID: 0}
     - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.73800004
+      value: -1.4380001
       objectReference: {fileID: 0}
     - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
       propertyPath: m_LocalRotation.w

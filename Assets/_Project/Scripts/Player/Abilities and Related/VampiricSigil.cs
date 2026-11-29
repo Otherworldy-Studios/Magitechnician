@@ -25,8 +25,9 @@ public class VampiricSigil : ItemAbility
         if (!PlayerHealth) return;
 
         if (target.GetComponent<Health>().CurrentHealth <= 0)
+        {
             PlayerHealth.RegenHealth(_healthRestored);
-        
-        ReportActivated();
+            ReportActivated();
+        }
     }
 }

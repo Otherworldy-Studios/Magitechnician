@@ -46,6 +46,11 @@ public class ItemDatabase : ScriptableObject
     [ListDrawerSettings(DraggableItems = true, ShowPaging = true, NumberOfItemsPerPage = 15, ShowIndexLabels = false)]
     [SerializeField] private List<GunStock> _stocks = new();
 
+    [TabGroup("Items", "Underbarrels")]
+    [Searchable, InlineEditor(InlineEditorObjectFieldModes.Foldout)]
+    [ListDrawerSettings(DraggableItems = true, ShowPaging = true, NumberOfItemsPerPage = 15, ShowIndexLabels = false)]
+    [SerializeField] private List<GunUnderbarrel> _underbarrels = new();
+
     private static ItemDatabase _instance;
 
     public IReadOnlyList<Charm> Charms => _charms;
@@ -54,10 +59,11 @@ public class ItemDatabase : ScriptableObject
     public IReadOnlyList<GunMagazine> Magazines => _magazines;
     public IReadOnlyList<GunScope> Scopes => _scopes;
     public IReadOnlyList<GunStock> Stocks => _stocks;
+    public IReadOnlyList<GunUnderbarrel> Underbarrels => _underbarrels;
 
-    /// <summary>Every barrel, magazine, scope, and stock in one sequence.</summary>
+    /// <summary>Every barrel, magazine, scope, stock, and underbarrel in one sequence.</summary>
     public IEnumerable<GunPart> AllGunParts =>
-        _barrels.Cast<GunPart>().Concat(_magazines).Concat(_scopes).Concat(_stocks);
+        _barrels.Cast<GunPart>().Concat(_magazines).Concat(_scopes).Concat(_stocks).Concat(_underbarrels);
 
     /// <summary>Every charm, consumable, and gun part in one sequence.</summary>
     public IEnumerable<IInventoryItem> AllItems =>
@@ -79,7 +85,8 @@ public class ItemDatabase : ScriptableObject
     // The item counts shown in the info box above the buttons.
     private string Summary =>
         $"{_charms.Count} charms, {_consumables.Count} consumables, " +
-        $"{_barrels.Count} barrels, {_magazines.Count} magazines, {_scopes.Count} scopes, {_stocks.Count} stocks";
+        $"{_barrels.Count} barrels, {_magazines.Count} magazines, {_scopes.Count} scopes, {_stocks.Count} stocks, " +
+        $"{_underbarrels.Count} underbarrels";
 
     /// <summary>Returns the first item with this display name, or null if none has it.</summary>
     public IInventoryItem FindByName(string displayName)
@@ -102,15 +109,37 @@ public class ItemDatabase : ScriptableObject
     [Button("Find All Items In Project", ButtonSizes.Medium), DisableInPlayMode]
     private void FindAllItems()
     {
-        _charms = FindAll<Charm>();
-        _consumables = FindAll<Consumable>();
-        _barrels = FindAll<GunBarrel>();
-        _magazines = FindAll<GunMagazine>();
-        _scopes = FindAll<GunScope>();
-        _stocks = FindAll<GunStock>();
+        RefreshFromProject();
+    }
 
-        EditorUtility.SetDirty(this);
-        AssetDatabase.SaveAssets();
+    public bool RefreshFromProject()
+    {
+        bool changed = false;
+
+        changed |= Refresh(ref _charms);
+        changed |= Refresh(ref _consumables);
+        changed |= Refresh(ref _barrels);
+        changed |= Refresh(ref _magazines);
+        changed |= Refresh(ref _scopes);
+        changed |= Refresh(ref _stocks);
+        changed |= Refresh(ref _underbarrels);
+
+        if (changed)
+        {
+            EditorUtility.SetDirty(this);
+            AssetDatabase.SaveAssetIfDirty(this);
+        }
+
+        return changed;
+    }
+
+    private static bool Refresh<T>(ref List<T> list) where T : ScriptableObject
+    {
+        List<T> found = FindAll<T>();
+        if (list != null && list.SequenceEqual(found)) return false;
+
+        list = found;
+        return true;
     }
 
     /// <summary>Removes empty entries, such as items that were deleted.</summary>
@@ -124,6 +153,7 @@ public class ItemDatabase : ScriptableObject
         _magazines.RemoveAll(item => item == null);
         _scopes.RemoveAll(item => item == null);
         _stocks.RemoveAll(item => item == null);
+        _underbarrels.RemoveAll(item => item == null);
 
         EditorUtility.SetDirty(this);
     }
