@@ -221,6 +221,8 @@ public class ItemCreatorWindow : OdinEditorWindow
             if (string.IsNullOrWhiteSpace(_displayName)) yield return "Enter a name.";
             if (string.IsNullOrEmpty(_folder) || !AssetDatabase.IsValidFolder(_folder)) yield return "Pick a folder to save in.";
             if (IsGunPart && _partPrefab == null) yield return "Gun parts need a Part Prefab.";
+            if (IsBarrel && _partPrefab != null && !HasChild(_partPrefab, "LeftHandGrip"))
+                yield return "The barrel prefab needs a child named LeftHandGrip where the left hand holds it.";
             if (_abilityPrefab != null && !HasAbility(_abilityPrefab)) yield return "The ability prefab has no ItemAbility component.";
             if (_modifiers.Any(modifier => modifier.Stat == null)) yield return "Every modifier needs a stat.";
             yield break;
@@ -231,7 +233,7 @@ public class ItemCreatorWindow : OdinEditorWindow
             yield return $"A {_kind} named {_displayName.Trim()} already exists.";
         if (string.IsNullOrWhiteSpace(_description)) yield return "No description yet.";
         if (_icon == null) yield return "No icon yet. The item slot shows an empty icon.";
-        if (IsBarrel && _partPrefab != null && !_partPrefab.GetComponentsInChildren<Transform>(true).Any(child => child.name == "Muzzle"))
+        if (IsBarrel && _partPrefab != null && !HasChild(_partPrefab, "Muzzle"))
             yield return "The barrel prefab has no child named Muzzle. Bullets fire from the gun's origin.";
         if (_modifiers.Any(modifier => modifier.Operation == ModifierOperation.Multiply && Mathf.Approximately(modifier.Value, 0f)))
             yield return "A Multiply modifier with a value of 0 sets the stat to its minimum.";
@@ -275,6 +277,9 @@ public class ItemCreatorWindow : OdinEditorWindow
             }
         }
     }
+
+    private static bool HasChild(GameObject prefab, string childName) =>
+        prefab.GetComponentsInChildren<Transform>(true).Any(child => child.name == childName);
 
     private static bool HasAbility(GameObject prefab) => prefab == null || prefab.GetComponentInChildren<ItemAbility>(true) != null;
 
