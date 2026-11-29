@@ -987,7 +987,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Charm Shop
+  m_text: Charms
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: fcfcd7da3c44c554db6791d28dd79a59, type: 2}
   m_sharedMaterial: {fileID: -6627135030329028012, guid: fcfcd7da3c44c554db6791d28dd79a59, type: 2}
@@ -11901,6 +11901,10 @@ PrefabInstance:
       propertyPath: m_RaycastTarget
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 2557426444503805479, guid: bb40f6dbec0a4f648be74b34319b3ac2, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 1b4d6e20497c6e54698ee4a7cbb697e1, type: 3}
     - target: {fileID: 3837892972260662662, guid: bb40f6dbec0a4f648be74b34319b3ac2, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -12287,7 +12291,7 @@ PrefabInstance:
     - target: {fileID: 2557426444503805479, guid: bb40f6dbec0a4f648be74b34319b3ac2, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: 1be2f1c0395256f46be59b5a762a7665, type: 3}
+      objectReference: {fileID: 21300000, guid: 1838e2a7224da034aaafe856b2232099, type: 3}
     - target: {fileID: 3837892972260662662, guid: bb40f6dbec0a4f648be74b34319b3ac2, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -12841,6 +12845,10 @@ PrefabInstance:
       propertyPath: m_RaycastTarget
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 2557426444503805479, guid: bb40f6dbec0a4f648be74b34319b3ac2, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 9f0d9206351b516498cdebd71dd4b0b4, type: 3}
     - target: {fileID: 3837892972260662662, guid: bb40f6dbec0a4f648be74b34319b3ac2, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -13209,7 +13217,7 @@ PrefabInstance:
     - target: {fileID: 951646469216375929, guid: afe123071108c9642a5f66b8003c8df0, type: 3}
       propertyPath: _charmScreen
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 3445440455529641135}
     - target: {fileID: 951646469216375929, guid: afe123071108c9642a5f66b8003c8df0, type: 3}
       propertyPath: '_screenList.Array.data[6]'
       value: 
@@ -13217,7 +13225,7 @@ PrefabInstance:
     - target: {fileID: 951646469216375929, guid: afe123071108c9642a5f66b8003c8df0, type: 3}
       propertyPath: '_screenList.Array.data[7]'
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 3445440455529641135}
     - target: {fileID: 1273126637868333340, guid: afe123071108c9642a5f66b8003c8df0, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
