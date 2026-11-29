@@ -92,6 +92,10 @@ MonoBehaviour:
     _soundData: {fileID: 11400000, guid: 68de4ed4b1e7e9845b26893d28a6f3cc, type: 2}
   - _name: Hit Marker
     _soundData: {fileID: 11400000, guid: f9b10fc5f03cecb45894fb9524ea4b2c, type: 2}
+  - _name: Room Clear
+    _soundData: {fileID: 11400000, guid: 024fac57fc315104aa706c85fd5f85e5, type: 2}
+  - _name: Test
+    _soundData: {fileID: 11400000, guid: 3fc9e7f8d7ff6564eac6a5f6b891f11f, type: 2}
   _musicTracks:
   - _name: Hub1
     _soundData: {fileID: 11400000, guid: f4f60057f71d4b14d9be79d0041673c0, type: 2}
