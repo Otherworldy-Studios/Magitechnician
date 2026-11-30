@@ -11,7 +11,7 @@ public class PauseScreen : UIScreen
     [SerializeField, FormerlySerializedAs("settingsButton")] private Button _settingsButton;
     [SerializeField, FormerlySerializedAs("hubButton")] private Button _hubButton;
     [SerializeField, FormerlySerializedAs("pauseImage")] private Image _pauseImage; // The background. Not read by this script.
-    [SerializeField] private TextMeshProUGUI _pauseText;
+    [SerializeField] private TextMeshProUGUI _runTimeText;
 
     /// <summary>Connects the buttons.</summary>
     private void Awake()
@@ -24,7 +24,7 @@ public class PauseScreen : UIScreen
 
     void Update()
     {
-        _pauseText.text = $"PAUSED - Run Time: {GameManager.Instance.RunTime:F2} Seconds";
+        _runTimeText.text = $"Run Time: {GameManager.Instance.RunTime:F2} Seconds";
     }
 
     /// <summary>Resume button. Pressing Pause again does the same through GameManager.</summary>
