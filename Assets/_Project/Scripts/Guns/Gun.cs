@@ -82,6 +82,8 @@ public class Gun : MonoBehaviour
     public float Range => ReadStat(_rangeStat, DefaultRange);
     /// <summary>The bullet's radius, from the projectile prefab. Shoot passes it to CrossHairAim.</summary>
     public float BulletRadius => _projectilePrefab != null ? _projectilePrefab.Radius : 0f;
+    [SerializeField] LeftHandIK _leftHandIK;
+    [SerializeField] Transform _defaultGripPoint;
 
     private void Awake()
     {
@@ -92,6 +94,7 @@ public class Gun : MonoBehaviour
         if (!_player) _player = GetComponentInParent<PlayerRoot>();
 
         _defaultMuzzle = _muzzle;
+       // _leftHandIK.SetDefaultPoint( _defaultGripPoint );
     }
 
     // BuildGun runs here instead of Awake, so PlayerRoot.Awake has handed out the Stats before parts apply modifiers.
@@ -170,14 +173,18 @@ public class Gun : MonoBehaviour
         _equippedParts[part.PartType] = part;
 
         SpawnPartModel(part);
-
+       // if(part.PartType == GunPartType.Barrel)
+       // {
+        //    GameObject gripPoint = GameObject.Find("LeftHandGrip");
+        //    _leftHandIK.SetPoint(gripPoint.transform);
+        //}
         // PlayerRoot sends each modifier to the gun's or the player's Stats, with the part as the source.
         if (_player != null)
         {
             _player.ApplyModifiers(part);
             _player.AddAbility(part);
         }
-
+        SoundController.Instance.PlaySFX("Equip Part");
         RefreshFireMode(); // A new barrel can change the fire mode.
 
         OnPartsChanged?.Invoke();

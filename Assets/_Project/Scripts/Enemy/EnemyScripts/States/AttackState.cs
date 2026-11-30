@@ -11,6 +11,12 @@ public class AttackState : IEnemyState
     private EnemyAttack _currentAttack; // The attack started last. Null until the first attack starts.
     private bool _playingAttack; // True while an attack's animation is playing, so CombatIdle plays once it ends.
     private bool _previousFacesPath; // EnemyMovement.FacesPath before Enter, put back in Exit.
+    private float _readyTime; // Time.time when this enemy may try its next attack.
+
+    private const float MinReactionTime = 0.15f;
+    private const float MaxReactionTime = 0.6f;
+    private const float MinRetryDelay = 0.1f;
+    private const float MaxRetryDelay = 0.3f;
 
     public AttackState(EnemyBase enemy)
     {
@@ -25,6 +31,7 @@ public class AttackState : IEnemyState
 
         _currentAttack = null;
         _playingAttack = false;
+        _readyTime = Time.time + Random.Range(MinReactionTime, MaxReactionTime);
 
         _previousFacesPath = _enemy.Movement.FacesPath;
         _enemy.Movement.FacesPath = false;
@@ -33,7 +40,8 @@ public class AttackState : IEnemyState
     /// <summary>
     /// Leaves for Idle when the target is lost, and for Reposition when too close or out of sight. Otherwise turns
     /// toward the target and lets the current attack finish. After that, goes back to Chase once the target is more
-    /// than ChaseState.AttackMargin past MaxRange, or starts the next attack.
+    /// than ChaseState.AttackMargin past MaxRange, or starts the next attack once its reaction time has passed and
+    /// EnemyCoordinator allows it.
     /// </summary>
     public void Tick(float dt)
     {
@@ -68,9 +76,18 @@ public class AttackState : IEnemyState
             _enemy.ReturnToStateAnimation();
         }
 
+        if (Time.time < _readyTime)
+            return;
+
         EnemyAttack next = _enemy.SelectAttack();
         if (next == null || !next.CanAttack)
             return;
+
+        if (!EnemyCoordinator.TryClaimAttack(_enemy))
+        {
+            _readyTime = Time.time + Random.Range(MinRetryDelay, MaxRetryDelay);
+            return;
+        }
 
         _currentAttack = next;
         _currentAttack.StartAttack();
