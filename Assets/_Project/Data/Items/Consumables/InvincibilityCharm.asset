@@ -15,10 +15,10 @@ MonoBehaviour:
   _displayName: Invincibility Charm
   _description: The player can't take damage for 8 s. The ability holds an invincibility
     token from Health while it lasts.
-  _icon: {fileID: 0}
+  _icon: {fileID: 21300000, guid: 981b04d1c63d48f4095e7c354aa08727, type: 3}
   _category: 1
   _rarity: 3
   _modifiers: []
   _duration: 8
   _instantHeal: 0
-  _abilityPrefab: {fileID: 0}
+  _abilityPrefab: {fileID: 4631258368612669702, guid: e15416ac1ba7d01458da8677c037c385, type: 3}
