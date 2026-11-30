@@ -359,6 +359,8 @@ public class GameManager : MGR<GameManager>
             return false;
         }
 
+        SoundController.Instance.PlaySFX("Equip Part");
+        
         _rewardPool.PickReward(index);
         FinishRewards();
         return true;
