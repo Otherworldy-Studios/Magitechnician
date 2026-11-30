@@ -166,6 +166,7 @@ MonoBehaviour:
   _damageMultiplier: 1
   _windUpMultiplier: 1
   _cooldownMultiplier: 1
+  _cooldownVariation: 0.2
   _recoveryTime: 0
   _attackSoundName: 
   _windUpSoundName: 
@@ -603,6 +604,7 @@ MonoBehaviour:
   _damageMultiplier: 1
   _windUpMultiplier: 1
   _cooldownMultiplier: 1
+  _cooldownVariation: 0.2
   _recoveryTime: 0
   _attackSoundName: 
   _windUpSoundName: 
@@ -1163,6 +1165,7 @@ MonoBehaviour:
   _damageMultiplier: 1
   _windUpMultiplier: 1
   _cooldownMultiplier: 1
+  _cooldownVariation: 0.2
   _recoveryTime: 0
   _attackSoundName: 
   _windUpSoundName: 
