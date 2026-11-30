@@ -46,5 +46,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BlastPowder
   _explosionRadius: 1.5
   _explosionDamage: 10
-  _explosionEffectPrefab: {fileID: 0}
+  _explosionEffectPrefab: {fileID: 1833268098726028, guid: f72f0eb4a0fb5934fab797add8da8711, type: 3}
   _effectLifetime: 2
