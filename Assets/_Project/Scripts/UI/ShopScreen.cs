@@ -225,7 +225,7 @@ public class ShopScreen : UIScreen
 
         if (_errorFeedback != null)
         {
-            _errorFeedback.PlayFeedbacks();
+            _errorFeedback?.PlayFeedbacks();
         }
     }
 }

@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using MoreMountains.Feedbacks;
 using Sirenix.OdinInspector;
 using UnityEngine;
 using Random = UnityEngine.Random;
@@ -26,6 +27,7 @@ public class Gun : MonoBehaviour
 
     [Tooltip("Found in parents if empty. Equipping goes through PlayerRoot.ApplyModifiers and AddAbility.")]
     [SerializeField] private PlayerRoot _player;
+    [SerializeField] private MMF_Player _shootFeedback;
 
     // The gun reads these stats from its own Stats.
     [Header("Stats")]
@@ -80,6 +82,8 @@ public class Gun : MonoBehaviour
     public float Range => ReadStat(_rangeStat, DefaultRange);
     /// <summary>The bullet's radius, from the projectile prefab. Shoot passes it to CrossHairAim.</summary>
     public float BulletRadius => _projectilePrefab != null ? _projectilePrefab.Radius : 0f;
+    [SerializeField] LeftHandIK _leftHandIK;
+    [SerializeField] Transform _defaultGripPoint;
 
     private void Awake()
     {
@@ -90,6 +94,7 @@ public class Gun : MonoBehaviour
         if (!_player) _player = GetComponentInParent<PlayerRoot>();
 
         _defaultMuzzle = _muzzle;
+       // _leftHandIK.SetDefaultPoint( _defaultGripPoint );
     }
 
     // BuildGun runs here instead of Awake, so PlayerRoot.Awake has handed out the Stats before parts apply modifiers.
@@ -168,14 +173,18 @@ public class Gun : MonoBehaviour
         _equippedParts[part.PartType] = part;
 
         SpawnPartModel(part);
-
+       // if(part.PartType == GunPartType.Barrel)
+       // {
+        //    GameObject gripPoint = GameObject.Find("LeftHandGrip");
+        //    _leftHandIK.SetPoint(gripPoint.transform);
+        //}
         // PlayerRoot sends each modifier to the gun's or the player's Stats, with the part as the source.
         if (_player != null)
         {
             _player.ApplyModifiers(part);
             _player.AddAbility(part);
         }
-
+        SoundController.Instance.PlaySFX("Equip Part");
         RefreshFireMode(); // A new barrel can change the fire mode.
 
         OnPartsChanged?.Invoke();
@@ -264,7 +273,7 @@ public class Gun : MonoBehaviour
             DamageDirection = rotation * Vector3.forward,
             DamageType = GetDamageType()
         };
-
+        _shootFeedback?.PlayFeedbacks();
         // Instantiate until projectiles are pooled. The callback fires OnDamageDealt when the bullet hits.
         Projectile projectile = Instantiate(_projectilePrefab, aim.Origin, rotation);
         projectile.Initialize(damageInfo, bulletSpeed, range, (target, info) => OnDamageDealt?.Invoke(target, info));

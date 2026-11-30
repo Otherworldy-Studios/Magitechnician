@@ -50,6 +50,7 @@ GameObject:
   - component: {fileID: 8233628497874900800}
   - component: {fileID: 5364625785115236754}
   - component: {fileID: 7878494441250170318}
+  - component: {fileID: 7187213366905782554}
   m_Layer: 8
   m_Name: SkeletalOrc
   m_TagString: Untagged
@@ -70,6 +71,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 994942785264531575}
   - {fileID: 5430220318058216811}
   - {fileID: 8893645873114391918}
   - {fileID: 8858805912047406342}
@@ -150,6 +152,7 @@ MonoBehaviour:
   <MaxHealth>k__BackingField: 100
   _stats: {fileID: 8233628497874900800}
   _maxHealthStat: {fileID: 11400000, guid: f0df77d7a2ada4e8a8500c77798eeeb1, type: 2}
+  _damageSound: Orc Hurt
 --- !u!114 &3057170392453508612
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -266,6 +269,52 @@ MonoBehaviour:
   _moveZParameter: MoveZ
   _normalizeBySpeed: 1
   _parameterDampTime: 0.1
+--- !u!114 &7187213366905782554
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2388446690337244350}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81a5793bae453bf48a3636c5a006ec38, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyHitReaction
+  _hitFeedbacks: {fileID: 4563333686364484731}
+  _knockbackMultiplier: 1
+  _hitDistance: 0.5
+  _hitDuration: 0.12
+  _killDistance: 2
+  _killDuration: 0.25
+  _knockbackCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 2
+      outSlope: 2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _knockbackCooldown: 0.25
+  _resistancePerPush: 0.3
+  _resistanceRecoveryTime: 1.5
+  _ignoreWhileAttacking: 1
 --- !u!1 &4793197385016622477
 GameObject:
   m_ObjectHideFlags: 0
@@ -315,10 +364,485 @@ MonoBehaviour:
   _windUpMultiplier: 1
   _cooldownMultiplier: 1.5
   _recoveryTime: 0.7
+  _attackSoundName: Orc Attack
+  _windUpSoundName: Orc Wind Up
   _projectilePrefab: {fileID: 7954930404170188681, guid: 974e907fa540330418a64fb30ddcaad0, type: 3}
   _firePoint: {fileID: 3223711649901271988}
   _projectileSpeed: 40
   _projectileRange: 100
+--- !u!1 &6363030737611676818
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 994942785264531575}
+  - component: {fileID: 4563333686364484731}
+  m_Layer: 8
+  m_Name: DamageFeedback
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &994942785264531575
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6363030737611676818}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.0016067827, y: 0.0020342234, z: -0.0048487233, w: 0.9999849}
+  m_LocalPosition: {x: 2.7414236, y: -0.061167274, z: 10.8215475}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8107900298812879262}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4563333686364484731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6363030737611676818}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6da43522623d4704e979466dc7650b65, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: MoreMountains.Tools::MoreMountains.Feedbacks.MMF_Player
+  Feedbacks: []
+  InitializationMode: 2
+  AutoInitialization: 1
+  SafeMode: 3
+  Direction: 0
+  AutoChangeDirectionOnEnd: 0
+  AutoPlayOnStart: 0
+  AutoPlayOnEnable: 0
+  ForceTimescaleMode: 0
+  ForcedTimescaleMode: 1
+  DurationMultiplier: 1
+  TimescaleMultiplier: 1
+  RandomizeDuration: 0
+  RandomDurationMultiplier: {x: 0.5, y: 1.5}
+  DisplayFullDurationDetails: 0
+  PlayerTimescaleMode: 0
+  OnlyPlayIfWithinRange: 0
+  RangeCenter: {fileID: 0}
+  RangeDistance: 5
+  UseRangeFalloff: 0
+  RangeFalloff:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  RemapRangeFalloff: {x: 0, y: 1}
+  IgnoreRangeEvents: 0
+  CooldownDuration: 0
+  InitialDelay: 0
+  CanPlay: 1
+  CanPlayWhileAlreadyPlaying: 1
+  ChanceToPlay: 100
+  FeedbacksIntensity: 1
+  Events:
+    TriggerMMFeedbacksEvents: 0
+    TriggerUnityEvents: 1
+    OnPlay:
+      m_PersistentCalls:
+        m_Calls: []
+    OnPause:
+      m_PersistentCalls:
+        m_Calls: []
+    OnStop:
+      m_PersistentCalls:
+        m_Calls: []
+    OnResume:
+      m_PersistentCalls:
+        m_Calls: []
+    OnChangeDirection:
+      m_PersistentCalls:
+        m_Calls: []
+    OnComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    OnRestoreInitialValues:
+      m_PersistentCalls:
+        m_Calls: []
+    OnSkipToTheEnd:
+      m_PersistentCalls:
+        m_Calls: []
+    OnInitializationComplete:
+      m_PersistentCalls:
+        m_Calls: []
+    OnEnable:
+      m_PersistentCalls:
+        m_Calls: []
+    OnDisable:
+      m_PersistentCalls:
+        m_Calls: []
+  DebugActive: 0
+  InScriptDrivenPause: 0
+  FeedbacksList:
+  - rid: 7069324978405507144
+  - rid: 7069324978405507145
+  KeepPlayModeChanges: 0
+  PerformanceMode: 0
+  RestoreInitialValuesOnDisable: 0
+  StopFeedbacksOnDisable: 0
+  PlayCount: 0
+  MMF_ChannelMode: 0
+  MMF_Channel: 0
+  MMF_ChannelDefinition: {fileID: 0}
+  references:
+    version: 2
+    RefIds:
+    - rid: 7069324978405507144
+      type: {class: MMF_Scale, ns: MoreMountains.Feedbacks, asm: MoreMountains.Tools}
+      data:
+        Active: 1
+        UniqueID: 824630927
+        Label: Scale
+        OriginalLabel: Scale
+        ChannelMode: 0
+        Channel: 0
+        MMChannelDefinition: {fileID: 0}
+        Chance: 100
+        Timing:
+          TimescaleMode: 0
+          ExcludeFromHoldingPauses: 0
+          ContributeToTotalDuration: 1
+          InitialDelay: 0
+          CooldownDuration: 0
+          InterruptsOnStop: 1
+          NumberOfRepeats: 0
+          RepeatForever: 0
+          DelayBetweenRepeats: 1
+          PlayCount: 0
+          LimitPlayCount: 0
+          MaxPlayCount: 3
+          SetPlayCountToZeroOnReset: 0
+          MMFeedbacksDirectionCondition: 0
+          PlayDirection: 0
+          ConstantIntensity: 0
+          UseIntensityInterval: 0
+          IntensityIntervalMin: 0
+          IntensityIntervalMax: 0
+          Sequence: {fileID: 0}
+          TrackID: 0
+          Quantized: 0
+          TargetBPM: 120
+        AutomatedTargetAcquisition:
+          Mode: 0
+          ChildIndex: 0
+        RandomizeOutput: 0
+        RandomMultiplier: {x: 0.8, y: 1}
+        RandomizeDuration: 0
+        RandomDurationMultiplier: {x: 0.5, y: 2}
+        UseRange: 0
+        RangeDistance: 5
+        UseRangeFalloff: 0
+        RangeFalloff:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        RemapRangeFalloff: {x: 0, y: 1}
+        AutomaticShakerSetupButton:
+          ButtonText: 
+        Owner: {fileID: 4563333686364484731}
+        DebugActive: 0
+        Mode: 0
+        AnimateScaleTarget: {fileID: 8858805912047406342}
+        MovementMode: 0
+        AnimateScaleDuration: 0.1
+        AnimatePositionSpeed: 1
+        RemapCurveZero: 1
+        RemapCurveOne: 1.15
+        Offset: 0
+        AnimateX: 1
+        AnimateScaleTweenX:
+          MMTweenDefinitionType: 1
+          MMTweenCurve: 4
+          Curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 0.3
+              value: 1.5
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          Initialized: 0
+          ConditionPropertyName: AnimateX
+          EnumConditionPropertyName: 
+          EnumConditions: 0000000000000000000000000000000000000000000000000000000000000000
+        AnimateY: 1
+        AnimateScaleTweenY:
+          MMTweenDefinitionType: 1
+          MMTweenCurve: 4
+          Curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 0.3
+              value: 1.5
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          Initialized: 0
+          ConditionPropertyName: AnimateY
+          EnumConditionPropertyName: 
+          EnumConditions: 0000000000000000000000000000000000000000000000000000000000000000
+        AnimateZ: 1
+        AnimateScaleTweenZ:
+          MMTweenDefinitionType: 1
+          MMTweenCurve: 4
+          Curve:
+            serializedVersion: 2
+            m_Curve:
+            - serializedVersion: 3
+              time: 0
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 0.3
+              value: 1.5
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            - serializedVersion: 3
+              time: 1
+              value: 0
+              inSlope: 0
+              outSlope: 0
+              tangentMode: 0
+              weightedMode: 0
+              inWeight: 0
+              outWeight: 0
+            m_PreInfinity: 2
+            m_PostInfinity: 2
+            m_RotationOrder: 4
+          Initialized: 0
+          ConditionPropertyName: AnimateZ
+          EnumConditionPropertyName: 
+          EnumConditions: 0000000000000000000000000000000000000000000000000000000000000000
+        UniformScaling: 1
+        AllowAdditivePlays: 0
+        DetermineScaleOnPlay: 0
+        DestinationScale: {x: 0.5, y: 0.5, z: 0.5}
+        AnimateScaleX:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        AnimateScaleY:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        AnimateScaleZ:
+          serializedVersion: 2
+          m_Curve: []
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    - rid: 7069324978405507145
+      type: {class: MMF_Flicker, ns: MoreMountains.Feedbacks, asm: MoreMountains.Tools}
+      data:
+        Active: 1
+        UniqueID: -1870875156
+        Label: Flicker
+        OriginalLabel: Flicker
+        ChannelMode: 0
+        Channel: 0
+        MMChannelDefinition: {fileID: 0}
+        Chance: 100
+        Timing:
+          TimescaleMode: 0
+          ExcludeFromHoldingPauses: 0
+          ContributeToTotalDuration: 1
+          InitialDelay: 0
+          CooldownDuration: 0
+          InterruptsOnStop: 1
+          NumberOfRepeats: 0
+          RepeatForever: 0
+          DelayBetweenRepeats: 1
+          PlayCount: 0
+          LimitPlayCount: 0
+          MaxPlayCount: 3
+          SetPlayCountToZeroOnReset: 0
+          MMFeedbacksDirectionCondition: 0
+          PlayDirection: 0
+          ConstantIntensity: 0
+          UseIntensityInterval: 0
+          IntensityIntervalMin: 0
+          IntensityIntervalMax: 0
+          Sequence: {fileID: 0}
+          TrackID: 0
+          Quantized: 0
+          TargetBPM: 120
+        AutomatedTargetAcquisition:
+          Mode: 0
+          ChildIndex: 0
+        RandomizeOutput: 0
+        RandomMultiplier: {x: 0.8, y: 1}
+        RandomizeDuration: 0
+        RandomDurationMultiplier: {x: 0.5, y: 2}
+        UseRange: 0
+        RangeDistance: 5
+        UseRangeFalloff: 0
+        RangeFalloff:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 0
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+        RemapRangeFalloff: {x: 0, y: 1}
+        AutomaticShakerSetupButton:
+          ButtonText: 
+        Owner: {fileID: 4563333686364484731}
+        DebugActive: 0
+        BoundRenderer: {fileID: 847828545161717873}
+        ExtraBoundRenderers:
+        - {fileID: 8592796609301859954}
+        - {fileID: 4690821371883172974}
+        - {fileID: 2914378128825634210}
+        - {fileID: 9083248994409051189}
+        - {fileID: 7156199620110136542}
+        - {fileID: 7354562738471572480}
+        - {fileID: 1111311832267545234}
+        - {fileID: 6366369305204026923}
+        - {fileID: 3881646633257154268}
+        - {fileID: 996705346345238334}
+        - {fileID: 820481085841487818}
+        - {fileID: 778056123144094377}
+        - {fileID: 506460906098795165}
+        - {fileID: 3120458575816086782}
+        Mode: 1
+        PropertyName: _BaseColor
+        FlickerDuration: 0.08
+        FlickerPeriod: 0.04
+        FlickerColor: {r: 1, g: 1, b: 1, a: 1}
+        MaterialIndexes: 
+        UseMaterialPropertyBlocks: 0
+        SpriteRendererTextureProperty: _MainTex
 --- !u!1 &7207527392656566856
 GameObject:
   m_ObjectHideFlags: 0
@@ -581,6 +1105,71 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 4966346911752845604}
   m_SourcePrefab: {fileID: 100100000, guid: 89a622c363359734ab6969077ba4d160, type: 3}
+--- !u!137 &506460906098795165 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 8826276769237436528, guid: 89a622c363359734ab6969077ba4d160, type: 3}
+  m_PrefabInstance: {fileID: 9041667260628478701}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &778056123144094377 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 8626154274752587844, guid: 89a622c363359734ab6969077ba4d160, type: 3}
+  m_PrefabInstance: {fileID: 9041667260628478701}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &820481085841487818 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 8509722215188012327, guid: 89a622c363359734ab6969077ba4d160, type: 3}
+  m_PrefabInstance: {fileID: 9041667260628478701}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &847828545161717873 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -666985854777507172, guid: 89a622c363359734ab6969077ba4d160, type: 3}
+  m_PrefabInstance: {fileID: 9041667260628478701}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &996705346345238334 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -1103533311979301421, guid: 89a622c363359734ab6969077ba4d160, type: 3}
+  m_PrefabInstance: {fileID: 9041667260628478701}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &1111311832267545234 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 8220855265263939711, guid: 89a622c363359734ab6969077ba4d160, type: 3}
+  m_PrefabInstance: {fileID: 9041667260628478701}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &2914378128825634210 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 6128140153830238031, guid: 89a622c363359734ab6969077ba4d160, type: 3}
+  m_PrefabInstance: {fileID: 9041667260628478701}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &3120458575816086782 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 6211709621222833683, guid: 89a622c363359734ab6969077ba4d160, type: 3}
+  m_PrefabInstance: {fileID: 9041667260628478701}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &3881646633257154268 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 5234332288995040305, guid: 89a622c363359734ab6969077ba4d160, type: 3}
+  m_PrefabInstance: {fileID: 9041667260628478701}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &4690821371883172974 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 4351411106470829699, guid: 89a622c363359734ab6969077ba4d160, type: 3}
+  m_PrefabInstance: {fileID: 9041667260628478701}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &6366369305204026923 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: -6547223059409353530, guid: 89a622c363359734ab6969077ba4d160, type: 3}
+  m_PrefabInstance: {fileID: 9041667260628478701}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &7156199620110136542 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 2176815132149620275, guid: 89a622c363359734ab6969077ba4d160, type: 3}
+  m_PrefabInstance: {fileID: 9041667260628478701}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &7354562738471572480 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 1975624138616094445, guid: 89a622c363359734ab6969077ba4d160, type: 3}
+  m_PrefabInstance: {fileID: 9041667260628478701}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &8195176546185975740 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 89a622c363359734ab6969077ba4d160, type: 3}
@@ -608,8 +1197,18 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!137 &8592796609301859954 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 740220410705241247, guid: 89a622c363359734ab6969077ba4d160, type: 3}
+  m_PrefabInstance: {fileID: 9041667260628478701}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &8858805912047406342 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 89a622c363359734ab6969077ba4d160, type: 3}
+  m_PrefabInstance: {fileID: 9041667260628478701}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &9083248994409051189 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 248923531933834968, guid: 89a622c363359734ab6969077ba4d160, type: 3}
   m_PrefabInstance: {fileID: 9041667260628478701}
   m_PrefabAsset: {fileID: 0}

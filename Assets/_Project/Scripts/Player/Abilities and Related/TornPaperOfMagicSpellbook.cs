@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class TornPaperOfMagicSpellbook : ItemAbility
 {
+    [Header("Ability Stats")]
     [SerializeField] private int _damageAmount = 10;
     [SerializeField] private float _time = 3f;
     

@@ -64,7 +64,7 @@ public class CurrencyDisplay : MonoBehaviour
     private void HandleCrystalsChanged(int newAmount)
     {
         _currencyText.text = newAmount.ToString();
-        _crystalPopFeedback.PlayFeedbacks(); //trigger bump animation
+        _crystalPopFeedback?.PlayFeedbacks(); //trigger bump animation
     }
 
     /// <summary>Disconnects from the current player, if any.</summary>

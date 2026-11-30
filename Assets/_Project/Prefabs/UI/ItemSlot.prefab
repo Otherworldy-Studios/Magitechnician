@@ -186,6 +186,10 @@ MonoBehaviour:
   _selectedHighlight: {fileID: 2920722972132913870}
   _rarityBorder: {fileID: 2333841920466958147}
   _selectionFeedback: {fileID: 8902867607508362462}
+  _rarity: {fileID: 0}
+  _name: {fileID: 0}
+  shopSlot: 0
+  _crystalColor: {r: 0, g: 0, b: 0, a: 0}
 --- !u!114 &8902867607508362462
 MonoBehaviour:
   m_ObjectHideFlags: 0

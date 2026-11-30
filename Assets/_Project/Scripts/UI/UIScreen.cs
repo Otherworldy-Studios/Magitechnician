@@ -9,7 +9,7 @@ using System.Collections;
 public abstract class UIScreen : MonoBehaviour
 {
     [Tooltip("Shows and frees the cursor while this screen is up.")]
-    [SerializeField, FormerlySerializedAs("showsCursor")] private bool _showsCursor;
+    [SerializeField, FormerlySerializedAs("showsCursor")] private bool _showsCursor = true;
 
     [SerializeField] private float _fadeDuration = 0.2f;
 

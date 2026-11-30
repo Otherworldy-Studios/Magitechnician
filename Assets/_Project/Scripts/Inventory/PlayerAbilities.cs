@@ -185,9 +185,9 @@ public class PlayerAbilities : MonoBehaviour
     {
         if (_testGunPart)
             Remove(_testGunPart);
-        else if (_testCharm)
+        if (_testCharm)
             Remove(_testCharm);
-        else if (_testConsumable)
+        if (_testConsumable)
             Remove(_testConsumable);
     }
 

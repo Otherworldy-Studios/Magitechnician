@@ -21,8 +21,12 @@ public abstract class EnemyAttack : MonoBehaviour
     [SerializeField, Min(0f)] private float _windUpMultiplier = 1f;
     [Tooltip("Times the enemy's Cooldown Time stat. The cooldown starts after the recovery.")]
     [SerializeField, Min(0f)] private float _cooldownMultiplier = 1f;
+    [Tooltip("Each cooldown is randomly up to this fraction longer or shorter, so enemies with the same stats drift out of step. 0.2 is plus or minus 20%.")]
+    [SerializeField, Range(0f, 0.5f)] private float _cooldownVariation = 0.2f;
     [Tooltip("Seconds the attack keeps running after the hit, so the rest of the animation plays before the enemy goes back to CombatIdle. Set it to the clip's length minus the time the hit ends.")]
     [SerializeField, Min(0f)] private float _recoveryTime;
+    [SerializeField] private string _attackSoundName;
+    [SerializeField] private string _windUpSoundName;
 
     private float _nextAttackTime;     // Time.time when the cooldown ends.
     private Coroutine _attackRoutine;  // The running AttackRoutine, kept so CancelAttack can stop it.
@@ -41,8 +45,12 @@ public abstract class EnemyAttack : MonoBehaviour
     /// <summary>This attack's damage: the enemy's Attack Damage stat times Damage Multiplier, rounded.</summary>
     protected int Damage => Mathf.RoundToInt(Owner.AttackDamage * _damageMultiplier);
 
-    /// <summary>Seconds before this attack can start again: the Cooldown Time stat times Cooldown Multiplier and the enemy's CooldownScale.</summary>
-    private float Cooldown => Owner.CooldownTime * _cooldownMultiplier * Owner.CooldownScale;
+    /// <summary>
+    /// Seconds before this attack can start again: the Cooldown Time stat times Cooldown Multiplier and the enemy's
+    /// CooldownScale, randomly varied by Cooldown Variation. Each read picks a new value.
+    /// </summary>
+    private float Cooldown => Owner.CooldownTime * _cooldownMultiplier * Owner.CooldownScale *
+                              UnityEngine.Random.Range(1f - _cooldownVariation, 1f + _cooldownVariation);
 
     /// <summary>Fires when an attack's wind-up starts. DarkKnight counts its swings from it.</summary>
     public event Action OnAttackWindUpStarted;
@@ -102,10 +110,16 @@ public abstract class EnemyAttack : MonoBehaviour
     }
 
     /// <summary>Runs when the wind-up starts, before OnAttackWindUpStarted, such as to show a telegraph.</summary>
-    protected virtual void StartWindUp() { }
+    protected virtual void StartWindUp()
+    {
+        PlaySound(_windUpSoundName);
+    }
 
     /// <summary>Deals the attack's damage. Each attack type decides how.</summary>
-    protected abstract void PerformAttack();
+    protected virtual void PerformAttack()
+    {
+        PlaySound(_attackSoundName);
+    }
 
     /// <summary>Seconds the attack stays active after PerformAttack. 0 by default.</summary>
     protected virtual float AttackDuration => 0f;
@@ -116,6 +130,12 @@ public abstract class EnemyAttack : MonoBehaviour
     protected virtual void OnDisable()
     {
         CancelAttack();
+    }
+
+    private void PlaySound(string soundName)
+    {
+        if (!string.IsNullOrWhiteSpace(soundName) && SoundController.HasInstance)
+            SoundController.Instance.PlaySFX(soundName, transform.position);
     }
 
     private IEnumerable<string> GetStateNames()

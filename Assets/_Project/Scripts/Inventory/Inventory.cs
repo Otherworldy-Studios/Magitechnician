@@ -312,7 +312,11 @@ public class Inventory : SerializedMonoBehaviour
             StartCoroutine(RemoveAfter(source, consumable.Duration, consumable));
 
         if(_consumableUseParticles != null)
-            Instantiate(_consumableUseParticles, transform.position, Quaternion.identity);
+        {
+            ParticleSystem particles = Instantiate(_consumableUseParticles, transform.position, Quaternion.identity);
+            Destroy(particles,0.09f);
+        }
+         
         
         _consumables.RemoveAt(index);
         OnInventoryChanged?.Invoke();

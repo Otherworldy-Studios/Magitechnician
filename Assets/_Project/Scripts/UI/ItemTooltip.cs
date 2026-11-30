@@ -42,8 +42,27 @@ public class ItemTooltip : MonoBehaviour
 
         if (_rarity != null)
         {
-            _rarity.text = item != null ? item.Rarity.ToString() : "";
-            _rarity.color = _name.color;
+            if(item != null)
+            {
+                if (item.Category == ItemCategory.GunPart)
+                {
+                    GunPart part = item as GunPart;
+                    _rarity.text = item != null ? item.Rarity.ToString() + " • " + part.PartType.ToString() : "";
+                    _rarity.color = _name.color;
+                }
+                else if (item.Category == ItemCategory.Charm)
+                {
+                    _rarity.text = item != null ? item.Rarity.ToString() + " • Charm" : "";
+                    _rarity.color = _name.color;
+                }
+                else
+                {
+                    _rarity.text = item != null ? item.Rarity.ToString() + " • Consumable" : "";
+                    _rarity.color = _name.color;
+                }
+            }
+           
+           
         }
 
         if (_icon != null)
