@@ -44760,6 +44760,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 4803880940510202890}
     m_Modifications:
+    - target: {fileID: 936629045255304559, guid: ab09df2d4b7a57c419c1ad15c73053aa, type: 3}
+      propertyPath: _possibleConsumables.Array.size
+      value: 16
+      objectReference: {fileID: 0}
+    - target: {fileID: 936629045255304559, guid: ab09df2d4b7a57c419c1ad15c73053aa, type: 3}
+      propertyPath: '_possibleConsumables.Array.data[15]'
+      value: 
+      objectReference: {fileID: 11400000, guid: ba38b3ff2aa0d24458714ee8b35f06c8, type: 2}
     - target: {fileID: 3175618597742203293, guid: ab09df2d4b7a57c419c1ad15c73053aa, type: 3}
       propertyPath: m_LocalPosition.y
       value: 9.64
