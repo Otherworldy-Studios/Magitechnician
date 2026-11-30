@@ -184,7 +184,6 @@ public class Gun : MonoBehaviour
             _player.ApplyModifiers(part);
             _player.AddAbility(part);
         }
-        SoundController.Instance.PlaySFX("Equip Part");
         RefreshFireMode(); // A new barrel can change the fire mode.
 
         OnPartsChanged?.Invoke();
