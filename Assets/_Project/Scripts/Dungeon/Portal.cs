@@ -76,7 +76,7 @@ namespace _Project.Scripts.Dungeon
 
             if (spawner == null)
                 return;
-            SoundController.Instance.PlaySFX("Teleport");
+
             spawner.TeleportToRoom(_connected);
             _connected.EnterRoom();
         }

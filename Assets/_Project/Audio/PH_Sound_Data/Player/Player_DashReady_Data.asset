@@ -20,8 +20,8 @@ MonoBehaviour:
   RandomUnique: 0
   MinVolume: 1
   MaxVolume: 1
-  MinPitch: 0.22
-  MaxPitch: 0.49
+  MinPitch: 1
+  MaxPitch: 1
   PlaybackTime: {x: 0, y: 0}
   PlaybackDuration: {x: 0, y: 0}
   MmSoundManagerTrack: 0

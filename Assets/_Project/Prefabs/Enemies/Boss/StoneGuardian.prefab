@@ -769,7 +769,7 @@ MonoBehaviour:
     - rid: 7069324978405507144
       type: {class: MMF_Scale, ns: MoreMountains.Feedbacks, asm: MoreMountains.Tools}
       data:
-        Active: 0
+        Active: 1
         UniqueID: 824630927
         Label: Scale
         OriginalLabel: Scale
@@ -846,7 +846,7 @@ MonoBehaviour:
         AnimateScaleDuration: 0.1
         AnimatePositionSpeed: 1
         RemapCurveZero: 1
-        RemapCurveOne: 1.02
+        RemapCurveOne: 1.15
         Offset: 0
         AnimateX: 1
         AnimateScaleTweenX:

@@ -108,8 +108,6 @@ MonoBehaviour:
     _soundData: {fileID: 11400000, guid: 544036768d5d17847979b32aa8a009de, type: 2}
   - _name: Equip Part
     _soundData: {fileID: 11400000, guid: 23ccbe0c45258bf4399709843b6cd455, type: 2}
-  - _name: Teleport
-    _soundData: {fileID: 11400000, guid: d7b3a24861788d34fa6b0e135d186a17, type: 2}
   _musicTracks:
   - _name: Hub1
     _soundData: {fileID: 11400000, guid: f4f60057f71d4b14d9be79d0041673c0, type: 2}

@@ -7,13 +7,8 @@ public class VolumeText : MonoBehaviour
     [SerializeField] Slider slider;
     [SerializeField] TMP_Text text;
 
-
-    public void OnEnable()
+    private void Update()
     {
-        text.text = ((int)(slider.value * 10)).ToString();
-    }
-    public void UpdateNum()
-    {
-        text.text = ((int)(slider.value * 10)).ToString();
+        text.text = (slider.value * 10).ToString();
     }
 }

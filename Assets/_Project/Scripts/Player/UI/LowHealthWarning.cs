@@ -14,7 +14,6 @@ public class LowHealthWarning : MonoBehaviour
     [Header("References")]
     [Tooltip("The Animator on FX_FantasyWarrior_Damage_Vignette_01.")]
     [SerializeField] private Animator _vignetteAnimator;
-    [SerializeField] private GameObject _vignette;
 
     private static readonly int Active = Animator.StringToHash("Active"); // Bool parameter on the vignette's Animator.
 
@@ -106,7 +105,6 @@ public class LowHealthWarning : MonoBehaviour
 
     private void SetWarning(bool on)
     {
-        _vignette.SetActive(on);
         if (_vignetteAnimator != null)
         {
             _vignetteAnimator.SetBool(Active, on);

@@ -36,12 +36,8 @@ public class UIManager : MGR<UIManager>
     [SerializeField] private ChestLootScreen _chestLootScreen;
     [Tooltip("Found among the child screens if empty.")]
     [SerializeField] private HUDScreen _hudScreen;
-    [Tooltip("Found among the child screens if empty. Keep it last in the canvas so it draws over every other screen.")]
-    [SerializeField] private LoadingScreen _loadingScreen;
     [Tooltip("Shown in the Inspector for debugging. Don't set it by hand.")]
     [SerializeField] private UIStates _currentState;
-
-    private bool _isLoadingShown;
 
     /// <summary>Resume was pressed. GameManager toggles the pause.</summary>
     public static event Action<bool> OnPauseRequested;
@@ -67,7 +63,6 @@ public class UIManager : MGR<UIManager>
 
         _screenList = new List<UIScreen>(GetComponentsInChildren<UIScreen>(true));
         FindHUD();
-        if (_loadingScreen == null) _loadingScreen = GetComponentInChildren<LoadingScreen>(true);
         HideAllScreens();
 
         // Starting Play mode in any scene other than the main menu goes straight to gameplay, which locks the cursor.
@@ -265,33 +260,10 @@ public class UIManager : MGR<UIManager>
     {
         foreach (UIScreen screen in _screenList)
         {
-            if (_isLoadingShown && screen == _loadingScreen) continue;
-
             if (hideHUD || screen is not HUDScreen)
             {
                 screen.Hide();
             }
-        }
-    }
-
-    public void ShowLoading(bool show)
-    {
-        if (_loadingScreen == null)
-        {
-            if (show) Debug.LogWarning("UIManager has no LoadingScreen. Add one under the Managers prefab's canvas.", this);
-            return;
-        }
-
-        _isLoadingShown = show;
-
-        if (show)
-        {
-            _loadingScreen.transform.SetAsLastSibling();
-            ShowScreen(_loadingScreen);
-        }
-        else
-        {
-            HideScreen(_loadingScreen);
         }
     }
 
@@ -356,8 +328,7 @@ public class UIManager : MGR<UIManager>
     }
 
     /// <summary>
-    /// Shows the pause menu when the game pauses and goes back to gameplay when it unpauses. Ignored while the reward,
-    /// chest loot, shop, or charm screen is open. Runs on GameManager.OnPauseToggled.
+    /// Called when GM invokes the pause request
     /// </summary>
     private void HandlePause(bool isPaused)
     {
