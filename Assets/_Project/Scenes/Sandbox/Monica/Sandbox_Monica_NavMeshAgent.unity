@@ -806,6 +806,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PH_DummyEnemy (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 8005415382955130048, guid: f838e3fededa8ab4392d86a9874d060e, type: 3}
+      propertyPath: <CurrentHealth>k__BackingField
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 8400924792802622432, guid: f838e3fededa8ab4392d86a9874d060e, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -912,6 +916,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PH_DummyEnemy (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 8005415382955130048, guid: f838e3fededa8ab4392d86a9874d060e, type: 3}
+      propertyPath: <CurrentHealth>k__BackingField
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 8400924792802622432, guid: f838e3fededa8ab4392d86a9874d060e, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -955,10 +963,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b06e553427b49d09b00cc32418a1e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ArcProjectileAttack
+  _animationState: Attack
+  _damageMultiplier: 1
+  _windUpMultiplier: 1
+  _cooldownMultiplier: 1
+  _cooldownVariation: 0.2
+  _recoveryTime: 0
+  _attackSoundName: 
+  _windUpSoundName: 
   _cannonballPrefab: {fileID: 96595193664342919, guid: b3ac98b399c06411785d3b65c30c7f32, type: 3}
   _firePoint: {fileID: 1368660896}
   _launchAngle: 55
   _projectileRange: 100
+  _landingMarkerPrefab: {fileID: 0}
+  _healingPoolPrefab: {fileID: 0}
+  _groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  _groundCheckDistance: 5
 --- !u!114 &391300330
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -971,6 +993,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a54aca9562ee448acad141d952013d7c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileAttack
+  _animationState: Attack
+  _damageMultiplier: 1
+  _windUpMultiplier: 1
+  _cooldownMultiplier: 1
+  _cooldownVariation: 0.2
+  _recoveryTime: 0
+  _attackSoundName: 
+  _windUpSoundName: 
   _projectilePrefab: {fileID: 96595193664342919, guid: b3ac98b399c06411785d3b65c30c7f32, type: 3}
   _firePoint: {fileID: 1368660896}
   _projectileSpeed: 15
@@ -997,10 +1027,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b06e553427b49d09b00cc32418a1e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ArcProjectileAttack
+  _animationState: Attack
+  _damageMultiplier: 1
+  _windUpMultiplier: 1
+  _cooldownMultiplier: 1
+  _cooldownVariation: 0.2
+  _recoveryTime: 0
+  _attackSoundName: 
+  _windUpSoundName: 
   _cannonballPrefab: {fileID: 96595193664342919, guid: b3ac98b399c06411785d3b65c30c7f32, type: 3}
   _firePoint: {fileID: 1280798460}
   _launchAngle: 55
   _projectileRange: 100
+  _landingMarkerPrefab: {fileID: 0}
+  _healingPoolPrefab: {fileID: 0}
+  _groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  _groundCheckDistance: 5
 --- !u!114 &398052758
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1013,6 +1057,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a54aca9562ee448acad141d952013d7c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileAttack
+  _animationState: Attack
+  _damageMultiplier: 1
+  _windUpMultiplier: 1
+  _cooldownMultiplier: 1
+  _cooldownVariation: 0.2
+  _recoveryTime: 0
+  _attackSoundName: 
+  _windUpSoundName: 
   _projectilePrefab: {fileID: 96595193664342919, guid: b3ac98b399c06411785d3b65c30c7f32, type: 3}
   _firePoint: {fileID: 1280798460}
   _projectileSpeed: 15
@@ -2364,10 +2416,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b06e553427b49d09b00cc32418a1e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ArcProjectileAttack
+  _animationState: Attack
+  _damageMultiplier: 1
+  _windUpMultiplier: 1
+  _cooldownMultiplier: 1
+  _cooldownVariation: 0.2
+  _recoveryTime: 0
+  _attackSoundName: 
+  _windUpSoundName: 
   _cannonballPrefab: {fileID: 96595193664342919, guid: b3ac98b399c06411785d3b65c30c7f32, type: 3}
   _firePoint: {fileID: 452049426}
   _launchAngle: 55
   _projectileRange: 100
+  _landingMarkerPrefab: {fileID: 0}
+  _healingPoolPrefab: {fileID: 0}
+  _groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  _groundCheckDistance: 5
 --- !u!114 &1060434437
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2380,6 +2446,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a54aca9562ee448acad141d952013d7c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileAttack
+  _animationState: Attack
+  _damageMultiplier: 1
+  _windUpMultiplier: 1
+  _cooldownMultiplier: 1
+  _cooldownVariation: 0.2
+  _recoveryTime: 0
+  _attackSoundName: 
+  _windUpSoundName: 
   _projectilePrefab: {fileID: 96595193664342919, guid: b3ac98b399c06411785d3b65c30c7f32, type: 3}
   _firePoint: {fileID: 452049426}
   _projectileSpeed: 15
@@ -3124,6 +3198,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PH_DummyEnemy (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 8005415382955130048, guid: f838e3fededa8ab4392d86a9874d060e, type: 3}
+      propertyPath: <CurrentHealth>k__BackingField
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 8400924792802622432, guid: f838e3fededa8ab4392d86a9874d060e, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -3404,6 +3482,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PH_DummyEnemy (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 8005415382955130048, guid: f838e3fededa8ab4392d86a9874d060e, type: 3}
+      propertyPath: <CurrentHealth>k__BackingField
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 8400924792802622432, guid: f838e3fededa8ab4392d86a9874d060e, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -3447,10 +3529,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b06e553427b49d09b00cc32418a1e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ArcProjectileAttack
+  _animationState: Attack
+  _damageMultiplier: 1
+  _windUpMultiplier: 1
+  _cooldownMultiplier: 1
+  _cooldownVariation: 0.2
+  _recoveryTime: 0
+  _attackSoundName: 
+  _windUpSoundName: 
   _cannonballPrefab: {fileID: 96595193664342919, guid: b3ac98b399c06411785d3b65c30c7f32, type: 3}
   _firePoint: {fileID: 524765994}
   _launchAngle: 55
   _projectileRange: 100
+  _landingMarkerPrefab: {fileID: 0}
+  _healingPoolPrefab: {fileID: 0}
+  _groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  _groundCheckDistance: 5
 --- !u!114 &1519149816
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3463,6 +3559,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a54aca9562ee448acad141d952013d7c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileAttack
+  _animationState: Attack
+  _damageMultiplier: 1
+  _windUpMultiplier: 1
+  _cooldownMultiplier: 1
+  _cooldownVariation: 0.2
+  _recoveryTime: 0
+  _attackSoundName: 
+  _windUpSoundName: 
   _projectilePrefab: {fileID: 96595193664342919, guid: b3ac98b399c06411785d3b65c30c7f32, type: 3}
   _firePoint: {fileID: 524765994}
   _projectileSpeed: 15
@@ -3494,6 +3598,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a54aca9562ee448acad141d952013d7c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileAttack
+  _animationState: Attack
+  _damageMultiplier: 1
+  _windUpMultiplier: 1
+  _cooldownMultiplier: 1
+  _cooldownVariation: 0.2
+  _recoveryTime: 0
+  _attackSoundName: 
+  _windUpSoundName: 
   _projectilePrefab: {fileID: 96595193664342919, guid: b3ac98b399c06411785d3b65c30c7f32, type: 3}
   _firePoint: {fileID: 2084750004}
   _projectileSpeed: 15
@@ -3510,10 +3622,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b06e553427b49d09b00cc32418a1e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ArcProjectileAttack
+  _animationState: Attack
+  _damageMultiplier: 1
+  _windUpMultiplier: 1
+  _cooldownMultiplier: 1
+  _cooldownVariation: 0.2
+  _recoveryTime: 0
+  _attackSoundName: 
+  _windUpSoundName: 
   _cannonballPrefab: {fileID: 96595193664342919, guid: b3ac98b399c06411785d3b65c30c7f32, type: 3}
   _firePoint: {fileID: 2084750004}
   _launchAngle: 55
   _projectileRange: 100
+  _landingMarkerPrefab: {fileID: 0}
+  _healingPoolPrefab: {fileID: 0}
+  _groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  _groundCheckDistance: 5
 --- !u!1 &1541677482
 GameObject:
   m_ObjectHideFlags: 0
@@ -3562,10 +3688,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02b06e553427b49d09b00cc32418a1e1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ArcProjectileAttack
+  _animationState: Attack
+  _damageMultiplier: 1
+  _windUpMultiplier: 1
+  _cooldownMultiplier: 1
+  _cooldownVariation: 0.2
+  _recoveryTime: 0
+  _attackSoundName: 
+  _windUpSoundName: 
   _cannonballPrefab: {fileID: 96595193664342919, guid: b3ac98b399c06411785d3b65c30c7f32, type: 3}
   _firePoint: {fileID: 1541677483}
   _launchAngle: 55
   _projectileRange: 100
+  _landingMarkerPrefab: {fileID: 0}
+  _healingPoolPrefab: {fileID: 0}
+  _groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  _groundCheckDistance: 5
 --- !u!114 &1542509718
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3578,6 +3718,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a54aca9562ee448acad141d952013d7c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileAttack
+  _animationState: Attack
+  _damageMultiplier: 1
+  _windUpMultiplier: 1
+  _cooldownMultiplier: 1
+  _cooldownVariation: 0.2
+  _recoveryTime: 0
+  _attackSoundName: 
+  _windUpSoundName: 
   _projectilePrefab: {fileID: 96595193664342919, guid: b3ac98b399c06411785d3b65c30c7f32, type: 3}
   _firePoint: {fileID: 1541677483}
   _projectileSpeed: 15
@@ -3757,15 +3905,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.4030001
+      value: 1.483
       objectReference: {fileID: 0}
     - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.6259999
+      value: 0.576
       objectReference: {fileID: 0}
     - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.6879997
+      value: -1.4379997
       objectReference: {fileID: 0}
     - target: {fileID: 7357744756683246077, guid: f7529fa31f785364580e94043da7fd01, type: 3}
       propertyPath: m_Name
@@ -3851,6 +3999,10 @@ PrefabInstance:
     - target: {fileID: 7803869307301584834, guid: f838e3fededa8ab4392d86a9874d060e, type: 3}
       propertyPath: m_Name
       value: PH_DummyEnemy
+      objectReference: {fileID: 0}
+    - target: {fileID: 8005415382955130048, guid: f838e3fededa8ab4392d86a9874d060e, type: 3}
+      propertyPath: <CurrentHealth>k__BackingField
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 8400924792802622432, guid: f838e3fededa8ab4392d86a9874d060e, type: 3}
       propertyPath: m_Enabled
@@ -4238,6 +4390,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PH_DummyEnemy (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 8005415382955130048, guid: f838e3fededa8ab4392d86a9874d060e, type: 3}
+      propertyPath: <CurrentHealth>k__BackingField
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 8400924792802622432, guid: f838e3fededa8ab4392d86a9874d060e, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -4407,6 +4563,63 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2117847602}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1001 &3428481287485317980
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3059534136808107139, guid: 37b26b9f616d7416a8dc3f96080ab345, type: 3}
+      propertyPath: m_Name
+      value: GrenadeLauncherAbility
+      objectReference: {fileID: 0}
+    - target: {fileID: 6265869025108064047, guid: 37b26b9f616d7416a8dc3f96080ab345, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.05948
+      objectReference: {fileID: 0}
+    - target: {fileID: 6265869025108064047, guid: 37b26b9f616d7416a8dc3f96080ab345, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6265869025108064047, guid: 37b26b9f616d7416a8dc3f96080ab345, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -15.8305
+      objectReference: {fileID: 0}
+    - target: {fileID: 6265869025108064047, guid: 37b26b9f616d7416a8dc3f96080ab345, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6265869025108064047, guid: 37b26b9f616d7416a8dc3f96080ab345, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6265869025108064047, guid: 37b26b9f616d7416a8dc3f96080ab345, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6265869025108064047, guid: 37b26b9f616d7416a8dc3f96080ab345, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6265869025108064047, guid: 37b26b9f616d7416a8dc3f96080ab345, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6265869025108064047, guid: 37b26b9f616d7416a8dc3f96080ab345, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6265869025108064047, guid: 37b26b9f616d7416a8dc3f96080ab345, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 37b26b9f616d7416a8dc3f96080ab345, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -4425,3 +4638,4 @@ SceneRoots:
   - {fileID: 1449027531}
   - {fileID: 1333557352}
   - {fileID: 251482302}
+  - {fileID: 3428481287485317980}
