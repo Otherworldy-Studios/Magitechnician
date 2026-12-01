@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Motile Express
   m_EditorClassIdentifier: Assembly-CSharp::Charm
   _displayName: Motile Express
-  _description: Damage rises up to 25% with current movement speed.
+  _description: Damage rises up to 40% with current velocity.
   _icon: {fileID: 21300000, guid: 8c2c2554c960526408b30aeac8254cef, type: 3}
   _category: 0
   _rarity: 2

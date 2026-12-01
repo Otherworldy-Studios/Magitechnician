@@ -22,7 +22,7 @@ GameObject:
   - component: {fileID: 33755027309588700}
   - component: {fileID: 23229873208391322}
   m_Layer: 0
-  m_Name: SM_Wep_Mod_Attach_Scope_06
+  m_Name: PH_OverwatchScope
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
