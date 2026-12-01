@@ -21,8 +21,8 @@ MonoBehaviour:
   SequentialOrderHoldLast: 0
   SequentialOrderHoldCooldownDuration: 2
   RandomUnique: 1
-  MinVolume: 0.523
-  MaxVolume: 0.622
+  MinVolume: 0.9
+  MaxVolume: 1.1
   MinPitch: 0.52
   MaxPitch: 0.94
   PlaybackTime: {x: 0, y: 0}
