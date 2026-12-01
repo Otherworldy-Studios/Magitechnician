@@ -4868,7 +4868,6 @@ GameObject:
   - component: {fileID: 7489360920213028648}
   - component: {fileID: 3076668643744693010}
   - component: {fileID: 4249328940403694176}
-  - component: {fileID: 8371675762327727100}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_77
   m_TagString: Untagged
@@ -4948,28 +4947,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &8371675762327727100
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 55792607576858238}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &60912377713092365
 GameObject:
   m_ObjectHideFlags: 0
@@ -5200,12 +5177,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 168832138543643909}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -179.9997, y: 8.862122, z: 150.08}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -190.16997, y: 8.862122, z: 179.8897}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2867559195259185632}
+  m_Father: {fileID: 3668979890340645439}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &7811827034563039185
 MeshFilter:
@@ -5281,7 +5258,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -5297,7 +5274,6 @@ GameObject:
   - component: {fileID: 2792140490349337633}
   - component: {fileID: 604512762254324543}
   - component: {fileID: 6041665466659512373}
-  - component: {fileID: 4774819994218676224}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_28
   m_TagString: Untagged
@@ -5377,28 +5353,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &4774819994218676224
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 180166018719763303}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &207784467174190655
 GameObject:
   m_ObjectHideFlags: 0
@@ -5410,7 +5364,6 @@ GameObject:
   - component: {fileID: 3732464959805215184}
   - component: {fileID: 1346558680261216384}
   - component: {fileID: 7972553195952121905}
-  - component: {fileID: 4619693173148763837}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2211
   m_TagString: Untagged
@@ -5427,7 +5380,7 @@ Transform:
   m_GameObject: {fileID: 207784467174190655}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -185.01189, y: -0.03252299, z: 170.01291}
+  m_LocalPosition: {x: -14.818954, y: -0.7738638, z: -0.30148315}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5490,27 +5443,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &4619693173148763837
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 207784467174190655}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &249222993041551911
 GameObject:
   m_ObjectHideFlags: 0
@@ -5690,7 +5622,6 @@ GameObject:
   - component: {fileID: 3690426211593080074}
   - component: {fileID: 7393396481820215549}
   - component: {fileID: 3278871821898665899}
-  - component: {fileID: 8255463953540719030}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2273
   m_TagString: Untagged
@@ -5707,7 +5638,7 @@ Transform:
   m_GameObject: {fileID: 309105493483732167}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -155.01001, y: -0.03252299, z: 160.01215}
+  m_LocalPosition: {x: 15.182922, y: -0.7738638, z: -10.302246}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5770,27 +5701,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &8255463953540719030
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 309105493483732167}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &318182821785046183
 GameObject:
   m_ObjectHideFlags: 0
@@ -5802,7 +5712,6 @@ GameObject:
   - component: {fileID: 7797899118017656872}
   - component: {fileID: 2033329147401053443}
   - component: {fileID: 8624616382271437633}
-  - component: {fileID: 3416063434714944203}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_29
   m_TagString: Untagged
@@ -5882,28 +5791,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &3416063434714944203
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 318182821785046183}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &325464693660281232
 GameObject:
   m_ObjectHideFlags: 0
@@ -6085,12 +5972,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 333292141089850096}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -164.9997, y: 8.862122, z: 150.08}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -190.16997, y: 8.862122, z: 164.8897}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2867559195259185632}
+  m_Father: {fileID: 3668979890340645439}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &512368407096118987
 MeshFilter:
@@ -6166,7 +6053,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -6366,12 +6253,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 478254561757141483}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -164.9997, y: 8.862122, z: 150.08}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -150.02995, y: 8.862122, z: 164.8897}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 6380114948763972088}
+  m_Father: {fileID: 3668979890340645439}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &3198142946206983094
 MeshFilter:
@@ -6447,7 +6334,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -6463,7 +6350,6 @@ GameObject:
   - component: {fileID: 5650591465813731037}
   - component: {fileID: 1665711793577260288}
   - component: {fileID: 1392185836446621085}
-  - component: {fileID: 1963508291661979633}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_47
   m_TagString: Untagged
@@ -6543,28 +6429,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &1963508291661979633
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 541070262407070348}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &556474046359197465
 GameObject:
   m_ObjectHideFlags: 0
@@ -6576,7 +6440,6 @@ GameObject:
   - component: {fileID: 3009314227270815655}
   - component: {fileID: 4506035300825555436}
   - component: {fileID: 6609610992403144266}
-  - component: {fileID: 5980223096057401866}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_26
   m_TagString: Untagged
@@ -6656,28 +6519,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &5980223096057401866
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 556474046359197465}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &588390866688404496
 GameObject:
   m_ObjectHideFlags: 0
@@ -6845,7 +6686,6 @@ GameObject:
   - component: {fileID: 6560837652993174116}
   - component: {fileID: 4434742300330516344}
   - component: {fileID: 328766285823193229}
-  - component: {fileID: 1658607109582188903}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_43
   m_TagString: Untagged
@@ -6925,28 +6765,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &1658607109582188903
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 604127943963298025}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &640941739185700843
 GameObject:
   m_ObjectHideFlags: 0
@@ -11982,7 +11800,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -12014,12 +11832,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 812495135244920859}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -174.9997, y: 8.862122, z: 150.08}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -190.16997, y: 8.862122, z: 174.8897}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2867559195259185632}
+  m_Father: {fileID: 3668979890340645439}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &597373507676437608
 MeshFilter:
@@ -12095,7 +11913,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -12111,7 +11929,6 @@ GameObject:
   - component: {fileID: 823907094730404108}
   - component: {fileID: 1192229144034358861}
   - component: {fileID: 1066399611777597448}
-  - component: {fileID: 5577968842902536613}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_74
   m_TagString: Untagged
@@ -12191,28 +12008,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &5577968842902536613
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 893454906676102583}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &934546492218729599
 GameObject:
   m_ObjectHideFlags: 0
@@ -12224,7 +12019,6 @@ GameObject:
   - component: {fileID: 4876278187794071984}
   - component: {fileID: 6101980633084226296}
   - component: {fileID: 9109243904490858861}
-  - component: {fileID: 6604273725594578384}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2251
   m_TagString: Untagged
@@ -12241,7 +12035,7 @@ Transform:
   m_GameObject: {fileID: 934546492218729599}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -165.01064, y: -0.03252299, z: 170.01291}
+  m_LocalPosition: {x: 5.1822968, y: -0.7738638, z: -0.30148315}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -12304,27 +12098,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &6604273725594578384
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 934546492218729599}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &1033096314648548211
 GameObject:
   m_ObjectHideFlags: 0
@@ -12336,7 +12109,6 @@ GameObject:
   - component: {fileID: 2935438197480458747}
   - component: {fileID: 5825737389231899625}
   - component: {fileID: 6465114405322906065}
-  - component: {fileID: 5774352319835742577}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_85
   m_TagString: Untagged
@@ -12416,13 +12188,45 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &5774352319835742577
-MeshCollider:
+--- !u!1 &1055878300183699321
+GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1033096314648548211}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4714485548725929895}
+  - component: {fileID: 8775298183371510435}
+  m_Layer: 0
+  m_Name: Boundary (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4714485548725929895
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1055878300183699321}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -167.69293, y: 15.14134, z: 152.211}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1311135918502518586}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &8775298183371510435
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1055878300183699321}
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -12434,10 +12238,9 @@ MeshCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
+  serializedVersion: 3
+  m_Size: {x: 40.552933, y: 14.460442, z: 0.6468048}
+  m_Center: {x: -2.3123703, y: -8.389866, z: -2.0046768}
 --- !u!1 &1063262088900040732
 GameObject:
   m_ObjectHideFlags: 0
@@ -12449,7 +12252,6 @@ GameObject:
   - component: {fileID: 5454190646950523152}
   - component: {fileID: 8449738805509582880}
   - component: {fileID: 658491896227080225}
-  - component: {fileID: 7149762579904317720}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2213
   m_TagString: Untagged
@@ -12466,7 +12268,7 @@ Transform:
   m_GameObject: {fileID: 1063262088900040732}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -185.01189, y: -0.03252299, z: 160.01215}
+  m_LocalPosition: {x: -14.818954, y: -0.7738638, z: -10.302246}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -12529,13 +12331,45 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &7149762579904317720
+--- !u!1 &1087799518339588685
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 349566847077990659}
+  - component: {fileID: 2164557634593936212}
+  m_Layer: 0
+  m_Name: Boundary
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &349566847077990659
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1087799518339588685}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -167.69293, y: 15.14134, z: 191.81439}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1311135918502518586}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &2164557634593936212
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1063262088900040732}
+  m_GameObject: {fileID: 1087799518339588685}
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -12548,8 +12382,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
+  m_Size: {x: 40.552933, y: 14.460442, z: 0.6468048}
+  m_Center: {x: -2.3123703, y: -8.389866, z: -2.0046768}
 --- !u!1 &1097437862921404900
 GameObject:
   m_ObjectHideFlags: 0
@@ -17406,7 +17240,6 @@ GameObject:
   - component: {fileID: 1544422602576391863}
   - component: {fileID: 6784943389176787678}
   - component: {fileID: 1669067268906594386}
-  - component: {fileID: 2047253925906439496}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_49
   m_TagString: Untagged
@@ -17486,28 +17319,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &2047253925906439496
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1125352275284819987}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &1148532750315372091
 GameObject:
   m_ObjectHideFlags: 0
@@ -17625,12 +17436,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1153526414532199734}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -159.9997, y: 8.862122, z: 150.08}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -190.16997, y: 8.862122, z: 159.8897}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2867559195259185632}
+  m_Father: {fileID: 3668979890340645439}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &790040335667477602
 MeshFilter:
@@ -17706,7 +17517,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -17722,7 +17533,6 @@ GameObject:
   - component: {fileID: 1944354882252206631}
   - component: {fileID: 2575782117129547116}
   - component: {fileID: 8723611975588469392}
-  - component: {fileID: 1733402405848969773}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2245
   m_TagString: Untagged
@@ -17739,7 +17549,7 @@ Transform:
   m_GameObject: {fileID: 1166815609374693547}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -170.01094, y: -0.03252299, z: 150.01138}
+  m_LocalPosition: {x: 0.18199158, y: -0.7738638, z: -20.303009}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -17802,27 +17612,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &1733402405848969773
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1166815609374693547}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &1180159486317956274
 GameObject:
   m_ObjectHideFlags: 0
@@ -17834,7 +17623,6 @@ GameObject:
   - component: {fileID: 432782777510184753}
   - component: {fileID: 3474018679398175933}
   - component: {fileID: 4215179753682916502}
-  - component: {fileID: 3101698992494032748}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_50
   m_TagString: Untagged
@@ -17914,28 +17702,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &3101698992494032748
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1180159486317956274}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &1199655819368850361
 GameObject:
   m_ObjectHideFlags: 0
@@ -18037,7 +17803,6 @@ GameObject:
   - component: {fileID: 8047072586517278906}
   - component: {fileID: 6726522049028073863}
   - component: {fileID: 3642696158647640720}
-  - component: {fileID: 6219834585009924933}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_76
   m_TagString: Untagged
@@ -18117,28 +17882,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &6219834585009924933
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1216679225013990100}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &1259027038982839763
 GameObject:
   m_ObjectHideFlags: 0
@@ -18247,7 +17990,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -18279,12 +18022,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1310193575814698531}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -169.9997, y: 8.862122, z: 150.08}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -150.02995, y: 8.862122, z: 169.8897}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 6380114948763972088}
+  m_Father: {fileID: 3668979890340645439}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &5680132747568626516
 MeshFilter:
@@ -18360,42 +18103,11 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 43558350703450466, guid: 909461d61ba3ce94590698bdcf283e5b, type: 2}
---- !u!1 &1322706187789236061
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 7008695517337465534}
-  m_Layer: 0
-  m_Name: Floor
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &7008695517337465534
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1322706187789236061}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 167.69293, y: -15.14134, z: -191.81439}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 4803880940510202890}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1341524492739299110
 GameObject:
   m_ObjectHideFlags: 0
@@ -18407,7 +18119,6 @@ GameObject:
   - component: {fileID: 6892785246170083463}
   - component: {fileID: 942058646944134314}
   - component: {fileID: 4556229173001004130}
-  - component: {fileID: 6925645971538590492}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2279
   m_TagString: Untagged
@@ -18424,7 +18135,7 @@ Transform:
   m_GameObject: {fileID: 1341524492739299110}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -150.00969, y: -0.03252299, z: 180.01367}
+  m_LocalPosition: {x: 20.183243, y: -0.7738638, z: 9.69928}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -18487,27 +18198,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &6925645971538590492
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1341524492739299110}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &1355739433768353710
 GameObject:
   m_ObjectHideFlags: 0
@@ -18535,12 +18225,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1355739433768353710}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -169.9997, y: 8.862122, z: 150.08}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -190.16997, y: 8.862122, z: 169.8897}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2867559195259185632}
+  m_Father: {fileID: 3668979890340645439}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &9170414561839347260
 MeshFilter:
@@ -18616,7 +18306,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -18632,7 +18322,6 @@ GameObject:
   - component: {fileID: 7764625574171648806}
   - component: {fileID: 551062938806637983}
   - component: {fileID: 6682216145345604492}
-  - component: {fileID: 1017453959056673677}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_75
   m_TagString: Untagged
@@ -18712,28 +18401,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &1017453959056673677
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1416321308514014405}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &1493446485347181813
 GameObject:
   m_ObjectHideFlags: 0
@@ -18761,12 +18428,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1493446485347181813}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -179.9997, y: 8.862122, z: 150.08}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -150.02995, y: 8.862122, z: 179.8897}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 6380114948763972088}
+  m_Father: {fileID: 3668979890340645439}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &2366004564832399230
 MeshFilter:
@@ -18842,7 +18509,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -19090,7 +18757,6 @@ GameObject:
   - component: {fileID: 8767520089335369405}
   - component: {fileID: 2344940330919735988}
   - component: {fileID: 696810195470810304}
-  - component: {fileID: 2820199518458980935}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_24
   m_TagString: Untagged
@@ -19170,28 +18836,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &2820199518458980935
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1549814771567535223}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &1687060238656947910
 GameObject:
   m_ObjectHideFlags: 0
@@ -19203,7 +18847,6 @@ GameObject:
   - component: {fileID: 5708540001001070654}
   - component: {fileID: 1970288774518753769}
   - component: {fileID: 569644956794625731}
-  - component: {fileID: 6115300664331963646}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_51
   m_TagString: Untagged
@@ -19283,28 +18926,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &6115300664331963646
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1687060238656947910}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &1795458658475857250
 GameObject:
   m_ObjectHideFlags: 0
@@ -19383,46 +19004,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.9225006, y: 2.43542, z: 0.13258362}
   m_Center: {x: 0.05166626, y: -1.1047626, z: 0.03514862}
---- !u!1 &1888262721541826583
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 6380114948763972088}
-  m_Layer: 0
-  m_Name: Set (1)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &6380114948763972088
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1888262721541826583}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: -300.11, y: 0, z: -0.11}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1168430968273111433}
-  - {fileID: 8099965914641587953}
-  - {fileID: 509448104320524446}
-  - {fileID: 5122310293642969045}
-  - {fileID: 7968154002759126366}
-  - {fileID: 8005404594788664751}
-  - {fileID: 5101373686759943473}
-  - {fileID: 5131678021455584570}
-  - {fileID: 1567236848715656188}
-  m_Father: {fileID: 3668979890340645439}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!1 &1895628827996521541
 GameObject:
   m_ObjectHideFlags: 0
@@ -19519,7 +19100,6 @@ GameObject:
   - component: {fileID: 6524406346425575754}
   - component: {fileID: 4414624255030429481}
   - component: {fileID: 5272180538843117138}
-  - component: {fileID: 8337218675348521382}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2285
   m_TagString: Untagged
@@ -19536,7 +19116,7 @@ Transform:
   m_GameObject: {fileID: 1920723790233668468}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -150.00969, y: -0.03252299, z: 150.01138}
+  m_LocalPosition: {x: 20.183243, y: -0.7738638, z: -20.303009}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -19599,27 +19179,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &8337218675348521382
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1920723790233668468}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &1949527922476965461
 GameObject:
   m_ObjectHideFlags: 0
@@ -19631,7 +19190,6 @@ GameObject:
   - component: {fileID: 6055086243544324971}
   - component: {fileID: 2116450437263545085}
   - component: {fileID: 8816505696341561883}
-  - component: {fileID: 7655384029363536694}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2208
   m_TagString: Untagged
@@ -19648,7 +19206,7 @@ Transform:
   m_GameObject: {fileID: 1949527922476965461}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -185.01189, y: -0.03252299, z: 185.01405}
+  m_LocalPosition: {x: -14.818954, y: -0.7738638, z: 14.699661}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -19711,27 +19269,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &7655384029363536694
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1949527922476965461}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &1971593967431284740
 GameObject:
   m_ObjectHideFlags: 0
@@ -19743,7 +19280,6 @@ GameObject:
   - component: {fileID: 8622904421759184322}
   - component: {fileID: 5775889371291884958}
   - component: {fileID: 6911092902110081954}
-  - component: {fileID: 3449764696109567161}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2238
   m_TagString: Untagged
@@ -19760,7 +19296,7 @@ Transform:
   m_GameObject: {fileID: 1971593967431284740}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -170.01094, y: -0.03252299, z: 185.01405}
+  m_LocalPosition: {x: 0.18199158, y: -0.7738638, z: 14.699661}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -19823,27 +19359,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &3449764696109567161
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1971593967431284740}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &1978246103787867302
 GameObject:
   m_ObjectHideFlags: 0
@@ -19855,7 +19370,6 @@ GameObject:
   - component: {fileID: 2885520806443968144}
   - component: {fileID: 2232598660484923746}
   - component: {fileID: 6314218733034030073}
-  - component: {fileID: 640096901441960018}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2264
   m_TagString: Untagged
@@ -19872,7 +19386,7 @@ Transform:
   m_GameObject: {fileID: 1978246103787867302}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -160.01031, y: -0.03252299, z: 155.01178}
+  m_LocalPosition: {x: 10.182617, y: -0.7738638, z: -15.302612}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -19935,27 +19449,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &640096901441960018
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1978246103787867302}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &2049086260899459349
 GameObject:
   m_ObjectHideFlags: 0
@@ -20095,7 +19588,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -20111,7 +19604,6 @@ GameObject:
   - component: {fileID: 9179147278578341961}
   - component: {fileID: 6189280214992424155}
   - component: {fileID: 6736839534240457130}
-  - component: {fileID: 238068874995864071}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_71
   m_TagString: Untagged
@@ -20191,28 +19683,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &238068874995864071
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2092768293761275186}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &2110529855942645460
 GameObject:
   m_ObjectHideFlags: 0
@@ -20224,7 +19694,6 @@ GameObject:
   - component: {fileID: 146306074142990218}
   - component: {fileID: 2601988569350146928}
   - component: {fileID: 6755756636417063651}
-  - component: {fileID: 4795777732711182554}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2272
   m_TagString: Untagged
@@ -20241,7 +19710,7 @@ Transform:
   m_GameObject: {fileID: 2110529855942645460}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -155.01001, y: -0.03252299, z: 165.01253}
+  m_LocalPosition: {x: 15.182922, y: -0.7738638, z: -5.3018646}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -20304,27 +19773,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &4795777732711182554
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2110529855942645460}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &2127653270307897088
 GameObject:
   m_ObjectHideFlags: 0
@@ -20336,7 +19784,6 @@ GameObject:
   - component: {fileID: 8646815425940779310}
   - component: {fileID: 555781194818447748}
   - component: {fileID: 6579049093164918796}
-  - component: {fileID: 5671827845272441796}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2229
   m_TagString: Untagged
@@ -20353,7 +19800,7 @@ Transform:
   m_GameObject: {fileID: 2127653270307897088}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -175.01126, y: -0.03252299, z: 180.01367}
+  m_LocalPosition: {x: -4.818329, y: -0.7738638, z: 9.69928}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -20416,27 +19863,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &5671827845272441796
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2127653270307897088}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &2211006424958747627
 GameObject:
   m_ObjectHideFlags: 0
@@ -20464,12 +19890,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2211006424958747627}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -184.9997, y: 8.862122, z: 150.08}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -190.16997, y: 8.862122, z: 184.8897}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2867559195259185632}
+  m_Father: {fileID: 3668979890340645439}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &1322317979222184457
 MeshFilter:
@@ -20545,7 +19971,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -20651,7 +20077,6 @@ GameObject:
   - component: {fileID: 7453235968104668053}
   - component: {fileID: 710622805625822026}
   - component: {fileID: 2655796979901544949}
-  - component: {fileID: 5961415985972339031}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2231
   m_TagString: Untagged
@@ -20668,7 +20093,7 @@ Transform:
   m_GameObject: {fileID: 2286303337528895572}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -175.01126, y: -0.03252299, z: 170.01291}
+  m_LocalPosition: {x: -4.818329, y: -0.7738638, z: -0.30148315}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -20731,27 +20156,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &5961415985972339031
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2286303337528895572}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &2298347185940271105
 GameObject:
   m_ObjectHideFlags: 0
@@ -20763,7 +20167,6 @@ GameObject:
   - component: {fileID: 4656125981281424809}
   - component: {fileID: 1340927162628835692}
   - component: {fileID: 8149045724426430527}
-  - component: {fileID: 7205012959642406246}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2258
   m_TagString: Untagged
@@ -20780,7 +20183,7 @@ Transform:
   m_GameObject: {fileID: 2298347185940271105}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -160.01031, y: -0.03252299, z: 185.01405}
+  m_LocalPosition: {x: 10.182617, y: -0.7738638, z: 14.699661}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -20843,27 +20246,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &7205012959642406246
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2298347185940271105}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &2343087044440139402
 GameObject:
   m_ObjectHideFlags: 0
@@ -20970,7 +20352,6 @@ GameObject:
   - component: {fileID: 4318121608478714366}
   - component: {fileID: 8242328229820086701}
   - component: {fileID: 2865110986539923036}
-  - component: {fileID: 5029658420855267946}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_69
   m_TagString: Untagged
@@ -21050,28 +20431,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &5029658420855267946
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2374833033341037392}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &2398448955755326078
 GameObject:
   m_ObjectHideFlags: 0
@@ -21099,12 +20458,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2398448955755326078}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -159.9997, y: 8.862122, z: 150.08}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -150.02995, y: 8.862122, z: 159.8897}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 6380114948763972088}
+  m_Father: {fileID: 3668979890340645439}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &7641527424895737745
 MeshFilter:
@@ -21180,7 +20539,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -21196,7 +20555,6 @@ GameObject:
   - component: {fileID: 2809135584128045568}
   - component: {fileID: 2287388103661197526}
   - component: {fileID: 3529687965867057165}
-  - component: {fileID: 1248188075813385765}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_79
   m_TagString: Untagged
@@ -21276,28 +20634,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &1248188075813385765
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2446286703981628912}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &2492203199762865550
 GameObject:
   m_ObjectHideFlags: 0
@@ -21325,12 +20661,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2492203199762865550}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -184.9997, y: 8.862122, z: 150.08}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -150.02995, y: 8.862122, z: 184.8897}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 6380114948763972088}
+  m_Father: {fileID: 3668979890340645439}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &8850967243701917801
 MeshFilter:
@@ -21406,7 +20742,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -21422,7 +20758,6 @@ GameObject:
   - component: {fileID: 6625736395690825613}
   - component: {fileID: 9182010043566169902}
   - component: {fileID: 4262606612337181175}
-  - component: {fileID: 2740207639596431957}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_45
   m_TagString: Untagged
@@ -21502,28 +20837,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &2740207639596431957
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2516853619185467662}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &2522752338424324577
 GameObject:
   m_ObjectHideFlags: 0
@@ -21535,7 +20848,6 @@ GameObject:
   - component: {fileID: 3868984028863825703}
   - component: {fileID: 958404747443144235}
   - component: {fileID: 308988822998761379}
-  - component: {fileID: 6975585736805110952}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2281
   m_TagString: Untagged
@@ -21552,7 +20864,7 @@ Transform:
   m_GameObject: {fileID: 2522752338424324577}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -150.00969, y: -0.03252299, z: 170.01291}
+  m_LocalPosition: {x: 20.183243, y: -0.7738638, z: -0.30148315}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -21615,27 +20927,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &6975585736805110952
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2522752338424324577}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &2596923351687246928
 GameObject:
   m_ObjectHideFlags: 0
@@ -21647,7 +20938,6 @@ GameObject:
   - component: {fileID: 4710231517516482525}
   - component: {fileID: 1014517931831554441}
   - component: {fileID: 2318856768741627269}
-  - component: {fileID: 3294284324241933093}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_81
   m_TagString: Untagged
@@ -21727,28 +21017,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &3294284324241933093
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2596923351687246928}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &2666968035652593219
 GameObject:
   m_ObjectHideFlags: 0
@@ -21760,7 +21028,6 @@ GameObject:
   - component: {fileID: 5861542573459304410}
   - component: {fileID: 2063981052267659517}
   - component: {fileID: 8162908841511611291}
-  - component: {fileID: 1293271220144570233}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2259
   m_TagString: Untagged
@@ -21777,7 +21044,7 @@ Transform:
   m_GameObject: {fileID: 2666968035652593219}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -160.01031, y: -0.03252299, z: 180.01367}
+  m_LocalPosition: {x: 10.182617, y: -0.7738638, z: 9.69928}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -21840,27 +21107,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &1293271220144570233
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2666968035652593219}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &2676461602060426315
 GameObject:
   m_ObjectHideFlags: 0
@@ -21872,7 +21118,6 @@ GameObject:
   - component: {fileID: 2189479296300977387}
   - component: {fileID: 6029955649440776205}
   - component: {fileID: 1878495601324095158}
-  - component: {fileID: 6026783512953899709}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2223
   m_TagString: Untagged
@@ -21889,7 +21134,7 @@ Transform:
   m_GameObject: {fileID: 2676461602060426315}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -180.01157, y: -0.03252299, z: 160.01215}
+  m_LocalPosition: {x: -9.818634, y: -0.7738638, z: -10.302246}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -21952,27 +21197,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &6026783512953899709
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2676461602060426315}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &2736622499584792074
 GameObject:
   m_ObjectHideFlags: 0
@@ -22074,7 +21298,6 @@ GameObject:
   - component: {fileID: 1239965232328051795}
   - component: {fileID: 154948663451859132}
   - component: {fileID: 3682721122762913917}
-  - component: {fileID: 6371502993721482846}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2241
   m_TagString: Untagged
@@ -22091,7 +21314,7 @@ Transform:
   m_GameObject: {fileID: 2769794794657657734}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -170.01094, y: -0.03252299, z: 170.01291}
+  m_LocalPosition: {x: 0.18199158, y: -0.7738638, z: -0.30148315}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -22154,27 +21377,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &6371502993721482846
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2769794794657657734}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &2808639815492820786
 GameObject:
   m_ObjectHideFlags: 0
@@ -22283,7 +21485,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -22299,7 +21501,6 @@ GameObject:
   - component: {fileID: 8117607346049429585}
   - component: {fileID: 613409762077286949}
   - component: {fileID: 8570953455346835574}
-  - component: {fileID: 3381217319847308878}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_84
   m_TagString: Untagged
@@ -22379,28 +21580,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &3381217319847308878
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2822649799262863697}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &2842626618469730429
 GameObject:
   m_ObjectHideFlags: 0
@@ -22412,7 +21591,6 @@ GameObject:
   - component: {fileID: 6076239691836546419}
   - component: {fileID: 5587048671669329990}
   - component: {fileID: 1489343399040881229}
-  - component: {fileID: 4328832343201199296}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2248
   m_TagString: Untagged
@@ -22429,7 +21607,7 @@ Transform:
   m_GameObject: {fileID: 2842626618469730429}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -165.01064, y: -0.03252299, z: 185.01405}
+  m_LocalPosition: {x: 5.1822968, y: -0.7738638, z: 14.699661}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -22492,27 +21670,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &4328832343201199296
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2842626618469730429}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &2861307888968922129
 GameObject:
   m_ObjectHideFlags: 0
@@ -22524,7 +21681,6 @@ GameObject:
   - component: {fileID: 4498232858834851413}
   - component: {fileID: 6893951041162440554}
   - component: {fileID: 7109360282516128380}
-  - component: {fileID: 3884578230876533305}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_67
   m_TagString: Untagged
@@ -22604,28 +21760,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &3884578230876533305
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2861307888968922129}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &2901836624819040184
 GameObject:
   m_ObjectHideFlags: 0
@@ -22716,7 +21850,6 @@ GameObject:
   - component: {fileID: 764742970540939187}
   - component: {fileID: 8798358941641973234}
   - component: {fileID: 1715830342681799582}
-  - component: {fileID: 4374228002679973720}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2260
   m_TagString: Untagged
@@ -22733,7 +21866,7 @@ Transform:
   m_GameObject: {fileID: 2908116663395286801}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -160.01031, y: -0.03252299, z: 175.01329}
+  m_LocalPosition: {x: 10.182617, y: -0.7738638, z: 4.6988983}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -22796,27 +21929,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &4374228002679973720
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2908116663395286801}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &2940903982900461133
 GameObject:
   m_ObjectHideFlags: 0
@@ -22828,7 +21940,6 @@ GameObject:
   - component: {fileID: 7714630129200030955}
   - component: {fileID: 2414960724525930960}
   - component: {fileID: 8539032259039254430}
-  - component: {fileID: 3554021394251946371}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_33
   m_TagString: Untagged
@@ -22908,28 +22019,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &3554021394251946371
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2940903982900461133}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &2947426811516675979
 GameObject:
   m_ObjectHideFlags: 0
@@ -22941,7 +22030,6 @@ GameObject:
   - component: {fileID: 2875925861209999076}
   - component: {fileID: 5752741153949267031}
   - component: {fileID: 5211804139229994120}
-  - component: {fileID: 3764623051812434532}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_53
   m_TagString: Untagged
@@ -23021,28 +22109,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &3764623051812434532
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2947426811516675979}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &2953816000697525338
 GameObject:
   m_ObjectHideFlags: 0
@@ -23138,7 +22204,6 @@ GameObject:
   - component: {fileID: 3094993258349176641}
   - component: {fileID: 6157548511026714417}
   - component: {fileID: 1207457596750263999}
-  - component: {fileID: 1885313953904571750}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2218
   m_TagString: Untagged
@@ -23155,7 +22220,7 @@ Transform:
   m_GameObject: {fileID: 2999918934821331008}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -180.01157, y: -0.03252299, z: 185.01405}
+  m_LocalPosition: {x: -9.818634, y: -0.7738638, z: 14.699661}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -23218,27 +22283,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &1885313953904571750
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2999918934821331008}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &3013199554912132002
 GameObject:
   m_ObjectHideFlags: 0
@@ -23356,12 +22400,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3089587365674191615}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -149.9997, y: 8.862122, z: 150.08}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -190.16997, y: 8.862122, z: 149.8897}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2867559195259185632}
+  m_Father: {fileID: 3668979890340645439}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &225347962477815342
 MeshFilter:
@@ -23437,7 +22481,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -23453,7 +22497,6 @@ GameObject:
   - component: {fileID: 5758166963024602135}
   - component: {fileID: 7289022600017437108}
   - component: {fileID: 1642043685016232154}
-  - component: {fileID: 5482861931019966743}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_41
   m_TagString: Untagged
@@ -23533,28 +22576,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &5482861931019966743
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3103347289811352795}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &3121987883936775270
 GameObject:
   m_ObjectHideFlags: 0
@@ -23566,7 +22587,6 @@ GameObject:
   - component: {fileID: 7423301020713117893}
   - component: {fileID: 520466739801436659}
   - component: {fileID: 5073197937933477612}
-  - component: {fileID: 738514520449472790}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_22
   m_TagString: Untagged
@@ -23646,28 +22666,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &738514520449472790
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3121987883936775270}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &3166409087497701361
 GameObject:
   m_ObjectHideFlags: 0
@@ -23776,7 +22774,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -23966,7 +22964,6 @@ GameObject:
   - component: {fileID: 5557686558893525153}
   - component: {fileID: 5767750440625696110}
   - component: {fileID: 5584499587895223064}
-  - component: {fileID: 80705133816370740}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_73
   m_TagString: Untagged
@@ -24046,28 +23043,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &80705133816370740
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3186563872559798272}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &3195515833466559271
 GameObject:
   m_ObjectHideFlags: 0
@@ -24079,7 +23054,6 @@ GameObject:
   - component: {fileID: 1050263413159464806}
   - component: {fileID: 1712174213025352860}
   - component: {fileID: 340669218152607127}
-  - component: {fileID: 6110702545806697663}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_55
   m_TagString: Untagged
@@ -24159,28 +23133,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &6110702545806697663
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3195515833466559271}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &3231614084804421243
 GameObject:
   m_ObjectHideFlags: 0
@@ -24192,7 +23144,6 @@ GameObject:
   - component: {fileID: 4659771214812481859}
   - component: {fileID: 5922741932665758507}
   - component: {fileID: 8561168097856801165}
-  - component: {fileID: 8914754029843080936}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2275
   m_TagString: Untagged
@@ -24209,7 +23160,7 @@ Transform:
   m_GameObject: {fileID: 3231614084804421243}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -155.01001, y: -0.03252299, z: 150.01138}
+  m_LocalPosition: {x: 15.182922, y: -0.7738638, z: -20.303009}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -24272,27 +23223,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &8914754029843080936
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3231614084804421243}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &3255101189833006266
 GameObject:
   m_ObjectHideFlags: 0
@@ -24304,7 +23234,6 @@ GameObject:
   - component: {fileID: 2979809874521277351}
   - component: {fileID: 4891574910831169276}
   - component: {fileID: 190330476503293063}
-  - component: {fileID: 626056567179044133}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2280
   m_TagString: Untagged
@@ -24321,7 +23250,7 @@ Transform:
   m_GameObject: {fileID: 3255101189833006266}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -150.00969, y: -0.03252299, z: 175.01329}
+  m_LocalPosition: {x: 20.183243, y: -0.7738638, z: 4.6988983}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -24384,27 +23313,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &626056567179044133
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3255101189833006266}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &3267247417708358519
 GameObject:
   m_ObjectHideFlags: 0
@@ -24416,7 +23324,6 @@ GameObject:
   - component: {fileID: 5295667068314482877}
   - component: {fileID: 439607124325258750}
   - component: {fileID: 1193747210814018556}
-  - component: {fileID: 4367825489402633452}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_42
   m_TagString: Untagged
@@ -24496,28 +23403,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &4367825489402633452
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3267247417708358519}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &3298684615463582686
 GameObject:
   m_ObjectHideFlags: 0
@@ -24529,7 +23414,6 @@ GameObject:
   - component: {fileID: 1862365668873584986}
   - component: {fileID: 8108295371625015339}
   - component: {fileID: 1529182841714024797}
-  - component: {fileID: 1127219799570786240}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2215
   m_TagString: Untagged
@@ -24546,7 +23430,7 @@ Transform:
   m_GameObject: {fileID: 3298684615463582686}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -185.01189, y: -0.03252299, z: 150.01138}
+  m_LocalPosition: {x: -14.818954, y: -0.7738638, z: -20.303009}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -24609,27 +23493,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &1127219799570786240
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3298684615463582686}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &3302875221091940093
 GameObject:
   m_ObjectHideFlags: 0
@@ -24641,7 +23504,6 @@ GameObject:
   - component: {fileID: 66129384133538950}
   - component: {fileID: 1074125524896135239}
   - component: {fileID: 333884366203612313}
-  - component: {fileID: 3261209023762362043}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_27
   m_TagString: Untagged
@@ -24721,28 +23583,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &3261209023762362043
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3302875221091940093}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &3469882992196732471
 GameObject:
   m_ObjectHideFlags: 0
@@ -24754,7 +23594,6 @@ GameObject:
   - component: {fileID: 6193622076673657589}
   - component: {fileID: 2669695543172365467}
   - component: {fileID: 6442492522580413482}
-  - component: {fileID: 290313368494808519}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2239
   m_TagString: Untagged
@@ -24771,7 +23610,7 @@ Transform:
   m_GameObject: {fileID: 3469882992196732471}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -170.01094, y: -0.03252299, z: 180.01367}
+  m_LocalPosition: {x: 0.18199158, y: -0.7738638, z: 9.69928}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -24834,27 +23673,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &290313368494808519
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3469882992196732471}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &3555819435962434161
 GameObject:
   m_ObjectHideFlags: 0
@@ -24866,7 +23684,6 @@ GameObject:
   - component: {fileID: 2095124340512612609}
   - component: {fileID: 5467352118984513480}
   - component: {fileID: 8366449462491701662}
-  - component: {fileID: 5153914145639206388}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2262
   m_TagString: Untagged
@@ -24883,7 +23700,7 @@ Transform:
   m_GameObject: {fileID: 3555819435962434161}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -160.01031, y: -0.03252299, z: 165.01253}
+  m_LocalPosition: {x: 10.182617, y: -0.7738638, z: -5.3018646}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -24946,27 +23763,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &5153914145639206388
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3555819435962434161}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &3583006144435476609
 GameObject:
   m_ObjectHideFlags: 0
@@ -25156,6 +23952,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5058125477340125288}
+  - component: {fileID: 2225112526601651730}
   m_Layer: 0
   m_Name: FLOOR
   m_TagString: Untagged
@@ -25171,8 +23968,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3659015103637110339}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 167.69293, y: -15.14134, z: -191.81439}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2.5, y: -14.4, z: -21.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -25242,6 +24039,27 @@ Transform:
   - {fileID: 6524406346425575754}
   m_Father: {fileID: 4803880940510202890}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &2225112526601651730
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3659015103637110339}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 40.62097, y: 0.26152074, z: 40.419876}
+  m_Center: {x: 0.121536255, y: -0.87664086, z: -0.3586197}
 --- !u!1 &3663154181561217776
 GameObject:
   m_ObjectHideFlags: 0
@@ -25269,12 +24087,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3663154181561217776}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -154.9997, y: 8.862122, z: 150.08}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -190.16997, y: 8.862122, z: 154.8897}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2867559195259185632}
+  m_Father: {fileID: 3668979890340645439}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &7012431793510494648
 MeshFilter:
@@ -25350,7 +24168,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -25463,7 +24281,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -25479,7 +24297,6 @@ GameObject:
   - component: {fileID: 6438135848321214308}
   - component: {fileID: 2534056335970845953}
   - component: {fileID: 6758219042060502899}
-  - component: {fileID: 8153122312341098595}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_63
   m_TagString: Untagged
@@ -25559,28 +24376,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &8153122312341098595
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3674354326119406137}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &3722357933538324149
 GameObject:
   m_ObjectHideFlags: 0
@@ -25592,7 +24387,6 @@ GameObject:
   - component: {fileID: 3478170260257618039}
   - component: {fileID: 2190204662415500278}
   - component: {fileID: 6878813157028874119}
-  - component: {fileID: 6589611720815880697}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2212
   m_TagString: Untagged
@@ -25609,7 +24403,7 @@ Transform:
   m_GameObject: {fileID: 3722357933538324149}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -185.01189, y: -0.03252299, z: 165.01253}
+  m_LocalPosition: {x: -14.818954, y: -0.7738638, z: -5.3018646}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -25672,27 +24466,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &6589611720815880697
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3722357933538324149}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &3727983821493175866
 GameObject:
   m_ObjectHideFlags: 0
@@ -25704,7 +24477,6 @@ GameObject:
   - component: {fileID: 3396634352396698345}
   - component: {fileID: 6214606414014761904}
   - component: {fileID: 6595264715006193155}
-  - component: {fileID: 737841315157272440}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2261
   m_TagString: Untagged
@@ -25721,7 +24493,7 @@ Transform:
   m_GameObject: {fileID: 3727983821493175866}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -160.01031, y: -0.03252299, z: 170.01291}
+  m_LocalPosition: {x: 10.182617, y: -0.7738638, z: -0.30148315}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -25784,27 +24556,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &737841315157272440
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3727983821493175866}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &3828672506219615397
 GameObject:
   m_ObjectHideFlags: 0
@@ -25816,7 +24567,6 @@ GameObject:
   - component: {fileID: 6162281055135916045}
   - component: {fileID: 6130053906013947639}
   - component: {fileID: 7065318924857242852}
-  - component: {fileID: 2575027391986871803}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2244
   m_TagString: Untagged
@@ -25833,7 +24583,7 @@ Transform:
   m_GameObject: {fileID: 3828672506219615397}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -170.01094, y: -0.03252299, z: 155.01178}
+  m_LocalPosition: {x: 0.18199158, y: -0.7738638, z: -15.302612}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -25896,27 +24646,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &2575027391986871803
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3828672506219615397}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &3851861165085015310
 GameObject:
   m_ObjectHideFlags: 0
@@ -25928,7 +24657,6 @@ GameObject:
   - component: {fileID: 4060567623631253943}
   - component: {fileID: 8782351210746348570}
   - component: {fileID: 6464351494423387239}
-  - component: {fileID: 3504257409015230294}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_30
   m_TagString: Untagged
@@ -26008,28 +24736,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &3504257409015230294
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3851861165085015310}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &3926041037880975908
 GameObject:
   m_ObjectHideFlags: 0
@@ -26041,7 +24747,6 @@ GameObject:
   - component: {fileID: 6023940762216868585}
   - component: {fileID: 2992699818327335671}
   - component: {fileID: 8031926865587631112}
-  - component: {fileID: 937154666898254649}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2284
   m_TagString: Untagged
@@ -26058,7 +24763,7 @@ Transform:
   m_GameObject: {fileID: 3926041037880975908}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -150.00969, y: -0.03252299, z: 155.01178}
+  m_LocalPosition: {x: 20.183243, y: -0.7738638, z: -15.302612}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -26121,27 +24826,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &937154666898254649
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3926041037880975908}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &3950590872246998215
 GameObject:
   m_ObjectHideFlags: 0
@@ -26265,7 +24949,6 @@ GameObject:
   - component: {fileID: 282104343913917390}
   - component: {fileID: 8397706014873475716}
   - component: {fileID: 8857105960363232633}
-  - component: {fileID: 644048636936949938}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2210
   m_TagString: Untagged
@@ -26282,7 +24965,7 @@ Transform:
   m_GameObject: {fileID: 4109168240353250979}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -185.01189, y: -0.03252299, z: 175.01329}
+  m_LocalPosition: {x: -14.818954, y: -0.7738638, z: 4.6988983}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -26345,27 +25028,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &644048636936949938
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4109168240353250979}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &4168213133674867626
 GameObject:
   m_ObjectHideFlags: 0
@@ -26377,7 +25039,6 @@ GameObject:
   - component: {fileID: 843011392457110926}
   - component: {fileID: 7466818147643245417}
   - component: {fileID: 4668820251560073690}
-  - component: {fileID: 6511182183512076699}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_40
   m_TagString: Untagged
@@ -26457,28 +25118,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &6511182183512076699
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4168213133674867626}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &4199134027352887138
 GameObject:
   m_ObjectHideFlags: 0
@@ -26723,7 +25362,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -26836,7 +25475,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -26979,7 +25618,6 @@ GameObject:
   - component: {fileID: 160386229270938921}
   - component: {fileID: 5308170451297371760}
   - component: {fileID: 20542362680299590}
-  - component: {fileID: 2026537599268474176}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_34
   m_TagString: Untagged
@@ -27059,28 +25697,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &2026537599268474176
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4292370793395175093}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &4337024904908501194
 GameObject:
   m_ObjectHideFlags: 0
@@ -27125,7 +25741,6 @@ GameObject:
   - component: {fileID: 8860340334212301994}
   - component: {fileID: 9101969171732218277}
   - component: {fileID: 945144038672120163}
-  - component: {fileID: 2670537114921136310}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_56
   m_TagString: Untagged
@@ -27205,28 +25820,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &2670537114921136310
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4352836511790475889}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &4391001823276283770
 GameObject:
   m_ObjectHideFlags: 0
@@ -27328,7 +25921,6 @@ GameObject:
   - component: {fileID: 812173017996950615}
   - component: {fileID: 2792950287533439721}
   - component: {fileID: 251208191333995384}
-  - component: {fileID: 6033208614372802024}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2235
   m_TagString: Untagged
@@ -27345,7 +25937,7 @@ Transform:
   m_GameObject: {fileID: 4427698421413658041}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -175.01126, y: -0.03252299, z: 150.01138}
+  m_LocalPosition: {x: -4.818329, y: -0.7738638, z: -20.303009}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -27408,27 +26000,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &6033208614372802024
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4427698421413658041}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &4448252552416727765
 GameObject:
   m_ObjectHideFlags: 0
@@ -27440,7 +26011,6 @@ GameObject:
   - component: {fileID: 3669102950545479706}
   - component: {fileID: 8950023652162599678}
   - component: {fileID: 5679291251604368773}
-  - component: {fileID: 4740625257662168643}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_57
   m_TagString: Untagged
@@ -27520,28 +26090,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &4740625257662168643
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4448252552416727765}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &4497805615421479086
 GameObject:
   m_ObjectHideFlags: 0
@@ -27643,7 +26191,6 @@ GameObject:
   - component: {fileID: 7413281425825789389}
   - component: {fileID: 4869486945494070123}
   - component: {fileID: 2611954161368496559}
-  - component: {fileID: 5301617466383272589}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2282
   m_TagString: Untagged
@@ -27660,7 +26207,7 @@ Transform:
   m_GameObject: {fileID: 4607553937576289438}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -150.00969, y: -0.03252299, z: 165.01253}
+  m_LocalPosition: {x: 20.183243, y: -0.7738638, z: -5.3018646}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -27723,27 +26270,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &5301617466383272589
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4607553937576289438}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &4624613797986130680
 GameObject:
   m_ObjectHideFlags: 0
@@ -27779,7 +26305,6 @@ Transform:
   - {fileID: 8787522628705105047}
   - {fileID: 8288720417780232282}
   - {fileID: 143374504001472102}
-  - {fileID: 7008695517337465534}
   - {fileID: 5058125477340125288}
   - {fileID: 1311135918502518586}
   - {fileID: 2169013936453233690}
@@ -28062,7 +26587,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -28078,7 +26603,6 @@ GameObject:
   - component: {fileID: 3668049485494315110}
   - component: {fileID: 8988877369765481917}
   - component: {fileID: 3764611768155830988}
-  - component: {fileID: 2150842720401224877}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2234
   m_TagString: Untagged
@@ -28095,7 +26619,7 @@ Transform:
   m_GameObject: {fileID: 4747514258413685076}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -175.01126, y: -0.03252299, z: 155.01178}
+  m_LocalPosition: {x: -4.818329, y: -0.7738638, z: -15.302612}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -28158,27 +26682,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &2150842720401224877
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4747514258413685076}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &4768035874692432007
 GameObject:
   m_ObjectHideFlags: 0
@@ -28190,7 +26693,6 @@ GameObject:
   - component: {fileID: 3577556450924796209}
   - component: {fileID: 3805421131768820989}
   - component: {fileID: 8843530583455107138}
-  - component: {fileID: 2535529025925281072}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2243
   m_TagString: Untagged
@@ -28207,7 +26709,7 @@ Transform:
   m_GameObject: {fileID: 4768035874692432007}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -170.01094, y: -0.03252299, z: 160.01215}
+  m_LocalPosition: {x: 0.18199158, y: -0.7738638, z: -10.302246}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -28270,27 +26772,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &2535529025925281072
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4768035874692432007}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &4788550037951490346
 GameObject:
   m_ObjectHideFlags: 0
@@ -28302,7 +26783,6 @@ GameObject:
   - component: {fileID: 6376217941680352631}
   - component: {fileID: 1155051113956178573}
   - component: {fileID: 8000107498766524448}
-  - component: {fileID: 1208941639082611716}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_32
   m_TagString: Untagged
@@ -28382,28 +26862,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &1208941639082611716
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4788550037951490346}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &4799785975456464791
 GameObject:
   m_ObjectHideFlags: 0
@@ -28415,7 +26873,6 @@ GameObject:
   - component: {fileID: 4665643106748159831}
   - component: {fileID: 4204907269056533370}
   - component: {fileID: 5232468834321842949}
-  - component: {fileID: 8367531122664879491}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2283
   m_TagString: Untagged
@@ -28432,7 +26889,7 @@ Transform:
   m_GameObject: {fileID: 4799785975456464791}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -150.00969, y: -0.03252299, z: 160.01215}
+  m_LocalPosition: {x: 20.183243, y: -0.7738638, z: -10.302246}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -28495,27 +26952,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &8367531122664879491
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4799785975456464791}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &4811659594754958353
 GameObject:
   m_ObjectHideFlags: 0
@@ -28624,7 +27060,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -28737,7 +27173,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -28753,7 +27189,6 @@ GameObject:
   - component: {fileID: 9023322326616309826}
   - component: {fileID: 7797358589997095991}
   - component: {fileID: 8696061113307382213}
-  - component: {fileID: 104548979726034179}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_62
   m_TagString: Untagged
@@ -28833,28 +27268,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &104548979726034179
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4869381986705295667}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &4877699522139288763
 GameObject:
   m_ObjectHideFlags: 0
@@ -28866,7 +27279,6 @@ GameObject:
   - component: {fileID: 123866916749643131}
   - component: {fileID: 4557015845020495668}
   - component: {fileID: 1710989390901166736}
-  - component: {fileID: 8818806548783943138}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2220
   m_TagString: Untagged
@@ -28883,7 +27295,7 @@ Transform:
   m_GameObject: {fileID: 4877699522139288763}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -180.01157, y: -0.03252299, z: 175.01329}
+  m_LocalPosition: {x: -9.818634, y: -0.7738638, z: 4.6988983}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -28946,27 +27358,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &8818806548783943138
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4877699522139288763}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &4888285096630529389
 GameObject:
   m_ObjectHideFlags: 0
@@ -28978,7 +27369,6 @@ GameObject:
   - component: {fileID: 8151545028796332381}
   - component: {fileID: 2470958034928160476}
   - component: {fileID: 5135127242511294945}
-  - component: {fileID: 7544869017164242177}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2265
   m_TagString: Untagged
@@ -28995,7 +27385,7 @@ Transform:
   m_GameObject: {fileID: 4888285096630529389}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -160.01031, y: -0.03252299, z: 150.01138}
+  m_LocalPosition: {x: 10.182617, y: -0.7738638, z: -20.303009}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -29058,27 +27448,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &7544869017164242177
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4888285096630529389}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &4975890067462927786
 GameObject:
   m_ObjectHideFlags: 0
@@ -29090,7 +27459,6 @@ GameObject:
   - component: {fileID: 8032568873930367476}
   - component: {fileID: 3931698608637601936}
   - component: {fileID: 1708575031724504563}
-  - component: {fileID: 7581015456166752698}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2278
   m_TagString: Untagged
@@ -29107,7 +27475,7 @@ Transform:
   m_GameObject: {fileID: 4975890067462927786}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -150.00969, y: -0.03252299, z: 185.01405}
+  m_LocalPosition: {x: 20.183243, y: -0.7738638, z: 14.699661}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -29170,27 +27538,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &7581015456166752698
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4975890067462927786}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &5003216964930227867
 GameObject:
   m_ObjectHideFlags: 0
@@ -29299,7 +27646,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -29315,7 +27662,6 @@ GameObject:
   - component: {fileID: 967484521026417346}
   - component: {fileID: 3526649974452759132}
   - component: {fileID: 1908456356606845598}
-  - component: {fileID: 6755454279443826510}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2225
   m_TagString: Untagged
@@ -29332,7 +27678,7 @@ Transform:
   m_GameObject: {fileID: 5059486503978216302}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -180.01157, y: -0.03252299, z: 150.01138}
+  m_LocalPosition: {x: -9.818634, y: -0.7738638, z: -20.303009}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -29395,27 +27741,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &6755454279443826510
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5059486503978216302}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &5094780154154436640
 GameObject:
   m_ObjectHideFlags: 0
@@ -29427,7 +27752,6 @@ GameObject:
   - component: {fileID: 73151192413848753}
   - component: {fileID: 5959830021309601645}
   - component: {fileID: 8347148487681853780}
-  - component: {fileID: 8210759728285511252}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_82
   m_TagString: Untagged
@@ -29507,28 +27831,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &8210759728285511252
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5094780154154436640}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &5141059594828841346
 GameObject:
   m_ObjectHideFlags: 0
@@ -29540,7 +27842,6 @@ GameObject:
   - component: {fileID: 3430163845822822319}
   - component: {fileID: 991314366763643905}
   - component: {fileID: 8018677880325359109}
-  - component: {fileID: 2488469168384043498}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2255
   m_TagString: Untagged
@@ -29557,7 +27858,7 @@ Transform:
   m_GameObject: {fileID: 5141059594828841346}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -165.01064, y: -0.03252299, z: 150.01138}
+  m_LocalPosition: {x: 5.1822968, y: -0.7738638, z: -20.303009}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -29620,27 +27921,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &2488469168384043498
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5141059594828841346}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &5156447175104670586
 GameObject:
   m_ObjectHideFlags: 0
@@ -29749,7 +28029,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -29765,7 +28045,6 @@ GameObject:
   - component: {fileID: 8125969214631370625}
   - component: {fileID: 6405630696013678667}
   - component: {fileID: 3407063088074306412}
-  - component: {fileID: 3957961442094510064}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_64
   m_TagString: Untagged
@@ -29845,28 +28124,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &3957961442094510064
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5189182419090033670}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &5228232936843837834
 GameObject:
   m_ObjectHideFlags: 0
@@ -29878,7 +28135,6 @@ GameObject:
   - component: {fileID: 7379615321458609169}
   - component: {fileID: 1006140785976563923}
   - component: {fileID: 7322995925313715167}
-  - component: {fileID: 8792749546505907315}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_25
   m_TagString: Untagged
@@ -29958,28 +28214,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &8792749546505907315
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5228232936843837834}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &5244482659600738117
 GameObject:
   m_ObjectHideFlags: 0
@@ -30081,7 +28315,6 @@ GameObject:
   - component: {fileID: 1503094591224954413}
   - component: {fileID: 4311144050302729822}
   - component: {fileID: 7636413839643939241}
-  - component: {fileID: 7206460466213787788}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_36
   m_TagString: Untagged
@@ -30161,28 +28394,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &7206460466213787788
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5362270712931675204}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &5411481711852515722
 GameObject:
   m_ObjectHideFlags: 0
@@ -30194,7 +28405,6 @@ GameObject:
   - component: {fileID: 8831048447724895802}
   - component: {fileID: 4106805896543668480}
   - component: {fileID: 5443988591051800674}
-  - component: {fileID: 8658583584034971369}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_72
   m_TagString: Untagged
@@ -30274,28 +28484,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &8658583584034971369
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5411481711852515722}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &5439366193470070318
 GameObject:
   m_ObjectHideFlags: 0
@@ -30307,7 +28495,6 @@ GameObject:
   - component: {fileID: 6949072253174960860}
   - component: {fileID: 3333351044132484821}
   - component: {fileID: 4729476350725018100}
-  - component: {fileID: 6909680863761370133}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_78
   m_TagString: Untagged
@@ -30387,28 +28574,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &6909680863761370133
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5439366193470070318}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &5466699013939244323
 GameObject:
   m_ObjectHideFlags: 0
@@ -30517,7 +28682,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -30533,7 +28698,6 @@ GameObject:
   - component: {fileID: 8354811250310893239}
   - component: {fileID: 2395876007330505}
   - component: {fileID: 4269684962451051635}
-  - component: {fileID: 5038419154026744952}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_70
   m_TagString: Untagged
@@ -30613,28 +28777,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &5038419154026744952
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5478917355115474053}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &5507211169786998855
 GameObject:
   m_ObjectHideFlags: 0
@@ -30950,7 +29092,6 @@ GameObject:
   - component: {fileID: 6367940649442063038}
   - component: {fileID: 3693423198880904681}
   - component: {fileID: 956176363753443330}
-  - component: {fileID: 486174213071701277}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2252
   m_TagString: Untagged
@@ -30967,7 +29108,7 @@ Transform:
   m_GameObject: {fileID: 5695508097303625853}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -165.01064, y: -0.03252299, z: 165.01253}
+  m_LocalPosition: {x: 5.1822968, y: -0.7738638, z: -5.3018646}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -31030,27 +29171,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &486174213071701277
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5695508097303625853}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &5754028433253442773
 GameObject:
   m_ObjectHideFlags: 0
@@ -31141,7 +29261,6 @@ GameObject:
   - component: {fileID: 2871875274148887123}
   - component: {fileID: 6107260962827173988}
   - component: {fileID: 2295972637307458296}
-  - component: {fileID: 3057662305342502179}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2253
   m_TagString: Untagged
@@ -31158,7 +29277,7 @@ Transform:
   m_GameObject: {fileID: 5787901079941053781}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -165.01064, y: -0.03252299, z: 160.01215}
+  m_LocalPosition: {x: 5.1822968, y: -0.7738638, z: -10.302246}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -31221,27 +29340,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &3057662305342502179
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5787901079941053781}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &5810870289556011726
 GameObject:
   m_ObjectHideFlags: 0
@@ -31389,7 +29487,6 @@ GameObject:
   - component: {fileID: 4477507018873018859}
   - component: {fileID: 571476484451853065}
   - component: {fileID: 1251355572162500418}
-  - component: {fileID: 4305094602890759534}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2271
   m_TagString: Untagged
@@ -31406,7 +29503,7 @@ Transform:
   m_GameObject: {fileID: 5868105048732893417}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -155.01001, y: -0.03252299, z: 170.01291}
+  m_LocalPosition: {x: 15.182922, y: -0.7738638, z: -0.30148315}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -31469,27 +29566,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &4305094602890759534
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5868105048732893417}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &5873810346004960091
 GameObject:
   m_ObjectHideFlags: 0
@@ -31598,7 +29674,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -31614,7 +29690,6 @@ GameObject:
   - component: {fileID: 2026828251153752018}
   - component: {fileID: 8590206146365557625}
   - component: {fileID: 3794862770924947101}
-  - component: {fileID: 5437019265389941475}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_86
   m_TagString: Untagged
@@ -31694,28 +29769,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &5437019265389941475
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6052232164256269417}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &6057429189720970597
 GameObject:
   m_ObjectHideFlags: 0
@@ -31895,7 +29948,6 @@ GameObject:
   - component: {fileID: 8156827685451460985}
   - component: {fileID: 1489280822857144997}
   - component: {fileID: 8546171060928959199}
-  - component: {fileID: 2838764796135739761}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2250
   m_TagString: Untagged
@@ -31912,7 +29964,7 @@ Transform:
   m_GameObject: {fileID: 6133231080751632717}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -165.01064, y: -0.03252299, z: 175.01329}
+  m_LocalPosition: {x: 5.1822968, y: -0.7738638, z: 4.6988983}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -31975,27 +30027,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &2838764796135739761
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6133231080751632717}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &6227664726607028503
 GameObject:
   m_ObjectHideFlags: 0
@@ -32007,7 +30038,6 @@ GameObject:
   - component: {fileID: 1138624197977957505}
   - component: {fileID: 6598048036622866183}
   - component: {fileID: 6904208189343747155}
-  - component: {fileID: 8731393824720941793}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2268
   m_TagString: Untagged
@@ -32024,7 +30054,7 @@ Transform:
   m_GameObject: {fileID: 6227664726607028503}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -155.01001, y: -0.03252299, z: 185.01405}
+  m_LocalPosition: {x: 15.182922, y: -0.7738638, z: 14.699661}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -32087,27 +30117,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &8731393824720941793
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6227664726607028503}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &6280667054538262207
 GameObject:
   m_ObjectHideFlags: 0
@@ -32209,7 +30218,6 @@ GameObject:
   - component: {fileID: 8360412159280380693}
   - component: {fileID: 3735329972879921725}
   - component: {fileID: 2132204865690457715}
-  - component: {fileID: 4679653833421155079}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2209
   m_TagString: Untagged
@@ -32226,7 +30234,7 @@ Transform:
   m_GameObject: {fileID: 6283834739264835537}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -185.01189, y: -0.03252299, z: 180.01367}
+  m_LocalPosition: {x: -14.818954, y: -0.7738638, z: 9.69928}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -32289,27 +30297,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &4679653833421155079
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6283834739264835537}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &6344933817825369013
 GameObject:
   m_ObjectHideFlags: 0
@@ -32321,7 +30308,6 @@ GameObject:
   - component: {fileID: 4870970276652592684}
   - component: {fileID: 1024800690725414157}
   - component: {fileID: 8799425387078855653}
-  - component: {fileID: 6919115172133324951}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2230
   m_TagString: Untagged
@@ -32338,7 +30324,7 @@ Transform:
   m_GameObject: {fileID: 6344933817825369013}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -175.01126, y: -0.03252299, z: 175.01329}
+  m_LocalPosition: {x: -4.818329, y: -0.7738638, z: 4.6988983}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -32401,27 +30387,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &6919115172133324951
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6344933817825369013}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &6371836605808617913
 GameObject:
   m_ObjectHideFlags: 0
@@ -32523,7 +30488,6 @@ GameObject:
   - component: {fileID: 3907139547548193429}
   - component: {fileID: 7275488905377159658}
   - component: {fileID: 5553476680651584403}
-  - component: {fileID: 5466604694506539737}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_58
   m_TagString: Untagged
@@ -32603,28 +30567,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &5466604694506539737
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6449659914121901493}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &6474334096847982815
 GameObject:
   m_ObjectHideFlags: 0
@@ -32636,7 +30578,6 @@ GameObject:
   - component: {fileID: 2458106816849766893}
   - component: {fileID: 4910219566612344541}
   - component: {fileID: 7555243217886909914}
-  - component: {fileID: 91482274650418007}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2254
   m_TagString: Untagged
@@ -32653,7 +30594,7 @@ Transform:
   m_GameObject: {fileID: 6474334096847982815}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -165.01064, y: -0.03252299, z: 155.01178}
+  m_LocalPosition: {x: 5.1822968, y: -0.7738638, z: -15.302612}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -32716,27 +30657,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &91482274650418007
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6474334096847982815}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &6482601670124852096
 GameObject:
   m_ObjectHideFlags: 0
@@ -32929,7 +30849,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -33042,7 +30962,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -33074,12 +30994,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6603554358585857601}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -154.9997, y: 8.862122, z: 150.08}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -150.02995, y: 8.862122, z: 154.8897}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 6380114948763972088}
+  m_Father: {fileID: 3668979890340645439}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &9137545983348299822
 MeshFilter:
@@ -33155,7 +31075,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -33171,7 +31091,6 @@ GameObject:
   - component: {fileID: 1320079936694621656}
   - component: {fileID: 5292436800712665471}
   - component: {fileID: 5948755287041377718}
-  - component: {fileID: 3954776910424097303}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2274
   m_TagString: Untagged
@@ -33188,7 +31107,7 @@ Transform:
   m_GameObject: {fileID: 6690131764748071107}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -155.01001, y: -0.03252299, z: 155.01178}
+  m_LocalPosition: {x: 15.182922, y: -0.7738638, z: -15.302612}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -33251,27 +31170,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &3954776910424097303
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6690131764748071107}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &6707229490730518069
 GameObject:
   m_ObjectHideFlags: 0
@@ -33283,7 +31181,6 @@ GameObject:
   - component: {fileID: 6284937880660218056}
   - component: {fileID: 8008612103068158073}
   - component: {fileID: 2937261272037054992}
-  - component: {fileID: 4745918387271347618}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_59
   m_TagString: Untagged
@@ -33363,28 +31260,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &4745918387271347618
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6707229490730518069}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &6720814634940923674
 GameObject:
   m_ObjectHideFlags: 0
@@ -33396,7 +31271,6 @@ GameObject:
   - component: {fileID: 5053801602561193512}
   - component: {fileID: 8164657318101196558}
   - component: {fileID: 5001375985795649158}
-  - component: {fileID: 7622968559570490588}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2233
   m_TagString: Untagged
@@ -33413,7 +31287,7 @@ Transform:
   m_GameObject: {fileID: 6720814634940923674}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -175.01126, y: -0.03252299, z: 160.01215}
+  m_LocalPosition: {x: -4.818329, y: -0.7738638, z: -10.302246}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -33476,27 +31350,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &7622968559570490588
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6720814634940923674}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &6735538690975634546
 GameObject:
   m_ObjectHideFlags: 0
@@ -33598,7 +31451,6 @@ GameObject:
   - component: {fileID: 172257441635326161}
   - component: {fileID: 6951253475206569534}
   - component: {fileID: 5243489084079146387}
-  - component: {fileID: 3316212635377788098}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_48
   m_TagString: Untagged
@@ -33678,13 +31530,45 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &3316212635377788098
-MeshCollider:
+--- !u!1 &6779600528277573391
+GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6744108270123375463}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2738642768741760321}
+  - component: {fileID: 7221881371457182759}
+  m_Layer: 0
+  m_Name: Boundary (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2738642768741760321
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6779600528277573391}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: -188.046, y: 15.14134, z: 168.65}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1311135918502518586}
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!65 &7221881371457182759
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6779600528277573391}
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -33696,10 +31580,9 @@ MeshCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
+  serializedVersion: 3
+  m_Size: {x: 41.974804, y: 14.460442, z: 0.64680463}
+  m_Center: {x: -2.3123665, y: -8.389866, z: -2.0046768}
 --- !u!1 &6824072320552965922
 GameObject:
   m_ObjectHideFlags: 0
@@ -33711,7 +31594,6 @@ GameObject:
   - component: {fileID: 5418538775206426455}
   - component: {fileID: 8135075407697712450}
   - component: {fileID: 511575147675010073}
-  - component: {fileID: 3859669061361251322}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_23
   m_TagString: Untagged
@@ -33791,28 +31673,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &3859669061361251322
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6824072320552965922}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &6845730896021648506
 GameObject:
   m_ObjectHideFlags: 0
@@ -33930,12 +31790,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6928411361392220632}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -149.9997, y: 8.862122, z: 150.08}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -150.02995, y: 8.862122, z: 149.8897}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 6380114948763972088}
+  m_Father: {fileID: 3668979890340645439}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &1707605118363071609
 MeshFilter:
@@ -34011,7 +31871,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -34124,7 +31984,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -34140,7 +32000,6 @@ GameObject:
   - component: {fileID: 5681383649707625121}
   - component: {fileID: 2506534428077755762}
   - component: {fileID: 3902937017817746671}
-  - component: {fileID: 1903996178547471181}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_44
   m_TagString: Untagged
@@ -34220,28 +32079,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &1903996178547471181
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6960435611301618185}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &7045216001391614154
 GameObject:
   m_ObjectHideFlags: 0
@@ -34253,7 +32090,6 @@ GameObject:
   - component: {fileID: 2836040835260102089}
   - component: {fileID: 6247131013485844634}
   - component: {fileID: 2785322778500042031}
-  - component: {fileID: 657004636511821069}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2221
   m_TagString: Untagged
@@ -34270,7 +32106,7 @@ Transform:
   m_GameObject: {fileID: 7045216001391614154}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -180.01157, y: -0.03252299, z: 170.01291}
+  m_LocalPosition: {x: -9.818634, y: -0.7738638, z: -0.30148315}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -34333,27 +32169,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &657004636511821069
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7045216001391614154}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &7049784612150388347
 GameObject:
   m_ObjectHideFlags: 0
@@ -34365,7 +32180,6 @@ GameObject:
   - component: {fileID: 8490986124387341903}
   - component: {fileID: 6274679000361982249}
   - component: {fileID: 2695825362086368942}
-  - component: {fileID: 5574837072108691668}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2214
   m_TagString: Untagged
@@ -34382,7 +32196,7 @@ Transform:
   m_GameObject: {fileID: 7049784612150388347}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -185.01189, y: -0.03252299, z: 155.01178}
+  m_LocalPosition: {x: -14.818954, y: -0.7738638, z: -15.302612}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -34445,27 +32259,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &5574837072108691668
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7049784612150388347}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &7067680549448131898
 GameObject:
   m_ObjectHideFlags: 0
@@ -34664,42 +32457,11 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 43558350703450466, guid: 909461d61ba3ce94590698bdcf283e5b, type: 2}
---- !u!1 &7252636380488420899
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1567236848715656188}
-  m_Layer: 0
-  m_Name: Set (1)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1567236848715656188
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7252636380488420899}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 6380114948763972088}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7258417266424002837
 GameObject:
   m_ObjectHideFlags: 0
@@ -34824,7 +32586,6 @@ GameObject:
   - component: {fileID: 6925417693956865598}
   - component: {fileID: 7073332180957013896}
   - component: {fileID: 8674389919421362064}
-  - component: {fileID: 1216067387949668139}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2232
   m_TagString: Untagged
@@ -34841,7 +32602,7 @@ Transform:
   m_GameObject: {fileID: 7266833224210202287}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -175.01126, y: -0.03252299, z: 165.01253}
+  m_LocalPosition: {x: -4.818329, y: -0.7738638, z: -5.3018646}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -34904,58 +32665,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &1216067387949668139
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7266833224210202287}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
---- !u!1 &7371767510200272196
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 7763472896886450160}
-  m_Layer: 0
-  m_Name: Set (1)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &7763472896886450160
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7371767510200272196}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 2867559195259185632}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7460472006054788436
 GameObject:
   m_ObjectHideFlags: 0
@@ -34967,7 +32676,6 @@ GameObject:
   - component: {fileID: 4680245278229492699}
   - component: {fileID: 3956205810189177132}
   - component: {fileID: 7679803274199207233}
-  - component: {fileID: 8884697183930423216}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_35
   m_TagString: Untagged
@@ -35047,28 +32755,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &8884697183930423216
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7460472006054788436}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &7476880575151142646
 GameObject:
   m_ObjectHideFlags: 0
@@ -35080,7 +32766,6 @@ GameObject:
   - component: {fileID: 8323160127764585830}
   - component: {fileID: 3899319265210018629}
   - component: {fileID: 2964026471653953392}
-  - component: {fileID: 7843616495774721400}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_60
   m_TagString: Untagged
@@ -35160,28 +32845,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &7843616495774721400
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7476880575151142646}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &7479061164573221434
 GameObject:
   m_ObjectHideFlags: 0
@@ -35193,7 +32856,6 @@ GameObject:
   - component: {fileID: 7183201483452039180}
   - component: {fileID: 6014931258697196539}
   - component: {fileID: 7126108521242791425}
-  - component: {fileID: 2760693757685010065}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_31
   m_TagString: Untagged
@@ -35273,28 +32935,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &2760693757685010065
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7479061164573221434}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &7538845667813223898
 GameObject:
   m_ObjectHideFlags: 0
@@ -35496,12 +33136,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7586368439249366871}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -174.9997, y: 8.862122, z: 150.08}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: -150.02995, y: 8.862122, z: 174.8897}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 6380114948763972088}
+  m_Father: {fileID: 3668979890340645439}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &2443949682429177844
 MeshFilter:
@@ -35577,7 +33217,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -35593,7 +33233,6 @@ GameObject:
   - component: {fileID: 3634755362985561362}
   - component: {fileID: 123239015703479303}
   - component: {fileID: 7117593244073414607}
-  - component: {fileID: 7423154771747974836}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2240
   m_TagString: Untagged
@@ -35610,7 +33249,7 @@ Transform:
   m_GameObject: {fileID: 7600679338341219791}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -170.01094, y: -0.03252299, z: 175.01329}
+  m_LocalPosition: {x: 0.18199158, y: -0.7738638, z: 4.6988983}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -35673,27 +33312,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &7423154771747974836
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7600679338341219791}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &7604496675115435612
 GameObject:
   m_ObjectHideFlags: 0
@@ -35795,7 +33413,6 @@ GameObject:
   - component: {fileID: 1435036729942108338}
   - component: {fileID: 2112254025060612512}
   - component: {fileID: 8555019770899393722}
-  - component: {fileID: 2770996649960214226}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_52
   m_TagString: Untagged
@@ -35875,28 +33492,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &2770996649960214226
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7611497511013860185}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &7639835994866419745
 GameObject:
   m_ObjectHideFlags: 0
@@ -35943,7 +33538,6 @@ GameObject:
   - component: {fileID: 3043554705758372832}
   - component: {fileID: 9010701855478958661}
   - component: {fileID: 373799132880203345}
-  - component: {fileID: 3076602781274487324}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2270
   m_TagString: Untagged
@@ -35960,7 +33554,7 @@ Transform:
   m_GameObject: {fileID: 7662477601870865191}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -155.01001, y: -0.03252299, z: 175.01329}
+  m_LocalPosition: {x: 15.182922, y: -0.7738638, z: 4.6988983}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -36023,27 +33617,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &3076602781274487324
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7662477601870865191}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &7734116150631075311
 GameObject:
   m_ObjectHideFlags: 0
@@ -36055,7 +33628,6 @@ GameObject:
   - component: {fileID: 29312808093544597}
   - component: {fileID: 4220759420606857628}
   - component: {fileID: 6489757040488095787}
-  - component: {fileID: 5179169695889004836}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_39
   m_TagString: Untagged
@@ -36135,28 +33707,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &5179169695889004836
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7734116150631075311}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &7760594493248490128
 GameObject:
   m_ObjectHideFlags: 0
@@ -36188,6 +33738,9 @@ Transform:
   m_Children:
   - {fileID: 3685480356860906826}
   - {fileID: 3668979890340645439}
+  - {fileID: 349566847077990659}
+  - {fileID: 2738642768741760321}
+  - {fileID: 4714485548725929895}
   m_Father: {fileID: 4803880940510202890}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7862479135895872054
@@ -36298,7 +33851,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -36346,7 +33899,6 @@ GameObject:
   - component: {fileID: 4178222691962583618}
   - component: {fileID: 201940847378171979}
   - component: {fileID: 2306114767593942145}
-  - component: {fileID: 4944122737620195815}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2269
   m_TagString: Untagged
@@ -36363,7 +33915,7 @@ Transform:
   m_GameObject: {fileID: 7992708708468213859}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -155.01001, y: -0.03252299, z: 180.01367}
+  m_LocalPosition: {x: 15.182922, y: -0.7738638, z: 9.69928}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -36426,27 +33978,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &4944122737620195815
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7992708708468213859}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &8054621511513453342
 GameObject:
   m_ObjectHideFlags: 0
@@ -36458,7 +33989,6 @@ GameObject:
   - component: {fileID: 2408440100161343664}
   - component: {fileID: 7595020917700875065}
   - component: {fileID: 1687220881406397950}
-  - component: {fileID: 1376737687841120227}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2224
   m_TagString: Untagged
@@ -36475,7 +34005,7 @@ Transform:
   m_GameObject: {fileID: 8054621511513453342}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -180.01157, y: -0.03252299, z: 155.01178}
+  m_LocalPosition: {x: -9.818634, y: -0.7738638, z: -15.302612}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -36538,27 +34068,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &1376737687841120227
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8054621511513453342}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &8199075247497321581
 GameObject:
   m_ObjectHideFlags: 0
@@ -36667,7 +34176,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -36683,7 +34192,6 @@ GameObject:
   - component: {fileID: 5901286145837246003}
   - component: {fileID: 6204508790312734514}
   - component: {fileID: 5321569800667923775}
-  - component: {fileID: 8135348964699539830}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2249
   m_TagString: Untagged
@@ -36700,7 +34208,7 @@ Transform:
   m_GameObject: {fileID: 8211156121696793461}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -165.01064, y: -0.03252299, z: 180.01367}
+  m_LocalPosition: {x: 5.1822968, y: -0.7738638, z: 9.69928}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -36763,27 +34271,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &8135348964699539830
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8211156121696793461}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &8223002454450006185
 GameObject:
   m_ObjectHideFlags: 0
@@ -36892,7 +34379,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -36908,7 +34395,6 @@ GameObject:
   - component: {fileID: 3743670777044673439}
   - component: {fileID: 5873696796061258455}
   - component: {fileID: 3888690366515082419}
-  - component: {fileID: 5499757049616039634}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_61
   m_TagString: Untagged
@@ -36988,28 +34474,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &5499757049616039634
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8259833335852769731}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &8272811386111132926
 GameObject:
   m_ObjectHideFlags: 0
@@ -37021,7 +34485,6 @@ GameObject:
   - component: {fileID: 6804244662069053184}
   - component: {fileID: 4198173880708881060}
   - component: {fileID: 7090256306842479744}
-  - component: {fileID: 4213508070699676245}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_38
   m_TagString: Untagged
@@ -37101,28 +34564,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &4213508070699676245
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8272811386111132926}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &8291644969007443342
 GameObject:
   m_ObjectHideFlags: 0
@@ -37134,7 +34575,6 @@ GameObject:
   - component: {fileID: 8486473359308481325}
   - component: {fileID: 7219507309811170608}
   - component: {fileID: 844077590715839176}
-  - component: {fileID: 6850915380259383570}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_66
   m_TagString: Untagged
@@ -37214,28 +34654,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &6850915380259383570
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8291644969007443342}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &8322639403608620481
 GameObject:
   m_ObjectHideFlags: 0
@@ -37281,7 +34699,6 @@ GameObject:
   - component: {fileID: 8099417632309562239}
   - component: {fileID: 5016692648520716439}
   - component: {fileID: 1805591324767194323}
-  - component: {fileID: 6994138832275662891}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_65
   m_TagString: Untagged
@@ -37361,28 +34778,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &6994138832275662891
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8329235150207858416}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &8339759443940017417
 GameObject:
   m_ObjectHideFlags: 0
@@ -37491,7 +34886,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -37507,7 +34902,6 @@ GameObject:
   - component: {fileID: 6065596554681507857}
   - component: {fileID: 3296892540789642283}
   - component: {fileID: 7668037462386720069}
-  - component: {fileID: 5137120899885951859}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2228
   m_TagString: Untagged
@@ -37524,7 +34918,7 @@ Transform:
   m_GameObject: {fileID: 8445401389927906363}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -175.01126, y: -0.03252299, z: 185.01405}
+  m_LocalPosition: {x: -4.818329, y: -0.7738638, z: 14.699661}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -37587,27 +34981,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &5137120899885951859
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8445401389927906363}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &8455357689267021728
 GameObject:
   m_ObjectHideFlags: 0
@@ -37619,7 +34992,6 @@ GameObject:
   - component: {fileID: 7592742652081027012}
   - component: {fileID: 476992993133982733}
   - component: {fileID: 243590063182704992}
-  - component: {fileID: 4668486742194775677}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2263
   m_TagString: Untagged
@@ -37636,7 +35008,7 @@ Transform:
   m_GameObject: {fileID: 8455357689267021728}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -160.01031, y: -0.03252299, z: 160.01215}
+  m_LocalPosition: {x: 10.182617, y: -0.7738638, z: -10.302246}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -37699,27 +35071,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &4668486742194775677
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8455357689267021728}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &8512086861817020754
 GameObject:
   m_ObjectHideFlags: 0
@@ -37731,7 +35082,6 @@ GameObject:
   - component: {fileID: 2902263921749479892}
   - component: {fileID: 729390221143672202}
   - component: {fileID: 3926350210492662876}
-  - component: {fileID: 5249377268382925204}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_37
   m_TagString: Untagged
@@ -37811,28 +35161,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &5249377268382925204
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8512086861817020754}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &8520550939942345941
 GameObject:
   m_ObjectHideFlags: 0
@@ -38031,7 +35359,7 @@ MeshCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 1
   m_CookingOptions: 30
@@ -38047,7 +35375,6 @@ GameObject:
   - component: {fileID: 6217722761527349274}
   - component: {fileID: 4601717868509500114}
   - component: {fileID: 2669818814736706730}
-  - component: {fileID: 5241904576044098231}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_80
   m_TagString: Untagged
@@ -38127,28 +35454,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &5241904576044098231
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8677578497066720994}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &8752943799626660185
 GameObject:
   m_ObjectHideFlags: 0
@@ -43008,7 +40313,6 @@ GameObject:
   - component: {fileID: 3121386714667331327}
   - component: {fileID: 8554942224576633983}
   - component: {fileID: 3545800626354474861}
-  - component: {fileID: 2785373881899024582}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2222
   m_TagString: Untagged
@@ -43025,7 +40329,7 @@ Transform:
   m_GameObject: {fileID: 8793938719544870711}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -180.01157, y: -0.03252299, z: 165.01253}
+  m_LocalPosition: {x: -9.818634, y: -0.7738638, z: -5.3018646}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -43088,27 +40392,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &2785373881899024582
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8793938719544870711}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &8806683523616154420
 GameObject:
   m_ObjectHideFlags: 0
@@ -43120,7 +40403,6 @@ GameObject:
   - component: {fileID: 2887558164783331313}
   - component: {fileID: 6899773422195115793}
   - component: {fileID: 5288957842906308096}
-  - component: {fileID: 734303390407584979}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_87
   m_TagString: Untagged
@@ -43200,28 +40482,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &734303390407584979
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8806683523616154420}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &8875481624601420813
 GameObject:
   m_ObjectHideFlags: 0
@@ -43264,7 +40524,6 @@ GameObject:
   - component: {fileID: 5752707661291648809}
   - component: {fileID: 6624065760635568821}
   - component: {fileID: 5006995389867463166}
-  - component: {fileID: 6163718367874062940}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2242
   m_TagString: Untagged
@@ -43281,7 +40540,7 @@ Transform:
   m_GameObject: {fileID: 8958805538766934604}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -170.01094, y: -0.03252299, z: 165.01253}
+  m_LocalPosition: {x: 0.18199158, y: -0.7738638, z: -5.3018646}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -43344,67 +40603,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &6163718367874062940
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8958805538766934604}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
---- !u!1 &9023207061786340770
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2867559195259185632}
-  m_Layer: 0
-  m_Name: Set
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2867559195259185632
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9023207061786340770}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: -340.25, y: 0, z: -0.11}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 8113889779747516185}
-  - {fileID: 4190082273992616459}
-  - {fileID: 2026797427993027665}
-  - {fileID: 5311984086391936433}
-  - {fileID: 3092616863964936250}
-  - {fileID: 3089247767202403664}
-  - {fileID: 190518302003319337}
-  - {fileID: 8055388333912878108}
-  - {fileID: 7763472896886450160}
-  m_Father: {fileID: 3668979890340645439}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!1 &9063381758360774278
 GameObject:
   m_ObjectHideFlags: 0
@@ -43416,7 +40614,6 @@ GameObject:
   - component: {fileID: 7287809381966211238}
   - component: {fileID: 8868146580223252710}
   - component: {fileID: 3717679721134525198}
-  - component: {fileID: 3054056110840924184}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_46
   m_TagString: Untagged
@@ -43496,28 +40693,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &3054056110840924184
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9063381758360774278}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1 &9100915807186608973
 GameObject:
   m_ObjectHideFlags: 0
@@ -43529,7 +40704,6 @@ GameObject:
   - component: {fileID: 8015288652406695060}
   - component: {fileID: 1957701510990146821}
   - component: {fileID: 7915005193371478371}
-  - component: {fileID: 8077058711279687960}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Floor_02_2219
   m_TagString: Untagged
@@ -43546,7 +40720,7 @@ Transform:
   m_GameObject: {fileID: 9100915807186608973}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -180.01157, y: -0.03252299, z: 180.01367}
+  m_LocalPosition: {x: -9.818634, y: -0.7738638, z: 9.69928}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -43609,27 +40783,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &8077058711279687960
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9100915807186608973}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 5.0003223, y: 0.2504834, z: 5.000693}
-  m_Center: {x: -2.4997997, y: -0.10384083, z: 2.500337}
 --- !u!1 &9132319371178170268
 GameObject:
   m_ObjectHideFlags: 0
@@ -43683,8 +40836,22 @@ Transform:
   - {fileID: 489932072206426729}
   - {fileID: 2941171239777607542}
   - {fileID: 6638039510982725900}
-  - {fileID: 2867559195259185632}
-  - {fileID: 6380114948763972088}
+  - {fileID: 8113889779747516185}
+  - {fileID: 4190082273992616459}
+  - {fileID: 2026797427993027665}
+  - {fileID: 5311984086391936433}
+  - {fileID: 3092616863964936250}
+  - {fileID: 3089247767202403664}
+  - {fileID: 190518302003319337}
+  - {fileID: 8055388333912878108}
+  - {fileID: 1168430968273111433}
+  - {fileID: 8099965914641587953}
+  - {fileID: 509448104320524446}
+  - {fileID: 5122310293642969045}
+  - {fileID: 7968154002759126366}
+  - {fileID: 8005404594788664751}
+  - {fileID: 5101373686759943473}
+  - {fileID: 5131678021455584570}
   m_Father: {fileID: 1311135918502518586}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &9197595431764382879
@@ -43788,7 +40955,6 @@ GameObject:
   - component: {fileID: 3450823785511156620}
   - component: {fileID: 6444545213340563049}
   - component: {fileID: 2703929203551131247}
-  - component: {fileID: 9101652756953745835}
   m_Layer: 0
   m_Name: SM_Env_Dwarf_Wall_01_68
   m_TagString: Untagged
@@ -43868,28 +41034,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &9101652756953745835
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9202956433205896053}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 1
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 43842661047123564, guid: 315b7db4433205f46a7b5307084367c1, type: 2}
 --- !u!1001 &147006960363006174
 PrefabInstance:
   m_ObjectHideFlags: 0
