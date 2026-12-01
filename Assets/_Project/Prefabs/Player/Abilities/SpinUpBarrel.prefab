@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8665507336656608042
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4056896074269187146}
+  - component: {fileID: 6764144845689601404}
+  m_Layer: 0
+  m_Name: SpinUpBarrel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4056896074269187146
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8665507336656608042}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 92.72322, y: 0, z: 23.7205}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6764144845689601404
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8665507336656608042}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67093a7d159338242a77561b1cd62566, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AcceleratingFireAbility
+  _fireRateModifierTemplate:
+    _stat: {fileID: 11400000, guid: 964752eef65874f81ac81c91bcd219d4, type: 2}
+    _operation: 1
+    _value: 1
+    _duration: 0
+    _permanent: 1
+  _rampTime: 3
+  _maxMultiplier: 2
+  _moveSpeedModifierTemplate:
+    _stat: {fileID: 11400000, guid: f16290ba96ad143d0acc8b036247bf25, type: 2}
+    _operation: 1
+    _value: 1
+    _duration: 0
+    _permanent: 1
+  _maxMovementPenalty: 0.6
+  _debugHeldTime: 0
+  _debugMultiplier: 0
+  _debugFireRate: 0
+  _debugMoveSpeed: 0

@@ -17,7 +17,7 @@ MonoBehaviour:
   _description: Shots automatically deal critical hits (2x damage) after standing
     still for 1 second.
   _icon: {fileID: 21300000, guid: be142b6cfbf1e2448871d9e9c8d6af36, type: 3}
-  _rarity: 1
+  _rarity: 2
   _modifiers: []
   _abilityPrefab: {fileID: 1760862529466165429, guid: 66be1aa1ffc6686469ccd8a4c8d1053f, type: 3}
   _zoom: 0

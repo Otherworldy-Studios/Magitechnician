@@ -51,6 +51,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 104430a6f9c7a41d4b7152ef34a9a035, type: 2}
   - {fileID: 11400000, guid: ecdbab3c7e7e87f49845b53a95f5689e, type: 2}
   - {fileID: 11400000, guid: 8a8726c99a6304092bd6a387999d477d, type: 2}
+  - {fileID: 11400000, guid: 23b342c78354aa84ea022110737fb831, type: 2}
   _magazines:
   - {fileID: 11400000, guid: de9b6e547c2ab2446abb4220035d3a1d, type: 2}
   - {fileID: 11400000, guid: 572efa32a0571dd428b02c8af3ceb02d, type: 2}
