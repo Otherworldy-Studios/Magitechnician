@@ -18,13 +18,13 @@ MonoBehaviour:
   SequentialOrderHoldLast: 0
   SequentialOrderHoldCooldownDuration: 2
   RandomUnique: 0
-  MinVolume: 1
-  MaxVolume: 1
+  MinVolume: 0.6
+  MaxVolume: 0.6
   MinPitch: 1
   MaxPitch: 1
   PlaybackTime: {x: 0, y: 0}
   PlaybackDuration: {x: 0, y: 0}
-  MmSoundManagerTrack: 0
+  MmSoundManagerTrack: 2
   ID: 0
   AudioGroup: {fileID: 0}
   RecycleAudioSource: {fileID: 0}
