@@ -50,16 +50,18 @@ MonoBehaviour:
     _value: 1
     _duration: 0
     _permanent: 1
-  _rampTime: 3
-  _maxMultiplier: 2
   _moveSpeedModifierTemplate:
     _stat: {fileID: 11400000, guid: f16290ba96ad143d0acc8b036247bf25, type: 2}
     _operation: 1
     _value: 1
     _duration: 0
     _permanent: 1
-  _maxMovementPenalty: 0.6
+  _rampTime: 3
+  _maxMultiplier: 1.5
+  _maxMovementPenalty: 0.7
+  _recoveryTime: 1
   _debugHeldTime: 0
   _debugMultiplier: 0
   _debugFireRate: 0
   _debugMoveSpeed: 0
+  _debugDamagePerShot: 0
