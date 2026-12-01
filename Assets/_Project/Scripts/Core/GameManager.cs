@@ -195,7 +195,7 @@ public class GameManager : MGR<GameManager>
             return;
         }
 
-        // UIManager.Instance.ShowLoading(false);   // Turn on when the loading screen exists.
+        if (UIManager.HasInstance) UIManager.Instance.ShowLoading(false);
         ChangeState(_stateAfterLoad, force: true);
     }
 
@@ -327,7 +327,7 @@ public class GameManager : MGR<GameManager>
         OnPauseToggled?.Invoke(false);
 
         InputManager.Instance.SetMode(InputMode.Disabled); // Each state sets its own mode again after the load.
-        // UIManager.Instance.ShowLoading(true);   // Turn on when the loading screen exists.
+        if (UIManager.HasInstance) UIManager.Instance.ShowLoading(true);
 
         SceneManager.LoadSceneAsync(buildIndex);
     }
@@ -464,12 +464,12 @@ public class GameManager : MGR<GameManager>
         ClearPendingRewards();
 
         RunStats.Begin(_player.GetComponent<PlayerRoot>(), _waveManager);
-        
+
         // EnterRoom calls ChangeRoom and fires the room's OnRoomEntered.
         Room startRoom = _generator.StartRoom;
         startRoom.EnterRoom();
 
-        // UIManager.Instance.ShowLoading(false);   // Turn on when the loading screen exists.
+        if (UIManager.HasInstance) UIManager.Instance.ShowLoading(false);
         ChangeState(GameState.Playing);
         StartTime = Time.time;
         OnRunStarted?.Invoke();
@@ -494,7 +494,7 @@ public class GameManager : MGR<GameManager>
             UIManager.Instance.HandleRewards(rewards);
             return;
         }
-        
+
         OnRoomClear?.Invoke();
 
         _pendingRewards = rewards;

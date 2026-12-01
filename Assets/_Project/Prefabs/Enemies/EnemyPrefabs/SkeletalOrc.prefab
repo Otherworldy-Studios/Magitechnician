@@ -179,6 +179,12 @@ MonoBehaviour:
   _turnSpeed: 360
   _faceTargetWhileChasing: 0
   _deathDelay: 3
+  _strafeAngle: {x: 25, y: 60}
+  _switchDirectionChance: 0.35
+  _pauseBetweenMoves: {x: 0.2, y: 0.6}
+  _strafeSpeedMultiplier: 0.6
+  _rangePadding: 1
+  _maxMoveTime: 2.5
 --- !u!114 &1553988822925916350
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -363,6 +369,7 @@ MonoBehaviour:
   _damageMultiplier: 1.5
   _windUpMultiplier: 1
   _cooldownMultiplier: 1.5
+  _cooldownVariation: 0.2
   _recoveryTime: 0.7
   _attackSoundName: Orc Attack
   _windUpSoundName: Orc Wind Up
@@ -598,7 +605,7 @@ MonoBehaviour:
         AnimateScaleDuration: 0.1
         AnimatePositionSpeed: 1
         RemapCurveZero: 1
-        RemapCurveOne: 1.15
+        RemapCurveOne: 1.02
         Offset: 0
         AnimateX: 1
         AnimateScaleTweenX:
@@ -836,7 +843,7 @@ MonoBehaviour:
         - {fileID: 506460906098795165}
         - {fileID: 3120458575816086782}
         Mode: 1
-        PropertyName: _BaseColor
+        PropertyName: _EmissionColor
         FlickerDuration: 0.08
         FlickerPeriod: 0.04
         FlickerColor: {r: 1, g: 1, b: 1, a: 1}
