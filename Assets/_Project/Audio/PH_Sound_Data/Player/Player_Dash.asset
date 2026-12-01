@@ -12,16 +12,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93cb35ed4e3a7554cbb5cdc5e2bdfd4d, type: 3}
   m_Name: Player_Dash
   m_EditorClassIdentifier: MoreMountains.Tools::MoreMountains.Feedbacks.MMF_MMSoundManagerSoundData
-  Sfx: {fileID: 8300000, guid: 37d44702296ea8c44baa526d9df9c6a3, type: 3}
-  RandomSfx: []
+  Sfx: {fileID: 0}
+  RandomSfx:
+  - {fileID: 8300000, guid: d9363bd58bdf9de4fa67a2fa05cd4a8e, type: 3}
+  - {fileID: 8300000, guid: 0958fd3db7748a34094824b04b7385fa, type: 3}
+  - {fileID: 8300000, guid: 417ba91961b0d6b47a6249db41e9c50c, type: 3}
   SequentialOrder: 0
   SequentialOrderHoldLast: 0
   SequentialOrderHoldCooldownDuration: 2
-  RandomUnique: 0
-  MinVolume: 1
-  MaxVolume: 1
-  MinPitch: 1
-  MaxPitch: 1
+  RandomUnique: 1
+  MinVolume: 0.523
+  MaxVolume: 0.622
+  MinPitch: 0.52
+  MaxPitch: 0.94
   PlaybackTime: {x: 0, y: 0}
   PlaybackDuration: {x: 0, y: 0}
   MmSoundManagerTrack: 0

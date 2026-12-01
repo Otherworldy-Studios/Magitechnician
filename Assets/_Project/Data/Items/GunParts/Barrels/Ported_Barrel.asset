@@ -13,24 +13,27 @@ MonoBehaviour:
   m_Name: Ported_Barrel
   m_EditorClassIdentifier: Assembly-CSharp::GunBarrel
   _partPrefab: {fileID: 1596290574103568, guid: 05955e5240287f446805f12a90e1a6ef, type: 3}
-  _partName: Ported_Barrel
+  _partName: Ported Barrel
   _description: "\u221230% spread, +10% fire rate, \u221210% damage."
   _icon: {fileID: 21300000, guid: 7db4771156029cf4b89ceea69016f586, type: 3}
-  rarity: 0
-  statModifiers:
-  - Stat: {fileID: 11400000, guid: 081ad46992a80449e9d2f016fada2b40, type: 2}
-    Operation: 1
-    Value: 0.9
-    Duration: 0
-    Permanent: 1
-  - Stat: {fileID: 11400000, guid: fba8ede919c57410e968a0ddbbc48867, type: 2}
-    Operation: 1
-    Value: 0.7
-    Duration: 0
-    Permanent: 1
-  - Stat: {fileID: 11400000, guid: 964752eef65874f81ac81c91bcd219d4, type: 2}
-    Operation: 1
-    Value: 1.1
-    Duration: 0
-    Permanent: 1
-  FireMode: 0
+  _rarity: 0
+  _modifiers:
+  - _stat: {fileID: 11400000, guid: 081ad46992a80449e9d2f016fada2b40, type: 2}
+    _operation: 1
+    _value: 0.9
+    _duration: 0
+    _permanent: 1
+  - _stat: {fileID: 11400000, guid: fba8ede919c57410e968a0ddbbc48867, type: 2}
+    _operation: 1
+    _value: 0.7
+    _duration: 0
+    _permanent: 1
+  - _stat: {fileID: 11400000, guid: 964752eef65874f81ac81c91bcd219d4, type: 2}
+    _operation: 1
+    _value: 1.1
+    _duration: 0
+    _permanent: 1
+  _abilityPrefab: {fileID: 0}
+  _fireMode: 0
+  _burstCount: 3
+  _burstDelay: 0.1
