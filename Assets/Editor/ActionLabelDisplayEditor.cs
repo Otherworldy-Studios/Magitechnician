@@ -11,10 +11,10 @@ public class ActionLabelDisplayEditor : Editor
     {
         serializedObject.Update();
 
-        DrawPropertiesExcluding(serializedObject, "m_BindingId");
+        DrawPropertiesExcluding(serializedObject, "_bindingId");
 
-        var actionProp = serializedObject.FindProperty("m_Action");
-        var idProp = serializedObject.FindProperty("m_BindingId");
+        var actionProp = serializedObject.FindProperty("_action");
+        var idProp = serializedObject.FindProperty("_bindingId");
         var action = (actionProp.objectReferenceValue as InputActionReference)?.action;
 
         if (action == null)

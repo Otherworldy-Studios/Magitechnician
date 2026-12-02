@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c24dd7a15e9a8f47adaf5603a314531, type: 3}
+  m_Name: Grenade Launcher
+  m_EditorClassIdentifier: Assembly-CSharp::GunUnderbarrel
+  _partPrefab: {fileID: 1752579857866178, guid: 399283a9151679848935c9b8bc26375d, type: 3}
+  _partName: Grenade Launcher
+  _description: 'Launches a grenade (cooldown: 15 sec)'
+  _icon: {fileID: 21300000, guid: 544b1bfe1c1a14ab8a05fefff6c4c82f, type: 3}
+  _rarity: 2
+  _modifiers: []
+  _abilityPrefab: {fileID: 3059534136808107139, guid: 37b26b9f616d7416a8dc3f96080ab345, type: 3}

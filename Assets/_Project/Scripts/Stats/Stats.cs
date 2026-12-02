@@ -263,4 +263,20 @@ public class Stats : MonoBehaviour
             Recalculate(_statBlock.Entries[i].Stat);
         }
     }
+    
+    public void UpdateModifierValue(StatModifier modifier, float value)
+    {
+        if (modifier == null || !_modifiers.Contains(modifier))
+        {
+            return;
+        }
+
+        if (Mathf.Approximately(modifier.Value, value))
+        {
+            return;
+        }
+
+        modifier.SetValue(value);
+        Recalculate(modifier.Stat);
+    }
 }
