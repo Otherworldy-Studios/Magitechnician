@@ -9,18 +9,18 @@ Prefab:
     m_Modifications: []
     m_RemovedComponents: []
   m_ParentPrefab: {fileID: 0}
-  m_RootGameObject: {fileID: 1855910079240562}
+  m_RootGameObject: {fileID: 1752579857866178}
   m_IsPrefabParent: 1
---- !u!1 &1855910079240562
+--- !u!1 &1752579857866178
 GameObject:
   m_ObjectHideFlags: 0
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 100100000}
   serializedVersion: 5
   m_Component:
-  - component: {fileID: 4103661890676322}
-  - component: {fileID: 33339688429308626}
-  - component: {fileID: 23247682707981868}
+  - component: {fileID: 4488036431830110}
+  - component: {fileID: 33156534056201078}
+  - component: {fileID: 23830770227402982}
   m_Layer: 0
   m_Name: PH_GrenadeLauncher
   m_TagString: Untagged
@@ -28,12 +28,12 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &4103661890676322
+--- !u!4 &4488036431830110
 Transform:
   m_ObjectHideFlags: 1
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1855910079240562}
+  m_GameObject: {fileID: 1752579857866178}
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -41,12 +41,12 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!23 &23247682707981868
+--- !u!23 &23830770227402982
 MeshRenderer:
   m_ObjectHideFlags: 1
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1855910079240562}
+  m_GameObject: {fileID: 1752579857866178}
   m_Enabled: 1
   m_CastShadows: 1
   m_ReceiveShadows: 1
@@ -73,10 +73,10 @@ MeshRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
---- !u!33 &33339688429308626
+--- !u!33 &33156534056201078
 MeshFilter:
   m_ObjectHideFlags: 1
   m_PrefabParentObject: {fileID: 0}
   m_PrefabInternal: {fileID: 100100000}
-  m_GameObject: {fileID: 1855910079240562}
-  m_Mesh: {fileID: 4300000, guid: 0f636d795396d4f48b59b16a4a5f9085, type: 3}
+  m_GameObject: {fileID: 1752579857866178}
+  m_Mesh: {fileID: 4300000, guid: 6d9d9b846a9458a4a9f5429f4f6f616e, type: 3}

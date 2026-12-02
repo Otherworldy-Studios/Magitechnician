@@ -85,6 +85,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: ead7b38a04cda5c429b058dcfa6f2bd8, type: 2}
   - {fileID: 11400000, guid: b1ce44a2142814e498f02af6bb446fe7, type: 2}
   _underbarrels:
+  - {fileID: 11400000, guid: 7bf2d0bdd9e974d22a62234026d7c5cc, type: 2}
   - {fileID: 11400000, guid: 0f2e017156cba415780f67fb1d639728, type: 2}
   - {fileID: 11400000, guid: 0275074d503c7df45bfe871079f7790d, type: 2}
   - {fileID: 11400000, guid: 7a0b68eb9a3ef4a468bfcbb4fcfc1868, type: 2}
