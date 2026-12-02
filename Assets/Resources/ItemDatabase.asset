@@ -61,6 +61,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 4266155d7a0ba50479bf14782ec00637, type: 2}
   - {fileID: 11400000, guid: bb9fa46e5e8ec0d4d86372dded692cbb, type: 2}
   - {fileID: 11400000, guid: 9a731fab99a23aa42b73c8e17caa92ac, type: 2}
+  - {fileID: 11400000, guid: 6f9b1ea12e2af814e8018cd5250da94e, type: 2}
   _scopes:
   - {fileID: 11400000, guid: 155545b3af150ca49815b1fb7eea24b7, type: 2}
   - {fileID: 11400000, guid: 39f0b8afc38037d46ab20d56da64cff0, type: 2}
