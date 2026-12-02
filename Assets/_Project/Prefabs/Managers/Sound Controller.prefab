@@ -110,6 +110,12 @@ MonoBehaviour:
     _soundData: {fileID: 11400000, guid: 23ccbe0c45258bf4399709843b6cd455, type: 2}
   - _name: Teleport
     _soundData: {fileID: 11400000, guid: d7b3a24861788d34fa6b0e135d186a17, type: 2}
+  - _name: Ground Slam
+    _soundData: {fileID: 11400000, guid: 75753109202209644ad9479a7f95905c, type: 2}
+  - _name: Boulder Impact
+    _soundData: {fileID: 11400000, guid: 39e3b8cce18ccb84c8bdb3521c2b7e7a, type: 2}
+  - _name: Boss Throw
+    _soundData: {fileID: 11400000, guid: 07902257d870e8b4f88d78767b85e212, type: 2}
   _musicTracks:
   - _name: Hub1
     _soundData: {fileID: 11400000, guid: f4f60057f71d4b14d9be79d0041673c0, type: 2}

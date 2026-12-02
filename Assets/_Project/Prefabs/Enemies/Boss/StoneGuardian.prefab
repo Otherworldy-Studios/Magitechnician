@@ -209,7 +209,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -64.79703, y: -11.38356, z: -42.62798}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 3, y: 3, z: 3}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 3714995983966809073}
@@ -270,6 +270,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Healthbar
   <CurrentHealth>k__BackingField: 100
   <MaxHealth>k__BackingField: 100
+  _damageMultiplier: 1
   _stats: {fileID: 2723949355657789181}
   _maxHealthStat: {fileID: 11400000, guid: f0df77d7a2ada4e8a8500c77798eeeb1, type: 2}
   _damageSound: 
@@ -435,10 +436,10 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.82
-  m_Height: 5.9533243
+  m_Radius: 0.24
+  m_Height: 2.03
   m_Direction: 1
-  m_Center: {x: 0, y: 2.4766622, z: 0}
+  m_Center: {x: 0, y: 1, z: 0}
 --- !u!114 &8906314310959496525
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -606,17 +607,17 @@ MonoBehaviour:
   _cooldownMultiplier: 1
   _cooldownVariation: 0.2
   _recoveryTime: 0
-  _attackSoundName: 
+  _attackSoundName: Boss Throw
   _windUpSoundName: 
   _cannonballPrefab: {fileID: 4094840288628723661, guid: cc46b771562eb3e4793292607fc3f72b, type: 3}
   _firePoint: {fileID: 93556951616780810}
   _launchAngle: 55
   _projectileRange: 100
-  _landingMarkerPrefab: {fileID: 0}
+  _landingMarkerPrefab: {fileID: 1633645215554383631, guid: 1b83f4168631b9b4aab4073e83a7f479, type: 3}
   _healingPoolPrefab: {fileID: 0}
   _groundLayers:
     serializedVersion: 2
-    m_Bits: 8191
+    m_Bits: 4735
   _groundCheckDistance: 5
 --- !u!1 &8314546275018219587
 GameObject:
@@ -769,7 +770,7 @@ MonoBehaviour:
     - rid: 7069324978405507144
       type: {class: MMF_Scale, ns: MoreMountains.Feedbacks, asm: MoreMountains.Tools}
       data:
-        Active: 0
+        Active: 1
         UniqueID: 824630927
         Label: Scale
         OriginalLabel: Scale
@@ -1167,14 +1168,14 @@ MonoBehaviour:
   _cooldownMultiplier: 1
   _cooldownVariation: 0.2
   _recoveryTime: 0
-  _attackSoundName: 
+  _attackSoundName: Ground Slam
   _windUpSoundName: 
   _center: {fileID: 0}
   _radius: 4.6
   _hitLayers:
     serializedVersion: 2
     m_Bits: 640
-  _markerPrefab: {fileID: 0}
+  _markerPrefab: {fileID: 1633645215554383631, guid: 1b83f4168631b9b4aab4073e83a7f479, type: 3}
   _impactEffectPrefab: {fileID: 0}
   _groundLayers:
     serializedVersion: 2
@@ -1193,15 +1194,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4302362690231446, guid: c4568eb113643e741b253b0686c29bc0, type: 3}
       propertyPath: m_LocalScale.x
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4302362690231446, guid: c4568eb113643e741b253b0686c29bc0, type: 3}
       propertyPath: m_LocalScale.y
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4302362690231446, guid: c4568eb113643e741b253b0686c29bc0, type: 3}
       propertyPath: m_LocalScale.z
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4302362690231446, guid: c4568eb113643e741b253b0686c29bc0, type: 3}
       propertyPath: m_LocalPosition.x

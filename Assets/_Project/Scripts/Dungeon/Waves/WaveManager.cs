@@ -16,7 +16,10 @@ public class WaveManager : MGR<WaveManager>
     [SerializeField] private float _minSpawnDistance;
     [Tooltip("How much stronger enemies get in each room. Leave empty for no scaling.")]
     [SerializeField] private DifficultyScaling _difficultyScaling;
-    [SerializeField] GameObject _enemySpawnVFX;
+    [Tooltip("Waves for Start and Combat rooms, easiest first. Each room picks one at random from the third of this list " +
+             "that matches how far into the run it is. Leave empty to use each room's own Room Waves.")]
+    [SerializeField] private WaveData[] _wavePool;
+    [SerializeField] private GameObject _enemySpawnVFX;
     [Tooltip("Small Delay Before Enemy Spawns to play VFX.")]
     [SerializeField] private float _spawnDelay = 0.75f;
 
@@ -25,7 +28,7 @@ public class WaveManager : MGR<WaveManager>
     [SerializeField] private List<EnemyBase> _alive;
     [SerializeField] private bool _spawningDone;
     [SerializeField] private bool _waveRunning;
-  
+    [SerializeField] private WaveData _lastPooledWaves;
 
     public event Action<int, int> OnWaveStarted;
     public event Action OnWaveCompleted;
@@ -101,6 +104,7 @@ public class WaveManager : MGR<WaveManager>
             return;
 
         SetActiveRoom(room);
+        AssignPooledWaves(room);
 
         _waveRunning = true;
 
@@ -186,11 +190,19 @@ public class WaveManager : MGR<WaveManager>
             {
                 yield return new WaitUntil(() => _maxAlive <= 0 || _alive.Count < _maxAlive);
                 Spawnpoint sp = ChooseSpawnpoint(room.Spawnpoints[Random.Range(0, room.Spawnpoints.Count)]);
-                GameObject effect = GameObject.Instantiate(_enemySpawnVFX, sp.transform.position, Quaternion.identity);
-                SoundController.Instance.PlaySFX("Enemy Spawn Sound", sp.transform.position);
+                GameObject effect = _enemySpawnVFX != null
+                    ? Instantiate(_enemySpawnVFX, sp.transform.position, Quaternion.identity)
+                    : null;
+
+                if (SoundController.HasInstance)
+                    SoundController.Instance.PlaySFX("Enemy Spawn Sound", sp.transform.position);
+
                 yield return new WaitForSeconds(_spawnDelay);
-                SpawnEnemy(entry.Enemy,sp);
-                Destroy(effect, 0.25f);
+                SpawnEnemy(entry.Enemy, sp);
+
+                if (effect != null)
+                    Destroy(effect, 0.25f);
+
                 yield return new WaitForSeconds(waveData[_currentWave].SpawnInterval);
             }
         }
@@ -203,9 +215,6 @@ public class WaveManager : MGR<WaveManager>
 
     private void SpawnEnemy(EnemyBase enemy, Spawnpoint spawnpoint)
     {
-        //Spawnpoint spawnpoint = ChooseSpawnpoint(point);
-      
-        
         EnemyBase alive = Instantiate(enemy, spawnpoint.transform.position, spawnpoint.transform.rotation);
         alive.Movement.Warp(spawnpoint.transform.position);
         ApplyDifficulty(alive);
@@ -214,7 +223,6 @@ public class WaveManager : MGR<WaveManager>
         {
             OnBossSpawned?.Invoke(alive);
         }
-     
 
         _alive.Add(alive);
         alive.MakeAggressive();
@@ -292,7 +300,9 @@ public class WaveManager : MGR<WaveManager>
 
         if (enemy is StoneGuardian)
         {
-            GameManager.Instance.RequestGameEnd(GameManager.RunResult.Victory);
+            if (GameManager.HasInstance)
+                GameManager.Instance.RequestGameEnd(GameManager.RunResult.Victory);
+
             return;
         }
 
@@ -335,5 +345,37 @@ public class WaveManager : MGR<WaveManager>
     {
         _currentRoom = room;
         _currentWave = 0;
+    }
+
+    private void AssignPooledWaves(Room room)
+    {
+        if (room.Type == Room.RoomType.End || _wavePool == null || _wavePool.Length == 0)
+            return;
+
+        if (_wavePool.Length < 3)
+        {
+            Debug.LogWarning($"Wave Pool needs at least 3 WaveData assets, one per third. {room.name} uses its own Room Waves.", this);
+            return;
+        }
+
+        int roomsCleared = GameManager.HasInstance ? GameManager.Instance.RunStats.RoomsCleared : 0;
+        int combatRooms = LevelGenerator.HasInstance ? LevelGenerator.Instance.CombatRooms.Count : 0;
+        int third = Mathf.Clamp(roomsCleared * 3 / (combatRooms + 1), 0, 2);
+
+        int start = third * _wavePool.Length / 3;
+        int end = (third + 1) * _wavePool.Length / 3;
+        int index = Random.Range(start, end);
+
+        if (_wavePool[index] == _lastPooledWaves && end - start > 1)
+            index = start + (index - start + Random.Range(1, end - start)) % (end - start);
+
+        if (_wavePool[index] == null)
+        {
+            Debug.LogWarning($"Wave Pool has an empty slot at index {index}. {room.name} uses its own Room Waves.", this);
+            return;
+        }
+
+        room.RoomWaves = _wavePool[index];
+        _lastPooledWaves = _wavePool[index];
     }
 }

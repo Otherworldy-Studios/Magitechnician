@@ -107,6 +107,7 @@ MonoBehaviour:
   _settings: {fileID: 11400000, guid: d6308722f296b4149a57a2e5ee3924be, type: 2}
   _surfaceImpactPrefab: {fileID: 0}
   _damageableImpactPrefab: {fileID: 0}
+  _impactSound: Boulder Impact
 --- !u!135 &1560708199791181209
 SphereCollider:
   m_ObjectHideFlags: 0

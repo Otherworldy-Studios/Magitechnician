@@ -97,6 +97,7 @@ namespace _Project.Scripts.Dungeon
         /// <summary>The map layout. Each cell holds a room or null. GameManager copies it when the run starts.</summary>
         public Room[,] RoomGrid => _roomGrid;
         public Room StartRoom => _startRoom;
+        public IReadOnlyList<Room> CombatRooms => _generatedCombatRooms;
         public Room EndRoom => _endRoom;
 
         // Rooms are created under this transform. When the NavMeshSurface collects only its children, the rooms have to
@@ -393,7 +394,6 @@ namespace _Project.Scripts.Dungeon
             }
         }
 
-        
         private void FinishGeneration()
         {
             BakeNavMesh();

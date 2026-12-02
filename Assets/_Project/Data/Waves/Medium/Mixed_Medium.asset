@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Mixed_Medium_Wave1_SkeletalOrc
   m_EditorClassIdentifier: Assembly-CSharp::WaveEntry
   _enemy: {fileID: 3057170392453508612, guid: a53576af7e04ffb42895f7bcbb5e486a, type: 3}
-  count: 1
+  count: 2
 --- !u!114 &-5484241328907638754
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -43,7 +43,7 @@ MonoBehaviour:
   m_Name: Mixed_Medium_Wave2_DarkKnight
   m_EditorClassIdentifier: Assembly-CSharp::WaveEntry
   _enemy: {fileID: 6587833776491720439, guid: 61bc41f7cc9fac948b46899c9ecc8a0e, type: 3}
-  count: 1
+  count: 2
 --- !u!114 &-1226682617330627229
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -57,7 +57,7 @@ MonoBehaviour:
   m_Name: Mixed_Medium_Wave2_SkeletalOrc
   m_EditorClassIdentifier: Assembly-CSharp::WaveEntry
   _enemy: {fileID: 3057170392453508612, guid: a53576af7e04ffb42895f7bcbb5e486a, type: 3}
-  count: 2
+  count: 3
 --- !u!114 &-966414972291938877
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -71,7 +71,7 @@ MonoBehaviour:
   m_Name: Mixed_Medium_Wave1_DarkKnight
   m_EditorClassIdentifier: Assembly-CSharp::WaveEntry
   _enemy: {fileID: 6587833776491720439, guid: 61bc41f7cc9fac948b46899c9ecc8a0e, type: 3}
-  count: 2
+  count: 3
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0

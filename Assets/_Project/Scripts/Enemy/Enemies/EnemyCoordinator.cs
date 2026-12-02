@@ -3,8 +3,8 @@ using UnityEngine;
 
 public static class EnemyCoordinator
 {
-    public const int MaxAttackers = 2;
-    public const float MinTimeBetweenAttacks = 0.35f;
+    public const int MaxAttackers = 3;
+    public const float MinTimeBetweenAttacks = 0.25f;
 
     private const int AngleCandidates = 12;
     private const float PreferredAngleWeight = 0.15f;

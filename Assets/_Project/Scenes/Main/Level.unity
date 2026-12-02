@@ -509,12 +509,23 @@ MonoBehaviour:
   _maxAlive: 20
   _minSpawnDistance: 3
   _difficultyScaling: {fileID: 11400000, guid: 5aa6f309598ec464caa3bd5326d39f48, type: 2}
+  _wavePool:
+  - {fileID: 11400000, guid: ab4aa2454189b22409e3af47c1398b71, type: 2}
+  - {fileID: 11400000, guid: 256601cedf6581545b562bad274b9d74, type: 2}
+  - {fileID: 11400000, guid: 2ad79752d846f2e4d9bbd3301bdf2a2d, type: 2}
+  - {fileID: 11400000, guid: c21bbad8c64baec4684301fc301ae0ee, type: 2}
+  - {fileID: 11400000, guid: dd8a9ad8e6108fa4f9733875ad97c5c8, type: 2}
+  - {fileID: 11400000, guid: dafe5caaca38c62459659725a2e2d0d9, type: 2}
+  - {fileID: 11400000, guid: ae0f3dfa8347649458cb582d8601b030, type: 2}
+  - {fileID: 11400000, guid: df1e46632fbda3d42bb04d1e76537efd, type: 2}
+  - {fileID: 11400000, guid: 8234c3034ae90614d801a7d766bf962b, type: 2}
   _enemySpawnVFX: {fileID: 1233254026376546, guid: b6ac78dbb6751514392e2f44f82cc21f, type: 3}
   _spawnDelay: 0.85
   _currentWave: 0
   _alive: []
   _spawningDone: 0
   _waveRunning: 0
+  _lastPooledWaves: {fileID: 0}
 --- !u!4 &1342687026
 Transform:
   m_ObjectHideFlags: 0

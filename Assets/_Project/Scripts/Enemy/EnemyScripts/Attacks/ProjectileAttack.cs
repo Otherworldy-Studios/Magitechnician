@@ -2,13 +2,16 @@ using UnityEngine;
 
 /// <summary>
 /// Fires a projectile at the center of the player's body. Wind-up and cooldown are handled by EnemyAttack.
-/// The Corrupted Insectoid's spike uses this.
+/// The Corrupted Insectoid's spike and the Skeletal Orc's shot use this.
 /// </summary>
 public class ProjectileAttack : EnemyAttack
 {
     [SerializeField] private Projectile _projectilePrefab;
     [SerializeField] private Transform _firePoint;
     [SerializeField] private float _projectileSpeed = 15f;
+    [Tooltip("Times Projectile Speed, read from the enemy's Stats, such as Stat_ProjectileSpeed. DifficultyScaling can raise it. " +
+             "Leave empty, or leave the stat out of the enemy's StatBlock, to keep Projectile Speed as it is.")]
+    [SerializeField] private StatDefinition _speedMultiplierStat;
 
     [Tooltip("Meters the projectile travels before it's destroyed.")]
     [SerializeField] private float _projectileRange = 20f;
@@ -20,6 +23,7 @@ public class ProjectileAttack : EnemyAttack
     protected override void PerformAttack()
     {
         base.PerformAttack();
+
         if (_projectilePrefab == null || _firePoint == null || Owner == null || !Owner.HasTarget)
             return;
 
@@ -38,8 +42,13 @@ public class ProjectileAttack : EnemyAttack
             DamageType = DamageType.Physical
         };
 
-        projectile.Initialize(info, _projectileSpeed, _projectileRange);
+        projectile.Initialize(info, _projectileSpeed * SpeedMultiplier, _projectileRange);
     }
+
+    private float SpeedMultiplier =>
+        _speedMultiplierStat != null && Owner.Stats != null && Owner.Stats.HasStat(_speedMultiplierStat)
+            ? Owner.Stats.GetValue(_speedMultiplierStat)
+            : 1f;
 
     /// <summary>
     /// The center of the target's CharacterController, the same point LineOfSight checks. Falls back to the target's

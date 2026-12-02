@@ -51,6 +51,7 @@ GameObject:
   - component: {fileID: 5364625785115236754}
   - component: {fileID: 7878494441250170318}
   - component: {fileID: 7187213366905782554}
+  - component: {fileID: 8749846298424817440}
   m_Layer: 8
   m_Name: SkeletalOrc
   m_TagString: Untagged
@@ -150,6 +151,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Healthbar
   <CurrentHealth>k__BackingField: 100
   <MaxHealth>k__BackingField: 100
+  _damageMultiplier: 1
   _stats: {fileID: 8233628497874900800}
   _maxHealthStat: {fileID: 11400000, guid: f0df77d7a2ada4e8a8500c77798eeeb1, type: 2}
   _damageSound: Orc Hurt
@@ -179,12 +181,6 @@ MonoBehaviour:
   _turnSpeed: 360
   _faceTargetWhileChasing: 0
   _deathDelay: 3
-  _strafeAngle: {x: 25, y: 60}
-  _switchDirectionChance: 0.35
-  _pauseBetweenMoves: {x: 0.2, y: 0.6}
-  _strafeSpeedMultiplier: 0.6
-  _rangePadding: 1
-  _maxMoveTime: 2.5
 --- !u!114 &1553988822925916350
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -287,12 +283,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 81a5793bae453bf48a3636c5a006ec38, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHitReaction
-  _hitFeedbacks: {fileID: 4563333686364484731}
+  _hitFeedbacks: {fileID: 0}
   _knockbackMultiplier: 1
-  _hitDistance: 0.5
+  _hitDistance: 0.8
   _hitDuration: 0.12
-  _killDistance: 2
-  _killDuration: 0.25
+  _killDistance: 3
+  _killDuration: 0.3
   _knockbackCurve:
     serializedVersion: 2
     m_Curve:
@@ -317,10 +313,32 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
-  _knockbackCooldown: 0.25
-  _resistancePerPush: 0.3
+  _knockbackCooldown: 0.15
+  _resistancePerPush: 0.2
   _resistanceRecoveryTime: 1.5
   _ignoreWhileAttacking: 1
+  _staggerThreshold: 0
+  _staggerDrainTime: 1.5
+  _staggerDuration: 0.4
+  _staggerCooldown: 3
+--- !u!114 &8749846298424817440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2388446690337244350}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a76f749500b96247ba60f2e3fef7a34, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyStrafe
+  _strafeAngle: {x: 25, y: 60}
+  _switchDirectionChance: 0.35
+  _pauseBetweenMoves: {x: 0.2, y: 0.6}
+  _strafeSpeedMultiplier: 0.6
+  _rangePadding: 1
+  _maxMoveTime: 2.5
 --- !u!1 &4793197385016622477
 GameObject:
   m_ObjectHideFlags: 0
@@ -376,6 +394,7 @@ MonoBehaviour:
   _projectilePrefab: {fileID: 7954930404170188681, guid: 974e907fa540330418a64fb30ddcaad0, type: 3}
   _firePoint: {fileID: 3223711649901271988}
   _projectileSpeed: 40
+  _speedMultiplierStat: {fileID: 11400000, guid: c706cecde37a43948b1b442ace4e54a2, type: 2}
   _projectileRange: 100
 --- !u!1 &6363030737611676818
 GameObject:
