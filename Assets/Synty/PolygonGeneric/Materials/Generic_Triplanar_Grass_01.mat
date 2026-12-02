@@ -21,94 +21,86 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Generic_Triplanar_Grass_01
-  m_Shader: {fileID: -6465566751694194690, guid: 19e269a311c45cd4482cf0ac0e694503, type: 3}
+  m_Shader: {fileID: 4800000, guid: bee44b4a58655ee4cbff107302a3e131, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
   - _ALPHATEST_ON
-  - _OVERLAY_UV_CHANNEL_UV0
-  m_InvalidKeywords: []
+  - _CELPRIMARYMODE_SINGLE
+  - _DETAILMAPBLENDINGMODE_MULTIPLY
+  - _GRADIENTSPACE_WORLD
+  - _OUTLINESPACE_SCREEN
+  - _TEXTUREBLENDINGMODE_MULTIPLY
+  m_InvalidKeywords:
+  - _UNITYSHADOWMODE_NONE
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
+  m_CustomRenderQueue: 2450
+  stringTagMap:
+    RenderType: Opaque
   disabledShaderPasses:
   - MOTIONVECTORS
+  - Outline
+  - SRPDEFAULTUNLIT
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
-    - _AO_Texture:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _Albedo_Map:
+    - _BaseMap:
         m_Texture: {fileID: 2800000, guid: e2da4f21e14152e4a9e1e91fc77338b6, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _Base_Texture:
-        m_Texture: {fileID: 2800000, guid: e2da4f21e14152e4a9e1e91fc77338b6, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _Emission_Map:
+    - _BumpMap:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _Emission_Texture:
+    - _CelCurveTexture:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _Hair_Mask:
-        m_Texture: {fileID: 2800000, guid: 407f8dd97d74d064db5de6a9df91449f, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _Metallic_Smoothness_Texture:
+    - _CelStepTexture:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _Normal_Map:
-        m_Texture: {fileID: 2800000, guid: 61ec974f61e6f8b4594aa2e3fb46704c, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _Normal_Texture:
-        m_Texture: {fileID: 2800000, guid: 61ec974f61e6f8b4594aa2e3fb46704c, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _Overlay_Texture:
+    - _DetailAlbedoMap:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _Skin_Mask:
-        m_Texture: {fileID: 2800000, guid: 7bd65a7a9d161f243bbd631ed423f94d, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _Triplanar_Emission_Texture:
+    - _DetailMap:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _Triplanar_Normal_Texture_Bottom:
-        m_Texture: {fileID: 2800000, guid: 61ec974f61e6f8b4594aa2e3fb46704c, type: 3}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _Triplanar_Normal_Texture_Side:
-        m_Texture: {fileID: 2800000, guid: 61ec974f61e6f8b4594aa2e3fb46704c, type: 3}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _Triplanar_Normal_Texture_Top:
-        m_Texture: {fileID: 2800000, guid: 61ec974f61e6f8b4594aa2e3fb46704c, type: 3}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _Triplanar_Texture_Bottom:
-        m_Texture: {fileID: 2800000, guid: e2da4f21e14152e4a9e1e91fc77338b6, type: 3}
+    - _MainTex:
+        m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _Triplanar_Texture_Side:
-        m_Texture: {fileID: 2800000, guid: e2da4f21e14152e4a9e1e91fc77338b6, type: 3}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _Triplanar_Texture_Top:
-        m_Texture: {fileID: 2800000, guid: e293adf7d89e0854087ae475f8b4544c, type: 3}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:
@@ -125,120 +117,98 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _AO_Intensity: 1
+    - _AddPrecomputedVelocity: 0
     - _AlphaClip: 1
-    - _AlphaToMask: 1
-    - _Alpha_Clip_Threshold: 0.5
-    - _BUILTIN_AlphaClip: 0
-    - _BUILTIN_Blend: 0
-    - _BUILTIN_CullMode: 0
-    - _BUILTIN_DstBlend: 0
-    - _BUILTIN_QueueControl: 0
-    - _BUILTIN_QueueOffset: 0
-    - _BUILTIN_SrcBlend: 1
-    - _BUILTIN_Surface: 0
-    - _BUILTIN_ZTest: 4
-    - _BUILTIN_ZWrite: 1
-    - _BUILTIN_ZWriteControl: 0
+    - _AlphaToMask: 0
+    - _BaseMapPremultiply: 0
     - _Blend: 0
     - _BlendModePreserveSpecular: 1
-    - _Bottom_Metallic: 0
-    - _Bottom_Smoothness: 0
     - _BumpScale: 1
-    - _CastShadows: 1
+    - _CameraDistanceImpact: 0
+    - _CelExtraEnabled: 0
+    - _CelNumSteps: 3
+    - _CelPrimaryMode: 1
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
     - _Cull: 2
     - _Cutoff: 0.5
+    - _DetailAlbedoMapScale: 1
+    - _DetailMapBlendingMode: 0
+    - _DetailMapImpact: 0
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
-    - _Enable_Ambient_Occlusion: 0
-    - _Enable_Base_Texture: 0
-    - _Enable_Emission: 0
-    - _Enable_Emission_Texture: 0
-    - _Enable_Normal_Texture: 0
-    - _Enable_Overlay_Texture: 0
-    - _Enable_Snow: 0
-    - _Enable_Triplanar_Emission: 0
-    - _Enable_Triplanar_Normals: 1
-    - _Enable_Triplanar_Texture: 1
-    - _Generate_From_Base_Normals: 0
-    - _GlossMapScale: 1
-    - _Glossiness: 0.2
-    - _GlossyReflections: 1
+    - _DstBlendAlpha: 0
+    - _EnvironmentReflections: 1
+    - _FlatRimEdgeSmoothness: 0.5
+    - _FlatRimLightAlign: 0
+    - _FlatRimSize: 0.5
+    - _FlatSpecularEdgeSmoothness: 0
+    - _FlatSpecularSize: 0.1
+    - _Flatness: 0.7
+    - _FlatnessExtra: 1
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _GradientAngle: 0
+    - _GradientCenterX: 0
+    - _GradientCenterY: 0
+    - _GradientEnabled: 0
+    - _GradientSize: 10
+    - _GradientSpace: 0
+    - _LightContribution: 0.8
+    - _LightFalloffSize: 0.5
+    - _LightmapDirectionPitch: 0
+    - _LightmapDirectionYaw: 0
     - _Metallic: 0
-    - _Mode: 0
-    - _Normal_Amount: 1
-    - _Normal_Intensity: 1
-    - _OVERLAY_UV_CHANNEL: 0
     - _OcclusionStrength: 1
-    - _Overlay_Intensity: 1
-    - _Parallax: 0.02
-    - _QueueControl: 1
+    - _OutlineDepthOffset: 0
+    - _OutlineEnabled: 0
+    - _OutlineScale: 1
+    - _OutlineSpace: 0
+    - _OutlineWidth: 1
+    - _OverrideLightmapDir: 0
+    - _Parallax: 0.005
     - _QueueOffset: 0
     - _ReceiveShadows: 1
-    - _Side_Metallic: 0
-    - _Side_Smoothness: 0
-    - _Smoothness: 0.2
+    - _RimEnabled: 0
+    - _SelfShadingSize: 0.5
+    - _SelfShadingSizeExtra: 0.6
+    - _ShadowEdgeSize: 0
+    - _ShadowEdgeSizeExtra: 0.05
+    - _Smoothness: 0.5
     - _SmoothnessTextureChannel: 0
-    - _Snow_Level: 0
-    - _Snow_Metallic: 0.1
-    - _Snow_Smoothness: 0.5
-    - _Snow_Transition: 1
-    - _Snow_Use_World_Up: 1
+    - _SpecularEnabled: 0
     - _SpecularHighlights: 1
     - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
     - _Surface: 0
-    - _Top_Metallic: 0
-    - _Top_Smoothness: 0
-    - _Triplanar_Emission_Blend: 1
-    - _Triplanar_Emission_Intensity: 1
-    - _Triplanar_Emission_Tiling: 0.25
-    - _Triplanar_Fade: 1
-    - _Triplanar_Intensity: 1
-    - _Triplanar_Normal_Fade: 0
-    - _Triplanar_Normal_Intensity_Bottom: 1
-    - _Triplanar_Normal_Intensity_Side: 1
-    - _Triplanar_Normal_Intensity_Top: 1
-    - _Triplanar_Normal_Top_To_Side_Difference: 0.2
-    - _Triplanar_Top_To_Side_Difference: 0.2
-    - _UVSec: 0
+    - _TextureBlendingMode: 0
+    - _TextureImpact: 1
+    - _UnityShadowMode: 0
+    - _UnityShadowOcclusion: 0
+    - _UnityShadowPower: 0
+    - _UnityShadowSharpness: 1
+    - _VertexColorsEnabled: 0
+    - _VertexExtrusionSmoothNormals: 0
     - _WorkflowMode: 1
-    - _ZTest: 4
+    - _XRMotionVectorsPass: 1
     - _ZWrite: 1
-    - _ZWriteControl: 0
     m_Colors:
-    - _AO_Offset: {r: 0, g: 0, b: 0, a: 0}
-    - _AO_Tiling: {r: 1, g: 1, b: 0, a: 0}
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
-    - _Base_Offset: {r: 0, g: 0, b: 0, a: 0}
-    - _Base_Tiling: {r: 1, g: 1, b: 0, a: 0}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
-    - _Color_Tint: {r: 1, g: 1, b: 1, a: 0}
+    - _ColorDim: {r: 0.6132076, g: 0.6132076, b: 0.6132076, a: 1}
+    - _ColorDimCurve: {r: 0.85023, g: 0.85034, b: 0.8504499, a: 0.85056}
+    - _ColorDimExtra: {r: 0.85023, g: 0.85034, b: 0.8504499, a: 0.85056}
+    - _ColorDimSteps: {r: 0.85023, g: 0.85034, b: 0.8504499, a: 0.85056}
+    - _ColorGradient: {r: 0.85023, g: 0.85034, b: 0.85045, a: 0.85056}
+    - _DetailMapColor: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
-    - _Emission_Color: {r: 0, g: 0, b: 0, a: 1}
-    - _Emission_Color_Tint: {r: 0, g: 0, b: 0, a: 0}
-    - _Emission_Offset: {r: 0, g: 0, b: 0, a: 0}
-    - _Emission_Tiling: {r: 1, g: 1, b: 0, a: 0}
-    - _Hair_Color: {r: 0.30980387, g: 0.25490198, b: 0.17647055, a: 0}
-    - _Normal_Offset: {r: 0, g: 0, b: 0, a: 0}
-    - _Normal_Tiling: {r: 1, g: 1, b: 0, a: 0}
-    - _Overlay_Offset: {r: 0, g: 0, b: 0, a: 0}
-    - _Overlay_Tiling: {r: 1, g: 1, b: 0, a: 0}
-    - _Skin_Color: {r: 1, g: 0.8, b: 0.682353, a: 0}
-    - _Snow_Color: {r: 0.85, g: 0.85, b: 0.85, a: 0}
-    - _Triplanar_Emission_Color_Tint: {r: 0, g: 0, b: 0, a: 0}
-    - _Triplanar_Normal_Offset_Bottom: {r: 0, g: 0, b: 0, a: 0}
-    - _Triplanar_Normal_Offset_Side: {r: 0, g: 0, b: 0, a: 0}
-    - _Triplanar_Normal_Offset_Top: {r: 0, g: 0, b: 0, a: 0}
-    - _Triplanar_Normal_Tiling_Bottom: {r: 1, g: 1, b: 0, a: 0}
-    - _Triplanar_Normal_Tiling_Side: {r: 1, g: 1, b: 0, a: 0}
-    - _Triplanar_Normal_Tiling_Top: {r: 1, g: 1, b: 0, a: 0}
-    - _Triplanar_Offset_Bottom: {r: 0, g: 0, b: 0, a: 0}
-    - _Triplanar_Offset_Side: {r: 0, g: 0, b: 0, a: 0}
-    - _Triplanar_Offset_Top: {r: 0, g: 0, b: 0, a: 0}
-    - _Triplanar_Tiling_Bottom: {r: 1, g: 1, b: 0, a: 0}
-    - _Triplanar_Tiling_Side: {r: 1, g: 1, b: 0, a: 0}
-    - _Triplanar_Tiling_Top: {r: 1, g: 1, b: 0, a: 0}
-    - _UVPan: {r: 0, g: 0, b: 0, a: 0}
+    - _FlatRimColor: {r: 0.85023, g: 0.85034, b: 0.85045, a: 0.85056}
+    - _FlatSpecularColor: {r: 0.85023, g: 0.85034, b: 0.85045, a: 0.85056}
+    - _LightmapDirection: {r: 0, g: 1, b: 0, a: 0}
+    - _OutlineColor: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+    - _UnityShadowColor: {r: 0.85023, g: 0.85034, b: 0.8504499, a: 0.85056}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &6425682303712550525

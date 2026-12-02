@@ -52,6 +52,8 @@ public class PlayerMovement : MonoBehaviour
     private float _coyoteTimeTimer; // Time left in which a jump still works after walking off a ledge.
     private bool _jumpHold;         // True while Jump is held. Lowers gravity while rising, for a higher jump.
 
+    private bool _hasAirDashed;
+
     /// <summary>Fires when a jump starts. PlayerAnimator plays the jump animation.</summary>
     public event Action OnJumped;
 
@@ -73,7 +75,7 @@ public class PlayerMovement : MonoBehaviour
 
     /// <summary>The move speed stat from the player's Stats, or the settings' LocomotionSpeed if the stat isn't set.</summary>
     public float MoveSpeed => ReadStat(_moveSpeedStat, _settings.LocomotionSpeed);
-    
+
     public float JumpHeightMultiplier => ReadStat(_jumpHeightStat, 1f);
     public float FallGravityMultiplier => ReadStat(_fallGravityStat, 1f);
 
@@ -103,6 +105,7 @@ public class PlayerMovement : MonoBehaviour
         _input.OnJumpPressed += HandleJumpPressed;
         _input.OnJumpReleased += HandleJumpReleased;
         _input.OnDashPressed += IntendToDash;
+        _dash.OnDashed += HandleDashed;
     }
 
     private void OnDisable()
@@ -110,6 +113,7 @@ public class PlayerMovement : MonoBehaviour
         _input.OnJumpPressed -= HandleJumpPressed;
         _input.OnJumpReleased -= HandleJumpReleased;
         _input.OnDashPressed -= IntendToDash;
+        _dash.OnDashed -= HandleDashed;
     }
 
     // One frame of movement, in order: air state, gravity, jump, dash, state, the move, then the landing check.
@@ -120,7 +124,7 @@ public class PlayerMovement : MonoBehaviour
         AirState();
         HandleGravity();
         HandleJump();
-        _dash.HandleDash(GetMovementDirection(), IsGrounded);
+        _dash.HandleDash(GetMovementDirection(), IsGrounded || !_hasAirDashed);
         StateController();
         ApplyMovement();
         CheckLanding();
@@ -179,6 +183,8 @@ public class PlayerMovement : MonoBehaviour
             return;
         }
 
+        _hasAirDashed = false;
+
         if (_airTime > 0f)
         {
             OnLanded?.Invoke(_airTime);
@@ -186,9 +192,18 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    /// <summary>Applies gravity, and reduces it while the jump button is held during the rise.</summary>
+    /// <summary>
+    /// Applies gravity, and reduces it while the jump button is held during the rise. Holds the player level during an
+    /// air dash.
+    /// </summary>
     private void HandleGravity()
     {
+        if (_dash.IsDashing && !_controller.isGrounded)
+        {
+            _velocity.y = 0f;
+            return;
+        }
+
         if (_controller.isGrounded && _velocity.y < 0f)
             _velocity.y = _settings.GroundGravity;
 
@@ -308,6 +323,12 @@ public class PlayerMovement : MonoBehaviour
     }
 
     private void IntendToDash() => _dash.IntendToDash();
+
+    private void HandleDashed()
+    {
+        if (!_controller.isGrounded)
+            _hasAirDashed = true;
+    }
 
     /// <summary>Returns a stat from _playerStats, or the fallback when the stat or Stats isn't set.</summary>
     private float ReadStat(StatDefinition stat, float fallback)
