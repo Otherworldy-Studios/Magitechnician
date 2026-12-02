@@ -8,7 +8,7 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: BODY_Texture
-    second: {fileID: 2100000, guid: ec25a6279c9aaae4a8da593673833cd7, type: 2}
+    second: {fileID: 2100000, guid: 87ef4bd06dba0674d95592436027647f, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

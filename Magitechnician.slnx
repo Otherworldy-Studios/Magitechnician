@@ -2,8 +2,11 @@
   <Project Path="MoreMountains.Tools.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Unity.RenderPipelines.Universal.Runtime.csproj" />
+  <Project Path="FlatKit.Utils.Editor.csproj" />
   <Project Path="MoreMountains.Tools.Editor.csproj" />
   <Project Path="Lofelt.NiceVibrations.csproj" />
+  <Project Path="ExternAttributes.Editor.csproj" />
   <Project Path="Unity.InputSystem.RebindingUI.csproj" />
   <Project Path="Unity.InputSystem.InGameHints.csproj" />
   <Project Path="Lofelt.NiceVibrations.Demo.csproj" />

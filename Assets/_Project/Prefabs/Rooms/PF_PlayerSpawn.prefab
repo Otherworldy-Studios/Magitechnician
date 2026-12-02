@@ -127,6 +127,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e1914e8d3f34d62a002b439bf3c334b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::_Project.Scripts.Dungeon.Spawnpoint
+  _canSpawnEnemies: 0
 --- !u!114 &6481255730772034004
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -139,8 +140,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90ce7b914172a3942927ae1c00ab7c7a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemBob
-  bobSpeed: 5
-  bobAmount: 0.05
+  _bobSpeed: 5
+  _bobAmount: 0.05
 --- !u!1 &5456994258678606525
 GameObject:
   m_ObjectHideFlags: 0
@@ -204,8 +205,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0.726593, y: -0.021441936, z: 1.0314331}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.6, y: 0.6, z: 0.6}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 7690038687015783195}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

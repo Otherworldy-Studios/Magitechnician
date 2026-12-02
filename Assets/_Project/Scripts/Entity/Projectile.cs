@@ -156,7 +156,7 @@ public class Projectile : MonoBehaviour
             if (shooter != null && candidate.collider.transform.IsChildOf(shooter))
                 continue;
 
-            if (candidate.collider.isTrigger && !CanHitTrigger(candidate.collider))
+            if ((candidate.collider.isTrigger || candidate.distance <= 0f) && !CanTakeHit(candidate.collider))
                 continue;
 
             if (!found || candidate.distance < nearest.distance)
@@ -169,9 +169,9 @@ public class Projectile : MonoBehaviour
         return found;
     }
 
-    private static bool CanHitTrigger(Collider trigger)
+    private static bool CanTakeHit(Collider other)
     {
-        return trigger.GetComponent<IProjectileBlocker>() != null || trigger.GetComponentInParent<IDamageable>() != null;
+        return other.GetComponent<IProjectileBlocker>() != null || other.GetComponentInParent<IDamageable>() != null;
     }
 
     /// <summary>

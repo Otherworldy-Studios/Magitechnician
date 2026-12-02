@@ -16,6 +16,11 @@ public class ProjectileAttack : EnemyAttack
     [Tooltip("Meters the projectile travels before it's destroyed.")]
     [SerializeField] private float _projectileRange = 20f;
 
+    [Tooltip("How far ahead of a moving player to aim, from 0 to 1. 0 aims where the player is, and 1 aims where a player " +
+             "who keeps moving the same way will be when the shot arrives. Around 0.5 hits players who run in a straight " +
+             "line and misses players who change direction.")]
+    [SerializeField, Range(0f, 1f)] private float _lead;
+
     // Cached, so the GetComponentInChildren search in GetAimPoint only runs when the target changes.
     private Transform _cachedTarget;
     private CharacterController _targetController;
@@ -27,7 +32,8 @@ public class ProjectileAttack : EnemyAttack
         if (_projectilePrefab == null || _firePoint == null || Owner == null || !Owner.HasTarget)
             return;
 
-        Vector3 direction = GetAimPoint() - _firePoint.position;
+        float speed = _projectileSpeed * SpeedMultiplier;
+        Vector3 direction = GetLeadPoint(speed) - _firePoint.position;
 
         if (direction.sqrMagnitude < 0.001f)
             return;
@@ -42,7 +48,7 @@ public class ProjectileAttack : EnemyAttack
             DamageType = DamageType.Physical
         };
 
-        projectile.Initialize(info, _projectileSpeed * SpeedMultiplier, _projectileRange);
+        projectile.Initialize(info, speed, _projectileRange);
     }
 
     private float SpeedMultiplier =>
@@ -50,9 +56,23 @@ public class ProjectileAttack : EnemyAttack
             ? Owner.Stats.GetValue(_speedMultiplierStat)
             : 1f;
 
+    private Vector3 GetLeadPoint(float speed)
+    {
+        Vector3 aimPoint = GetAimPoint();
+
+        if (_lead <= 0f || _targetController == null || speed <= 0f)
+            return aimPoint;
+
+        Vector3 velocity = _targetController.velocity;
+        velocity.y = 0f;
+
+        float flightTime = Vector3.Distance(_firePoint.position, aimPoint) / speed;
+        return aimPoint + velocity * (flightTime * _lead);
+    }
+
     /// <summary>
     /// The center of the target's CharacterController, the same point LineOfSight checks. Falls back to the target's
-    /// position when there's no CharacterController. Doesn't lead a moving target, so the player can dodge by moving.
+    /// position when there's no CharacterController.
     /// </summary>
     private Vector3 GetAimPoint()
     {
