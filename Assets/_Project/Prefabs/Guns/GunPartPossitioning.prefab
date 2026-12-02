@@ -82,25 +82,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9c3ae75ab618248bca7903996a738d99, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Gun
-  _gunParts:
-  - {fileID: 11400000, guid: 104430a6f9c7a41d4b7152ef34a9a035, type: 2}
-  - {fileID: 11400000, guid: 60637fbe961404da6968720aa6c71ae4, type: 2}
-  - {fileID: 11400000, guid: 159998589347c4f87b3cf294ec8ebcb3, type: 2}
-  - {fileID: 11400000, guid: 8879ff21c14c24a8d8b36da80b650e42, type: 2}
-  - {fileID: 11400000, guid: 0f2e017156cba415780f67fb1d639728, type: 2}
   _stats: {fileID: 4748664178819200246}
   _muzzle: {fileID: 3485895642585620736}
   _projectilePrefab: {fileID: 96595193664342919, guid: 503d231ab675f8045b20d2148539669c, type: 3}
   _player: {fileID: 0}
   _shootFeedback: {fileID: 0}
+  _leftHandIK: {fileID: 0}
+  _defaultGripPoint: {fileID: 4399737442387715454}
   _damageStat: {fileID: 11400000, guid: 081ad46992a80449e9d2f016fada2b40, type: 2}
   _fireRateStat: {fileID: 11400000, guid: 964752eef65874f81ac81c91bcd219d4, type: 2}
   _rangeStat: {fileID: 11400000, guid: 1273e247e399148f4b50c9746f98b743, type: 2}
   _spreadStat: {fileID: 11400000, guid: fba8ede919c57410e968a0ddbbc48867, type: 2}
   _bulletSpeedStat: {fileID: 11400000, guid: 9a1aa751653564c1eb77b30e5ff5fed0, type: 2}
   _ammoTypeStat: {fileID: 11400000, guid: afc89de14e2fc5145ac3f9cb2950b0ef, type: 2}
-  _leftHandIK: {fileID: 0}
-  _defaultGripPoint: {fileID: 4399737442387715454}
 --- !u!114 &4748664178819200246
 MonoBehaviour:
   m_ObjectHideFlags: 0
