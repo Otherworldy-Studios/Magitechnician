@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5506158396047643133
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2948303190204609644}
+  m_Layer: 0
+  m_Name: FlamethrowerUnderbarrel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2948303190204609644
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5506158396047643133}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6037617886488638825}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &5144461279421177355
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2948303190204609644}
+    m_Modifications:
+    - target: {fileID: 1489883594738740066, guid: a5a56e905654a484198ef398c421ca7c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.0149
+      objectReference: {fileID: 0}
+    - target: {fileID: 1489883594738740066, guid: a5a56e905654a484198ef398c421ca7c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.0766
+      objectReference: {fileID: 0}
+    - target: {fileID: 1489883594738740066, guid: a5a56e905654a484198ef398c421ca7c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.0228
+      objectReference: {fileID: 0}
+    - target: {fileID: 1489883594738740066, guid: a5a56e905654a484198ef398c421ca7c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.70075333
+      objectReference: {fileID: 0}
+    - target: {fileID: 1489883594738740066, guid: a5a56e905654a484198ef398c421ca7c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.18378109
+      objectReference: {fileID: 0}
+    - target: {fileID: 1489883594738740066, guid: a5a56e905654a484198ef398c421ca7c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.56088245
+      objectReference: {fileID: 0}
+    - target: {fileID: 1489883594738740066, guid: a5a56e905654a484198ef398c421ca7c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.40072477
+      objectReference: {fileID: 0}
+    - target: {fileID: 1489883594738740066, guid: a5a56e905654a484198ef398c421ca7c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -44.999
+      objectReference: {fileID: 0}
+    - target: {fileID: 1489883594738740066, guid: a5a56e905654a484198ef398c421ca7c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 64.604
+      objectReference: {fileID: 0}
+    - target: {fileID: 1489883594738740066, guid: a5a56e905654a484198ef398c421ca7c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 30.178
+      objectReference: {fileID: 0}
+    - target: {fileID: 2298790264080560600, guid: a5a56e905654a484198ef398c421ca7c, type: 3}
+      propertyPath: m_Name
+      value: part_flamethrower9_origin
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a5a56e905654a484198ef398c421ca7c, type: 3}
+--- !u!4 &6037617886488638825 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1489883594738740066, guid: a5a56e905654a484198ef398c421ca7c, type: 3}
+  m_PrefabInstance: {fileID: 5144461279421177355}
+  m_PrefabAsset: {fileID: 0}

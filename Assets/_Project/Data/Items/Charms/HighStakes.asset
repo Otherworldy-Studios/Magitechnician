@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b656cf5e9d3c9334891a9163618b78c7, type: 3}
+  m_Name: HighStakes
+  m_EditorClassIdentifier: Assembly-CSharp::Charm
+  _displayName: HighStakes
+  _description: As you deal damage, your weapon damage increases, but you also take
+    more damage in return. Getting damaged also retracts this stack increase.
+  _icon: {fileID: 21300000, guid: 6fd0b649401ca5b419a5ebf5df170c0f, type: 3}
+  _category: 0
+  _rarity: 3
+  _price: 200
+  _modifiers: []
+  _abilityPrefab: {fileID: 2283692481608759404, guid: 5d9738d41ea33e44fa526498e24e5746, type: 3}

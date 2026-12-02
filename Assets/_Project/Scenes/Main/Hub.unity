@@ -391,6 +391,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 5388af173ab6b2f48bbcf89f87778e19, type: 2}
   - {fileID: 11400000, guid: e57b56a5297aeac40a9c655704402a98, type: 2}
   - {fileID: 11400000, guid: cc2ebc2a0abafb340842cfa3b3c5f212, type: 2}
+  - {fileID: 11400000, guid: cd9952758cbd0a341b4333154c0d6d80, type: 2}
   _promptText: Shop
 --- !u!65 &44660833
 BoxCollider:
@@ -1596,6 +1597,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 46513038800867483, guid: f7529fa31f785364580e94043da7fd01, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.0422
+      objectReference: {fileID: 0}
+    - target: {fileID: 46513038800867483, guid: f7529fa31f785364580e94043da7fd01, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.0289
+      objectReference: {fileID: 0}
+    - target: {fileID: 46513038800867483, guid: f7529fa31f785364580e94043da7fd01, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.1006
+      objectReference: {fileID: 0}
     - target: {fileID: 2233296635478493348, guid: f7529fa31f785364580e94043da7fd01, type: 3}
       propertyPath: serializationData.Prefab
       value: 

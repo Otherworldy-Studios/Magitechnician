@@ -3617,6 +3617,7 @@ GameObject:
   - component: {fileID: 7209092360121501480}
   - component: {fileID: 3760619786444543150}
   - component: {fileID: 8689662047992398255}
+  - component: {fileID: 7088869718192870450}
   m_Layer: 0
   m_Name: LoadingScreen
   m_TagString: Untagged
@@ -3720,6 +3721,24 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
+--- !u!114 &7088869718192870450
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1311142577043777490}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c62cbe7ef9e2e6e41aad203b36a9bdab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LoadingScreen
+  _showsCursor: 1
+  _fadeDuration: 0.2
+  _loadingText: {fileID: 4021089288272617355}
+  _loadingLabel: Loading
+  _dotInterval: 0.35
+  _maxDots: 3
 --- !u!1 &1389394479808092743
 GameObject:
   m_ObjectHideFlags: 0
@@ -15280,6 +15299,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LowHealthWarning
   _threshold: 0.25
   _vignetteAnimator: {fileID: 6842978367412658281}
+  _vignette: {fileID: 3862110131474959826}
 --- !u!1 &4273425860196244435
 GameObject:
   m_ObjectHideFlags: 0
@@ -19259,6 +19279,7 @@ MonoBehaviour:
   _charmScreen: {fileID: 4619810275039812739}
   _chestLootScreen: {fileID: 6709164754833910310}
   _hudScreen: {fileID: 3710389116757230579}
+  _loadingScreen: {fileID: 0}
   _currentState: 0
 --- !u!1 &4946439942343279941
 GameObject:
@@ -38378,6 +38399,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b3957c5aca91a7e4d9bd54f8c63f2bd2, type: 3}
+--- !u!114 &4021089288272617355 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7523922592647138456, guid: b3957c5aca91a7e4d9bd54f8c63f2bd2, type: 3}
+  m_PrefabInstance: {fileID: 6892637025554060051}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!224 &6502381298967100788 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 403786352044895847, guid: b3957c5aca91a7e4d9bd54f8c63f2bd2, type: 3}
