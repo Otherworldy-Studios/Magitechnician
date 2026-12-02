@@ -6,16 +6,13 @@ using UnityEngine;
 using Random = UnityEngine.Random;
 
 /// <summary>
-/// The modular gun. Builds itself from its starting parts on its five sockets, equips and removes parts, and fires.
+/// The modular gun. Finds its five sockets, equips and removes parts, and fires.
 /// Equipping a part places its model and applies its stat modifiers and ability through PlayerRoot; removing does the
 /// reverse. Firing reads every gun stat at that moment, so parts and consumables apply on the next shot.
 /// Shoot pulls and releases the trigger and calls TryFire every frame; the fire mode decides when a shot happens.
 /// </summary>
 public class Gun : MonoBehaviour
 {
-    [Tooltip("The parts the gun starts with. BuildGun equips them in Start.")]
-    [SerializeField] private GunPart[] _gunParts;
-
     [Tooltip("The gun's own Stats, with StatBlock_Gun. PlayerRoot.FindPlayerStats skips it.")]
     [SerializeField] private Stats _stats;
 
@@ -28,6 +25,8 @@ public class Gun : MonoBehaviour
     [Tooltip("Found in parents if empty. Equipping goes through PlayerRoot.ApplyModifiers and AddAbility.")]
     [SerializeField] private PlayerRoot _player;
     [SerializeField] private MMF_Player _shootFeedback;
+    [SerializeField] private LeftHandIK _leftHandIK;
+    [SerializeField] private Transform _defaultGripPoint;
 
     // The gun reads these stats from its own Stats.
     [Header("Stats")]
@@ -38,8 +37,6 @@ public class Gun : MonoBehaviour
     [SerializeField] private StatDefinition _bulletSpeedStat;  // Stat_BulletSpeed, in meters per second.
     [SerializeField] private StatDefinition _ammoTypeStat;     // Stat_AmmoType, a DamageType as a number.
 
-    public bool IsTriggerHeld => _triggerHeld;
-    
     // Used when a stat isn't assigned or isn't in the gun's StatBlock.
     private const float DefaultDamage = 10f;
     private const float DefaultFireRate = 4f;
@@ -76,6 +73,7 @@ public class Gun : MonoBehaviour
     /// <summary>Where bullets start. Shoot passes its position to CrossHairAim.</summary>
     public Transform Muzzle => _muzzle;
     public FireMode CurrentFireMode => _currentFireMode;
+    public bool IsTriggerHeld => _triggerHeld;
 
     public float Damage => ReadStat(_damageStat, DefaultDamage);
     public float FireRate => ReadStat(_fireRateStat, DefaultFireRate);
@@ -85,8 +83,6 @@ public class Gun : MonoBehaviour
     public float Range => ReadStat(_rangeStat, DefaultRange);
     /// <summary>The bullet's radius, from the projectile prefab. Shoot passes it to CrossHairAim.</summary>
     public float BulletRadius => _projectilePrefab != null ? _projectilePrefab.Radius : 0f;
-    [SerializeField] LeftHandIK _leftHandIK;
-    [SerializeField] Transform _defaultGripPoint;
 
     private void Awake()
     {
@@ -97,10 +93,8 @@ public class Gun : MonoBehaviour
         if (!_player) _player = GetComponentInParent<PlayerRoot>();
 
         _defaultMuzzle = _muzzle;
-       // _leftHandIK.SetDefaultPoint( _defaultGripPoint );
     }
 
-    // BuildGun runs here instead of Awake, so PlayerRoot.Awake has handed out the Stats before parts apply modifiers.
     private void Start()
     {
         if (_stats != null) _stats.OnStatChanged += HandleStatChanged;
@@ -113,7 +107,7 @@ public class Gun : MonoBehaviour
         if (_stats != null) _stats.OnStatChanged -= HandleStatChanged;
     }
 
-    /// <summary>Clears the gun, finds its sockets, and equips the starting parts.</summary>
+    /// <summary>Clears the gun and finds its sockets.</summary>
     public void BuildGun()
     {
         ClearGun();
@@ -122,19 +116,6 @@ public class Gun : MonoBehaviour
         foreach (GunSocket socket in transform.parent.GetComponentsInChildren<GunSocket>(true))
         {
             _gunSockets.TryAdd(socket.SocketType, socket);
-        }
-
-        if (_gunParts != null)
-        {
-            foreach (GunPart part in _gunParts)
-            {
-                if (!part)
-                {
-                    continue;
-                }
-
-                EquipPart(part);
-            }
         }
     }
 
@@ -176,22 +157,20 @@ public class Gun : MonoBehaviour
         _equippedParts[part.PartType] = part;
 
         SpawnPartModel(part);
-       // if(part.PartType == GunPartType.Barrel)
-       // {
-        //    GameObject gripPoint = GameObject.Find("LeftHandGrip");
-        //    _leftHandIK.SetPoint(gripPoint.transform);
-        //}
+
         // PlayerRoot sends each modifier to the gun's or the player's Stats, with the part as the source.
         if (_player != null)
         {
             _player.ApplyModifiers(part);
             _player.AddAbility(part);
         }
-        if(GameManager.Instance.CurrentState != GameManager.GameState.Hub)
+
+        if (GameManager.HasInstance && GameManager.Instance.CurrentState != GameManager.GameState.Hub &&
+            SoundController.HasInstance)
         {
             SoundController.Instance.PlaySFX("Equip Part");
         }
-       
+
         RefreshFireMode(); // A new barrel can change the fire mode.
 
         OnPartsChanged?.Invoke();
@@ -212,7 +191,7 @@ public class Gun : MonoBehaviour
             return false;
         }
 
-        RemovePartModel(part);
+        RemovePartModel(type);
 
         _equippedParts.Remove(type);
 
@@ -280,7 +259,9 @@ public class Gun : MonoBehaviour
             DamageDirection = rotation * Vector3.forward,
             DamageType = GetDamageType()
         };
-        _shootFeedback?.PlayFeedbacks();
+        if (_shootFeedback != null)
+            _shootFeedback.PlayFeedbacks();
+
         // Instantiate until projectiles are pooled. The callback fires OnDamageDealt when the bullet hits.
         Projectile projectile = Instantiate(_projectilePrefab, aim.Origin, rotation);
         projectile.Initialize(damageInfo, bulletSpeed, range, (target, info) => OnDamageDealt?.Invoke(target, info));
@@ -347,11 +328,12 @@ public class Gun : MonoBehaviour
     }
 
     /// <summary>
-    /// Places a part's model on its socket, replacing the old model. For a barrel, uses the model's Muzzle child as the muzzle.
+    /// Places a part's model on its socket, replacing the old model. A part without a Part Prefab, such as a standard
+    /// part that's already in the gun model, places nothing. For a barrel, uses the model's Muzzle child as the muzzle.
     /// </summary>
     private void SpawnPartModel(GunPart part)
     {
-        RemovePartModel(part);
+        RemovePartModel(part.PartType);
 
         if (!part.PartPrefab)
         {
@@ -378,10 +360,10 @@ public class Gun : MonoBehaviour
         }
     }
 
-    /// <summary>Destroys the model in a part's slot, if there is one. Removing a barrel puts the default muzzle back.</summary>
-    private void RemovePartModel(GunPart part)
+    /// <summary>Destroys the model in a slot, if there is one. Removing a barrel's model puts the default muzzle back.</summary>
+    private void RemovePartModel(GunPartType type)
     {
-        if (!_partModels.TryGetValue(part.PartType, out GameObject model))
+        if (!_partModels.TryGetValue(type, out GameObject model))
         {
             return;
         }
@@ -391,9 +373,9 @@ public class Gun : MonoBehaviour
             Destroy(model);
         }
 
-        _partModels.Remove(part.PartType);
+        _partModels.Remove(type);
 
-        if (part.PartType == GunPartType.Barrel)
+        if (type == GunPartType.Barrel)
         {
             _muzzle = _defaultMuzzle;
         }
@@ -410,6 +392,8 @@ public class Gun : MonoBehaviour
             }
         }
 
+        _muzzle = _defaultMuzzle;
+
         // Removes the modifiers and abilities of the parts being cleared, so rebuilding doesn't stack them.
         if (_player != null)
         {
@@ -424,7 +408,7 @@ public class Gun : MonoBehaviour
         _partModels.Clear();
         _equippedParts.Clear();
     }
-    
+
     public void SetDamageMultiplier(float multiplier)
     {
         _damageMultiplier = Mathf.Max(0f, multiplier);

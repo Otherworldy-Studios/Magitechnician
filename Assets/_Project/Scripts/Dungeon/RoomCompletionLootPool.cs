@@ -1,7 +1,12 @@
 using System;
 using System.Collections.Generic;
 using _Project.Scripts.Dungeon.Utility;
+using Sirenix.OdinInspector;
 using UnityEngine;
+#if UNITY_EDITOR
+using System.Linq;
+using UnityEditor;
+#endif
 
 /// <summary>An item paired with the rarity that sets how likely it is to be rolled.</summary>
 [Serializable]
@@ -9,6 +14,12 @@ public struct WeightedReward<T>
 {
     [SerializeField] private T _item;
     [SerializeField] private RarityChance _weight;
+
+    public WeightedReward(T item, RarityChance weight)
+    {
+        _item = item;
+        _weight = weight;
+    }
 
     public T Item => _item;
 
@@ -25,6 +36,20 @@ public enum RarityChance
     Epic = 5,
 }
 
+public static class RarityChanceExtensions
+{
+    public static RarityChance ToRarityChance(this ItemRarity rarity)
+    {
+        return rarity switch
+        {
+            ItemRarity.Uncommon => RarityChance.Uncommon,
+            ItemRarity.Rare => RarityChance.Rare,
+            ItemRarity.Epic => RarityChance.Epic,
+            _ => RarityChance.Common,
+        };
+    }
+}
+
 /// <summary>
 /// The gun parts a cleared combat room can offer. ItemRolling calls PickThree and keeps track of what was taken.
 /// </summary>
@@ -32,7 +57,7 @@ public enum RarityChance
 public class RoomCompletionLootPool : ScriptableObject
 {
     [Tooltip("Every part this pool can give.")]
-    [SerializeField] private List<WeightedReward<GunPart>> _rewards;
+    [SerializeField] private List<WeightedReward<GunPart>> _rewards = new();
 
     /// <summary>
     /// Rolls up to three different parts, weighted by rarity, leaving out the excluded ones.
@@ -66,4 +91,39 @@ public class RoomCompletionLootPool : ScriptableObject
 
         return rolledRewards;
     }
+
+#if UNITY_EDITOR
+    [PropertyOrder(-1)]
+    [Button("Add Missing Gun Parts", ButtonSizes.Medium), DisableInPlayMode]
+    private void AddMissingGunParts()
+    {
+        _rewards ??= new List<WeightedReward<GunPart>>();
+
+        HashSet<GunPart> listed = new(_rewards.Where(reward => reward.Item != null).Select(reward => reward.Item));
+
+        List<GunPart> missing = AssetDatabase.FindAssets($"t:{nameof(GunPart)}")
+            .Select(guid => AssetDatabase.LoadAssetAtPath<GunPart>(AssetDatabase.GUIDToAssetPath(guid)))
+            .Where(part => part != null && !listed.Contains(part))
+            .OrderBy(part => part.name)
+            .ToList();
+
+        if (missing.Count == 0)
+        {
+            Debug.Log($"{name}: every gun part is already in the pool.", this);
+            return;
+        }
+
+        Undo.RecordObject(this, "Add Missing Gun Parts");
+
+        foreach (GunPart part in missing)
+        {
+            _rewards.Add(new WeightedReward<GunPart>(part, part.Rarity.ToRarityChance()));
+        }
+
+        EditorUtility.SetDirty(this);
+        AssetDatabase.SaveAssetIfDirty(this);
+
+        Debug.Log($"{name}: added {missing.Count} gun parts.", this);
+    }
+#endif
 }

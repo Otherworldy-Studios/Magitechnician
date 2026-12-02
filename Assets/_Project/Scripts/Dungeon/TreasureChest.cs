@@ -1,9 +1,14 @@
 using System;
 using System.Collections.Generic;
+using _Project.Scripts.Dungeon.Utility;
 using Sirenix.OdinInspector;
 using UnityEngine;
 using UnityEngine.Events;
 using Random = UnityEngine.Random;
+#if UNITY_EDITOR
+using System.Linq;
+using UnityEditor;
+#endif
 
 /// <summary>
 /// A chest the player opens with Interact. Gives crystals and sometimes one consumable.
@@ -23,7 +28,7 @@ public class TreasureChest : MonoBehaviour, IInteractable
     [Tooltip("Chance of also giving one consumable, from 0 to 1.")]
     [SerializeField, Range(0f, 1f)] private float _consumableChance = 0.5f;
 
-    [Tooltip("The consumables one is picked from, each equally likely.")]
+    [Tooltip("The consumables one is picked from, weighted by each consumable's rarity.")]
     [SerializeField] private List<Consumable> _possibleConsumables = new();
 
     [Header("Visuals (optional)")]
@@ -56,7 +61,8 @@ public class TreasureChest : MonoBehaviour, IInteractable
 
     private void OnEnable()
     {
-        SoundController.Instance.PlaySFX("Chest Appears", transform.position);
+        if (SoundController.HasInstance)
+            SoundController.Instance.PlaySFX("Chest Appears", transform.position);
     }
 
     /// <summary>Opens the chest into the player's inventory. InteractionDetector calls this when Interact is pressed.</summary>
@@ -78,9 +84,9 @@ public class TreasureChest : MonoBehaviour, IInteractable
         Consumable consumable = null;
         bool consumableAdded = false;
 
-        if (_possibleConsumables.Count > 0 && Random.value < _consumableChance)
+        if (Random.value < _consumableChance)
         {
-            consumable = _possibleConsumables[Random.Range(0, _possibleConsumables.Count)];
+            consumable = RollConsumable();
             if (consumable != null)
                 consumableAdded = inventory.TryAddItem(consumable); // False when the consumable slots are full.
         }
@@ -98,6 +104,19 @@ public class TreasureChest : MonoBehaviour, IInteractable
             UIManager.Instance.ShowChestLoot(crystals, consumable, consumableAdded);
     }
 
+    private Consumable RollConsumable()
+    {
+        ItemSelector<Consumable> pool = new();
+
+        foreach (Consumable consumable in _possibleConsumables)
+        {
+            if (consumable == null || pool.Contains(consumable)) continue;
+            pool.AddItem(consumable, (long)consumable.Rarity.ToRarityChance());
+        }
+
+        return pool.Empty ? null : pool.Roll();
+    }
+
     /// <summary>Debug: opens the chest for the current player without walking to it.</summary>
     [Button, DisableInEditorMode]
     private void DEBUGOpen()
@@ -106,4 +125,36 @@ public class TreasureChest : MonoBehaviour, IInteractable
         PlayerRoot root = player != null ? player.GetComponent<PlayerRoot>() : null;
         Interact(root);
     }
+
+#if UNITY_EDITOR
+    [PropertyOrder(-1)]
+    [Button("Add Missing Consumables", ButtonSizes.Medium), DisableInPlayMode]
+    private void AddMissingConsumables()
+    {
+        _possibleConsumables ??= new List<Consumable>();
+
+        HashSet<Consumable> listed = new(_possibleConsumables.Where(consumable => consumable != null));
+
+        List<Consumable> missing = AssetDatabase.FindAssets($"t:{nameof(Consumable)}")
+            .Select(guid => AssetDatabase.LoadAssetAtPath<Consumable>(AssetDatabase.GUIDToAssetPath(guid)))
+            .Where(consumable => consumable != null && !listed.Contains(consumable))
+            .OrderBy(consumable => consumable.name)
+            .ToList();
+
+        if (missing.Count == 0)
+        {
+            Debug.Log($"{name}: every consumable is already in the chest.", this);
+            return;
+        }
+
+        Undo.RecordObject(this, "Add Missing Consumables");
+
+        _possibleConsumables.AddRange(missing);
+
+        PrefabUtility.RecordPrefabInstancePropertyModifications(this);
+        EditorUtility.SetDirty(this);
+
+        Debug.Log($"{name}: added {missing.Count} consumables.", this);
+    }
+#endif
 }

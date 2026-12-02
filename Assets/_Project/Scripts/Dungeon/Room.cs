@@ -66,7 +66,13 @@ namespace _Project.Scripts.Dungeon
         public static event Action<Room> OnRoomCleared;
 
         public RoomType Type => _roomType;
-        public WaveData RoomWaves => _roomWaves;
+
+        public WaveData RoomWaves
+        {
+            get => _roomWaves;
+            set => _roomWaves = value;
+        }
+
         public BoxCollider BoundingBox => _boundingBox;
         public Vector3 PlayerSpawnPos => _playerSpawn.transform.position;
         public Quaternion PlayerSpawnRotation => _playerSpawn.transform.rotation;
@@ -111,7 +117,7 @@ namespace _Project.Scripts.Dungeon
             if (_portal != null)
                 _portal.Parent = this;
 
-            _spawnpoints = GetComponentsInChildren<Spawnpoint>().ToList().Where(x => x.CanSpawnEnemies).ToList();
+            _spawnpoints = GetComponentsInChildren<Spawnpoint>().Where(spawnpoint => spawnpoint.CanSpawnEnemies).ToList();
 
             if (_chest != null)
                 _treasureChest = _chest.GetComponentInChildren<TreasureChest>(true);
@@ -175,12 +181,13 @@ namespace _Project.Scripts.Dungeon
         /// <summary>Opens the exit portal if it leads somewhere. Runs from OnComplete, or when the chest is opened.</summary>
         private void OpenPortal()
         {
-            if (_portal != null && _portal.Connected != null)
-            {
-                _portal.Active = true;
+            if (_portal == null || _portal.Connected == null)
+                return;
+
+            _portal.Active = true;
+
+            if (SoundController.HasInstance)
                 SoundController.Instance.PlaySFX("Portal Opens", _portal.transform.position);
-            }
-               
         }
 
         [Button, DisableInEditorMode]

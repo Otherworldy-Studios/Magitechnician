@@ -24,6 +24,8 @@ public class EnemyMovement : MonoBehaviour
     /// </summary>
     public float SpeedMultiplier { get; set; } = 1f;
 
+    public float StrafeSpeedMultiplier { get; set; } = 1f;
+
     /// <summary>
     /// True when the NavMeshAgent turns the enemy toward its path. States that face the player instead, such as
     /// AttackState and RepositionState, turn it off in Enter and put it back in Exit.
@@ -49,7 +51,7 @@ public class EnemyMovement : MonoBehaviour
     {
         // Read every frame, so slows and buffs from StatModifiers change the speed while they last.
         if (_enemy != null)
-            _agent.speed = _enemy.MoveSpeed * SpeedMultiplier;
+            _agent.speed = _enemy.MoveSpeed * SpeedMultiplier * StrafeSpeedMultiplier;
 
         UpdateKnockback();
     }

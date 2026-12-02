@@ -28,7 +28,7 @@ MonoBehaviour:
   m_Name: Long_Hard_Wave2_SkeletalOrc
   m_EditorClassIdentifier: Assembly-CSharp::WaveEntry
   _enemy: {fileID: 3057170392453508612, guid: a53576af7e04ffb42895f7bcbb5e486a, type: 3}
-  count: 3
+  count: 4
 --- !u!114 &-4092699870450713448
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -73,7 +73,7 @@ MonoBehaviour:
   m_Name: Long_Hard_Wave1_DarkKnight
   m_EditorClassIdentifier: Assembly-CSharp::WaveEntry
   _enemy: {fileID: 6587833776491720439, guid: 61bc41f7cc9fac948b46899c9ecc8a0e, type: 3}
-  count: 3
+  count: 4
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -114,7 +114,7 @@ MonoBehaviour:
   m_Name: Long_Hard_Wave4_SkeletalOrc
   m_EditorClassIdentifier: Assembly-CSharp::WaveEntry
   _enemy: {fileID: 3057170392453508612, guid: a53576af7e04ffb42895f7bcbb5e486a, type: 3}
-  count: 3
+  count: 4
 --- !u!114 &1298458655282783074
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -144,7 +144,7 @@ MonoBehaviour:
   m_Name: Long_Hard_Wave3_DarkKnight
   m_EditorClassIdentifier: Assembly-CSharp::WaveEntry
   _enemy: {fileID: 6587833776491720439, guid: 61bc41f7cc9fac948b46899c9ecc8a0e, type: 3}
-  count: 3
+  count: 4
 --- !u!114 &6802282871079671036
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -158,7 +158,7 @@ MonoBehaviour:
   m_Name: Long_Hard_Wave3_SkeletalOrc
   m_EditorClassIdentifier: Assembly-CSharp::WaveEntry
   _enemy: {fileID: 3057170392453508612, guid: a53576af7e04ffb42895f7bcbb5e486a, type: 3}
-  count: 2
+  count: 3
 --- !u!114 &7011965824654768847
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -172,4 +172,4 @@ MonoBehaviour:
   m_Name: Long_Hard_Wave4_DarkKnight
   m_EditorClassIdentifier: Assembly-CSharp::WaveEntry
   _enemy: {fileID: 6587833776491720439, guid: 61bc41f7cc9fac948b46899c9ecc8a0e, type: 3}
-  count: 2
+  count: 3

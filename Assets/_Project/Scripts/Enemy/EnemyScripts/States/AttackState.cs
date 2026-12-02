@@ -51,17 +51,15 @@ public class AttackState : IEnemyState
             return;
         }
 
+        _enemy.FaceTarget(dt);
+
+        if (_currentAttack != null && _currentAttack.IsAttacking)
+            return;
         if (_enemy.CurrentRange == RangeStatus.TooClose || !_enemy.HasLineOfSight)
         {
             _enemy.ChangeState(_enemy.RepositionState);
             return;
         }
-
-        _enemy.FaceTarget(dt);
-
-        if (_currentAttack != null && _currentAttack.IsAttacking)
-            return;
-
         float distance = Vector3.Distance(_enemy.Target.position, _enemy.transform.position);
 
         if (distance > _enemy.MaxRange + ChaseState.AttackMargin)

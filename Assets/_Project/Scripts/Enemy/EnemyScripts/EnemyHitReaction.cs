@@ -34,6 +34,16 @@ public class EnemyHitReaction : MonoBehaviour
     [Tooltip("Hits don't push the enemy while it attacks, so its attacks can't be canceled by knockback.")]
     [SerializeField] private bool _ignoreWhileAttacking = true;
 
+    [Header("Stagger")]
+    [Tooltip("Damage taken in a short time that stuns the enemy. 0 turns staggering off, such as for the boss.")]
+    [SerializeField, Min(0f)] private float _staggerThreshold;
+    [Tooltip("Seconds for a full stagger meter to drain back to 0.")]
+    [SerializeField, Min(0.01f)] private float _staggerDrainTime = 1.5f;
+    [Tooltip("Seconds the enemy stays stunned when staggered.")]
+    [SerializeField, Min(0f)] private float _staggerDuration = 0.4f;
+    [Tooltip("Seconds after a stagger before the enemy can be staggered again.")]
+    [SerializeField, Min(0f)] private float _staggerCooldown = 3f;
+
     private Health _health;
     private EnemyMovement _movement;
     private NavMeshAgent _agent;
@@ -41,6 +51,9 @@ public class EnemyHitReaction : MonoBehaviour
 
     private float _resistance;
     private float _nextKnockbackTime;
+
+    private float _staggerDamage;
+    private float _nextStaggerTime;
 
     private bool _isDeathPushing;
     private Vector3 _deathPushOffset;
@@ -68,6 +81,7 @@ public class EnemyHitReaction : MonoBehaviour
     private void Update()
     {
         _resistance = Mathf.MoveTowards(_resistance, 0f, Time.deltaTime / _resistanceRecoveryTime);
+        _staggerDamage = Mathf.MoveTowards(_staggerDamage, 0f, _staggerThreshold / _staggerDrainTime * Time.deltaTime);
 
         if (!_isDeathPushing)
             return;
@@ -87,6 +101,8 @@ public class EnemyHitReaction : MonoBehaviour
     {
         if (_hitFeedbacks != null)
             _hitFeedbacks.PlayFeedbacks();
+
+        TryStagger(damageInfo.DamageAmount);
 
         Vector3 direction = damageInfo.DamageDirection;
         direction.y = 0f;
@@ -118,6 +134,21 @@ public class EnemyHitReaction : MonoBehaviour
             return false;
 
         return !_ignoreWhileAttacking || _enemy == null || !_enemy.IsAttacking;
+    }
+
+    private void TryStagger(int damage)
+    {
+        if (_staggerThreshold <= 0f || _enemy == null || _health.CurrentHealth <= 0)
+            return;
+
+        _staggerDamage += damage;
+
+        if (_staggerDamage < _staggerThreshold || Time.time < _nextStaggerTime)
+            return;
+
+        _staggerDamage = 0f;
+        _nextStaggerTime = Time.time + _staggerCooldown;
+        _enemy.Stun(_staggerDuration);
     }
 
     private void StartDeathPush(Vector3 offset)

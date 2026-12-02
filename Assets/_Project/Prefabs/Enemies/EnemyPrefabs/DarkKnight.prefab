@@ -944,6 +944,7 @@ GameObject:
   - component: {fileID: 1235010068978124188}
   - component: {fileID: 5031710168125374757}
   - component: {fileID: 7340628002761503862}
+  - component: {fileID: 2352281904737889804}
   m_Layer: 8
   m_Name: DarkKnight
   m_TagString: Untagged
@@ -1046,6 +1047,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Healthbar
   <CurrentHealth>k__BackingField: 100
   <MaxHealth>k__BackingField: 100
+  _damageMultiplier: 1
   _stats: {fileID: 7706114376306198988}
   _maxHealthStat: {fileID: 11400000, guid: f0df77d7a2ada4e8a8500c77798eeeb1, type: 2}
   _damageSound: Knight Hurt
@@ -1204,10 +1206,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHitReaction
   _hitFeedbacks: {fileID: 1056689142603976296}
   _knockbackMultiplier: 1
-  _hitDistance: 0.5
+  _hitDistance: 0.8
   _hitDuration: 0.12
-  _killDistance: 2
-  _killDuration: 0.25
+  _killDistance: 3
+  _killDuration: 0.3
   _knockbackCurve:
     serializedVersion: 2
     m_Curve:
@@ -1232,10 +1234,32 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
-  _knockbackCooldown: 0.25
-  _resistancePerPush: 0.3
+  _knockbackCooldown: 0.15
+  _resistancePerPush: 0.2
   _resistanceRecoveryTime: 1.5
   _ignoreWhileAttacking: 1
+  _staggerThreshold: 0
+  _staggerDrainTime: 1.5
+  _staggerDuration: 0.4
+  _staggerCooldown: 3
+--- !u!114 &2352281904737889804
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5908268954791875290}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a76f749500b96247ba60f2e3fef7a34, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyStrafe
+  _strafeAngle: {x: 15, y: 35}
+  _switchDirectionChance: 0.35
+  _pauseBetweenMoves: {x: 0.1, y: 0.4}
+  _strafeSpeedMultiplier: 0.7
+  _rangePadding: 0.3
+  _maxMoveTime: 2.5
 --- !u!1 &7209964415844479258
 GameObject:
   m_ObjectHideFlags: 0
