@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb738f89001c144429d2dfe120ee9b94, type: 3}
+  m_Name: Spin Up Barrel
+  m_EditorClassIdentifier: Assembly-CSharp::GunBarrel
+  _partPrefab: {fileID: 1795125969224640, guid: 635d9aa5cfe9d2c42bba526fe8c6b821, type: 3}
+  _partName: Spin Up Barrel
+  _description: Auto-Fire, fire rate increases up to 2x based off how long the trigger
+    is held.
+  _icon: {fileID: 21300000, guid: ab2fb0dbb3dfefe4b967b7cb0291fa74, type: 3}
+  _rarity: 2
+  _modifiers: []
+  _abilityPrefab: {fileID: 8665507336656608042, guid: f1d5d4883072a9a4f84c67952d6abe59, type: 3}
+  _fireMode: 2
+  _burstCount: 3
+  _burstDelay: 0.1

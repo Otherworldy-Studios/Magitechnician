@@ -38,6 +38,8 @@ public class Gun : MonoBehaviour
     [SerializeField] private StatDefinition _bulletSpeedStat;  // Stat_BulletSpeed, in meters per second.
     [SerializeField] private StatDefinition _ammoTypeStat;     // Stat_AmmoType, a DamageType as a number.
 
+    public bool IsTriggerHeld => _triggerHeld;
+    
     // Used when a stat isn't assigned or isn't in the gun's StatBlock.
     private const float DefaultDamage = 10f;
     private const float DefaultFireRate = 4f;

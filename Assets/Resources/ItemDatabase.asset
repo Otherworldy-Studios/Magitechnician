@@ -52,6 +52,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 104430a6f9c7a41d4b7152ef34a9a035, type: 2}
   - {fileID: 11400000, guid: ecdbab3c7e7e87f49845b53a95f5689e, type: 2}
   - {fileID: 11400000, guid: 8a8726c99a6304092bd6a387999d477d, type: 2}
+  - {fileID: 11400000, guid: 23b342c78354aa84ea022110737fb831, type: 2}
   _magazines:
   - {fileID: 11400000, guid: de9b6e547c2ab2446abb4220035d3a1d, type: 2}
   - {fileID: 11400000, guid: 572efa32a0571dd428b02c8af3ceb02d, type: 2}
@@ -67,6 +68,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 155545b3af150ca49815b1fb7eea24b7, type: 2}
   - {fileID: 11400000, guid: 39f0b8afc38037d46ab20d56da64cff0, type: 2}
   - {fileID: 11400000, guid: c19c82cc7b8e43f4fbdd9333c0291506, type: 2}
+  - {fileID: 11400000, guid: 0125f40ce7d35c0408798c484ab8053e, type: 2}
   - {fileID: 11400000, guid: e407aa8131ee64f4a8c85085b8c8604b, type: 2}
   - {fileID: 11400000, guid: 417f23bcce08ab142adf8b8cd3f3abc7, type: 2}
   - {fileID: 11400000, guid: 159998589347c4f87b3cf294ec8ebcb3, type: 2}
