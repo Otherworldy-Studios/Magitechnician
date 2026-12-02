@@ -61,6 +61,8 @@ public class GameManager : MGR<GameManager>
     private Gun _playerGun;
     private bool _isHitstopActive;
     private float _hitstopEndTime;
+    private float _gameplayTimeScale = 1f;
+    private object _timeScaleOwner;
 
     /// <summary>Fires when the run ends in a loss. UIManager shows the death screen.</summary>
     public static event Action OnGameLost;
@@ -94,6 +96,8 @@ public class GameManager : MGR<GameManager>
     public GameState CurrentState => _currentState;
     /// <summary>The registered player's root object, the one with PlayerRoot.</summary>
     public GameObject Player => _player;
+    
+    public bool IsPaused => _isPaused;
 
     /// <summary>Progress kept between runs and scenes for this play session.</summary>
     public PersistentProgress Progress { get; private set; } = new PersistentProgress();
@@ -265,6 +269,33 @@ public class GameManager : MGR<GameManager>
             OnGenerateRequested?.Invoke();
         }
     }
+    
+    public bool SetGameplayTimeScale(float scale, object owner)
+    {
+        if (owner == null || _isPaused || _isLoading) return false;
+
+        if (_currentState != GameState.Playing &&
+            _currentState != GameState.Hub)
+        {
+            return false;
+        }
+
+        _timeScaleOwner = owner;
+        _gameplayTimeScale = Mathf.Max(0.01f, scale);
+
+        ApplyTimeScale();
+        return true;
+    }
+
+    public void ResetGameplayTimeScale(object owner)
+    {
+        if (owner == null || _timeScaleOwner != owner) return;
+
+        _timeScaleOwner = null;
+        _gameplayTimeScale = 1f;
+
+        ApplyTimeScale();
+    }
 
     /// <summary>Copies the current player's crystals and charms into Progress.</summary>
     private void SaveProgress()
@@ -323,7 +354,11 @@ public class GameManager : MGR<GameManager>
         // Clear the pause without running SetPause, which would turn the old player's input back on.
         _isPaused = false;
         _isHitstopActive = false;
-        Time.timeScale = 1f;
+
+        _timeScaleOwner = null;
+        _gameplayTimeScale = 1f;
+
+        ApplyTimeScale();
         OnPauseToggled?.Invoke(false);
 
         InputManager.Instance.SetMode(InputMode.Disabled); // Each state sets its own mode again after the load.
@@ -536,6 +571,15 @@ public class GameManager : MGR<GameManager>
             _previousState = _currentState;
         }
         _currentState = newState;
+        
+        if (newState != GameState.Playing &&
+            newState != GameState.Hub)
+        {
+            _timeScaleOwner = null;
+            _gameplayTimeScale = 1f;
+
+            ApplyTimeScale();
+        }
 
         switch (newState)
         {
@@ -619,8 +663,10 @@ public class GameManager : MGR<GameManager>
     [Button, DisableInEditorMode]
     private void SetPause(bool pauseIntended)
     {
-        if (_currentState != GameState.Playing && _currentState != GameState.Hub) return;
-        if (_player == null) return; // No player registered yet, so there's nothing to freeze.
+        if (_currentState != GameState.Playing &&
+            _currentState != GameState.Hub) return;
+
+        if (_player == null) return;
 
         bool pauseChanged = _isPaused != pauseIntended;
         _isPaused = pauseIntended;
@@ -629,17 +675,29 @@ public class GameManager : MGR<GameManager>
         if (pauseIntended)
         {
             InputManager.Instance.SetMode(InputMode.UI);
-            Time.timeScale = 0;
         }
         else
         {
             InputManager.Instance.SetMode(InputMode.Gameplay);
-            Time.timeScale = 1;
         }
+
+        ApplyTimeScale();
 
         if (pauseChanged)
         {
             OnPauseToggled?.Invoke(_isPaused);
+        }
+    }
+    
+    private void ApplyTimeScale()
+    {
+        if (_isPaused || _isHitstopActive)
+        {
+            Time.timeScale = 0f;
+        }
+        else
+        {
+            Time.timeScale = _gameplayTimeScale;
         }
     }
 
@@ -686,17 +744,14 @@ public class GameManager : MGR<GameManager>
         float endTime = Time.unscaledTime + duration;
         _hitstopEndTime = _isHitstopActive ? Mathf.Max(_hitstopEndTime, endTime) : endTime;
         _isHitstopActive = true;
-        Time.timeScale = 0f;
+        ApplyTimeScale();
     }
 
     private void EndHitstop()
     {
         _isHitstopActive = false;
 
-        if (!_isPaused)
-        {
-            Time.timeScale = 1f;
-        }
+        ApplyTimeScale();
     }
 
     #endregion

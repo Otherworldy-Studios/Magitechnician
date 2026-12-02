@@ -32,6 +32,7 @@ MonoBehaviour:
   _consumables:
   - {fileID: 11400000, guid: 15bdcd2cf94484f4cb013d4ebfe67cb0, type: 2}
   - {fileID: 11400000, guid: 3e70d2671988bb04fa1efc15dd8ac5c8, type: 2}
+  - {fileID: 11400000, guid: ba38b3ff2aa0d24458714ee8b35f06c8, type: 2}
   - {fileID: 11400000, guid: f1e169030acdf5947a589c4b61eef8f4, type: 2}
   - {fileID: 11400000, guid: ba5d7764c2241284f84135db7d9e8ec5, type: 2}
   - {fileID: 11400000, guid: d08fb71a79921334abb3f88c3f584976, type: 2}
