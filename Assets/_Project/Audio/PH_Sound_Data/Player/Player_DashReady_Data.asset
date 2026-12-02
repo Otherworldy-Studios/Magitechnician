@@ -18,10 +18,10 @@ MonoBehaviour:
   SequentialOrderHoldLast: 0
   SequentialOrderHoldCooldownDuration: 2
   RandomUnique: 0
-  MinVolume: 1
-  MaxVolume: 1
-  MinPitch: 1
-  MaxPitch: 1
+  MinVolume: 1.2
+  MaxVolume: 1.2
+  MinPitch: 0.5
+  MaxPitch: 0.5
   PlaybackTime: {x: 0, y: 0}
   PlaybackDuration: {x: 0, y: 0}
   MmSoundManagerTrack: 0

@@ -17,6 +17,8 @@ public class Health : MonoBehaviour
 
     /// <summary>The most health this entity can have. Set from Stat_MaxHealth in Start, or the Inspector value without stats.</summary>
     [field: SerializeField] public int MaxHealth { get; private set; } = 100;
+    
+    [field: SerializeField] private float _damageMultiplier = 1f;
 
     /// <summary>Fires after damage, with the new current health and this object.</summary>
     public event Action<int, GameObject> OnDamaged;
@@ -115,8 +117,8 @@ public class Health : MonoBehaviour
 
         if (IsInvincible)
             return;
-
-        CurrentHealth -= damageInfo.DamageAmount;
+        
+        CurrentHealth -= Mathf.FloorToInt(damageInfo.DamageAmount * _damageMultiplier);
 
         CurrentHealth = Mathf.Clamp(CurrentHealth, 0, MaxHealth);
 
@@ -218,6 +220,8 @@ public class Health : MonoBehaviour
 
         OnMaxHealthChanged?.Invoke(CurrentHealth, gameObject);
     }
+
+    public void SetDamageMultiplier(float multiplier) => _damageMultiplier = multiplier;
 
     #region Debug
 

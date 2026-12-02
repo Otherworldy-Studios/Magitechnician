@@ -184,6 +184,7 @@ public class ItemSlotUI : MonoBehaviour, IPointerClickHandler
     public void OnPointerClick(PointerEventData eventData)
     {
         OnClicked?.Invoke(this);
+        SoundController.Instance.PlayUI("UI Click");
     }
 }
 
