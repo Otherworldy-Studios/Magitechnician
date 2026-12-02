@@ -64,4 +64,9 @@ public class StatModifier
         _duration -= deltaTime;
         return _duration <= 0f;
     }
+    
+    public void SetValue(float value)
+    {
+        _value = value;
+    }
 }

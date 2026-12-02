@@ -18,17 +18,21 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 7b2a8c76ce76616459443a7682431735, type: 2}
   - {fileID: 11400000, guid: 5c354571bbf384a489d310e06a8460fa, type: 2}
   - {fileID: 11400000, guid: 09dcd8d6eb396ef479fc7d6b8aa94d3f, type: 2}
+  - {fileID: 11400000, guid: cd9952758cbd0a341b4333154c0d6d80, type: 2}
   - {fileID: 11400000, guid: 247f6c4b36962e64cb6352b785262766, type: 2}
   - {fileID: 11400000, guid: fd80c4ea98f34f94eaf4434d5c02e566, type: 2}
+  - {fileID: 11400000, guid: e043f1b0b3a82364594e03a8004889ae, type: 2}
   - {fileID: 11400000, guid: aafbf4bbff2b78e49bb0db4832a6fbdb, type: 2}
   - {fileID: 11400000, guid: 71ed1c4e77f40cd48a82b0108b96e847, type: 2}
   - {fileID: 11400000, guid: 8bc439252529de341b96b8c50131ad62, type: 2}
   - {fileID: 11400000, guid: 5388af173ab6b2f48bbcf89f87778e19, type: 2}
   - {fileID: 11400000, guid: e57b56a5297aeac40a9c655704402a98, type: 2}
+  - {fileID: 11400000, guid: 9d665f29c8667433ab2fce5c86851476, type: 2}
   - {fileID: 11400000, guid: cc2ebc2a0abafb340842cfa3b3c5f212, type: 2}
   _consumables:
   - {fileID: 11400000, guid: 15bdcd2cf94484f4cb013d4ebfe67cb0, type: 2}
   - {fileID: 11400000, guid: 3e70d2671988bb04fa1efc15dd8ac5c8, type: 2}
+  - {fileID: 11400000, guid: ba38b3ff2aa0d24458714ee8b35f06c8, type: 2}
   - {fileID: 11400000, guid: f1e169030acdf5947a589c4b61eef8f4, type: 2}
   - {fileID: 11400000, guid: ba5d7764c2241284f84135db7d9e8ec5, type: 2}
   - {fileID: 11400000, guid: ffc3e44442b68c949a9f809ba127563d, type: 2}
@@ -52,6 +56,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 104430a6f9c7a41d4b7152ef34a9a035, type: 2}
   - {fileID: 11400000, guid: ecdbab3c7e7e87f49845b53a95f5689e, type: 2}
   - {fileID: 11400000, guid: 8a8726c99a6304092bd6a387999d477d, type: 2}
+  - {fileID: 11400000, guid: 23b342c78354aa84ea022110737fb831, type: 2}
   _magazines:
   - {fileID: 11400000, guid: de9b6e547c2ab2446abb4220035d3a1d, type: 2}
   - {fileID: 11400000, guid: 572efa32a0571dd428b02c8af3ceb02d, type: 2}
@@ -63,10 +68,12 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 4266155d7a0ba50479bf14782ec00637, type: 2}
   - {fileID: 11400000, guid: bb9fa46e5e8ec0d4d86372dded692cbb, type: 2}
   - {fileID: 11400000, guid: 9a731fab99a23aa42b73c8e17caa92ac, type: 2}
+  - {fileID: 11400000, guid: 6f9b1ea12e2af814e8018cd5250da94e, type: 2}
   _scopes:
   - {fileID: 11400000, guid: 155545b3af150ca49815b1fb7eea24b7, type: 2}
   - {fileID: 11400000, guid: 39f0b8afc38037d46ab20d56da64cff0, type: 2}
   - {fileID: 11400000, guid: c19c82cc7b8e43f4fbdd9333c0291506, type: 2}
+  - {fileID: 11400000, guid: 0125f40ce7d35c0408798c484ab8053e, type: 2}
   - {fileID: 11400000, guid: e407aa8131ee64f4a8c85085b8c8604b, type: 2}
   - {fileID: 11400000, guid: 417f23bcce08ab142adf8b8cd3f3abc7, type: 2}
   - {fileID: 11400000, guid: 159998589347c4f87b3cf294ec8ebcb3, type: 2}
@@ -82,6 +89,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: ead7b38a04cda5c429b058dcfa6f2bd8, type: 2}
   - {fileID: 11400000, guid: b1ce44a2142814e498f02af6bb446fe7, type: 2}
   _underbarrels:
+  - {fileID: 11400000, guid: 7bf2d0bdd9e974d22a62234026d7c5cc, type: 2}
   - {fileID: 11400000, guid: 0f2e017156cba415780f67fb1d639728, type: 2}
   - {fileID: 11400000, guid: 0275074d503c7df45bfe871079f7790d, type: 2}
   - {fileID: 11400000, guid: 7a0b68eb9a3ef4a468bfcbb4fcfc1868, type: 2}

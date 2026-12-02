@@ -38,6 +38,8 @@ public class Gun : MonoBehaviour
     [SerializeField] private StatDefinition _bulletSpeedStat;  // Stat_BulletSpeed, in meters per second.
     [SerializeField] private StatDefinition _ammoTypeStat;     // Stat_AmmoType, a DamageType as a number.
 
+    public bool IsTriggerHeld => _triggerHeld;
+    
     // Used when a stat isn't assigned or isn't in the gun's StatBlock.
     private const float DefaultDamage = 10f;
     private const float DefaultFireRate = 4f;
@@ -55,6 +57,7 @@ public class Gun : MonoBehaviour
     private GunBarrel _fireModeBarrel;                 // The barrel _fireMode was built from, so swapping barrels rebuilds it.
     private bool _triggerPressed;                      // True from PullTrigger until the next TryFire reads it.
     private bool _triggerHeld;                         // True from PullTrigger until ReleaseTrigger.
+    private float _damageMultiplier = 1f;
 
     /// <summary>Fires after each shot. Not Shoot's OnFired, which fires from the same shot.</summary>
     public event Action OnFired;
@@ -261,7 +264,7 @@ public class Gun : MonoBehaviour
             return false;
         }
 
-        float damage = ReadStat(_damageStat, DefaultDamage);
+        float damage = ReadStat(_damageStat, DefaultDamage) * _damageMultiplier;
         float range = ReadStat(_rangeStat, DefaultRange);
         float spread = ReadStat(_spreadStat, DefaultSpread);
         float bulletSpeed = ReadStat(_bulletSpeedStat, DefaultBulletSpeed);
@@ -420,5 +423,10 @@ public class Gun : MonoBehaviour
         _gunSockets.Clear();
         _partModels.Clear();
         _equippedParts.Clear();
+    }
+    
+    public void SetDamageMultiplier(float multiplier)
+    {
+        _damageMultiplier = Mathf.Max(0f, multiplier);
     }
 }

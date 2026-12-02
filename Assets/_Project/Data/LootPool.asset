@@ -51,3 +51,9 @@ MonoBehaviour:
     _weight: 65
   - _item: {fileID: 11400000, guid: b1ce44a2142814e498f02af6bb446fe7, type: 2}
     _weight: 20
+  - _item: {fileID: 11400000, guid: 0125f40ce7d35c0408798c484ab8053e, type: 2}
+    _weight: 20
+  - _item: {fileID: 11400000, guid: 23b342c78354aa84ea022110737fb831, type: 2}
+    _weight: 10
+  - _item: {fileID: 11400000, guid: 7bf2d0bdd9e974d22a62234026d7c5cc, type: 2}
+    _weight: 10
