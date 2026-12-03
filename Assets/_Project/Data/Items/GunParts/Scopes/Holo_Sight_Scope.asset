@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0df14922fae22964280e047045b25cb9, type: 3}
   m_Name: Holo_Sight_Scope
   m_EditorClassIdentifier: Assembly-CSharp::GunScope
-  _partPrefab: {fileID: 1515666266508340, guid: ced53e6a5dc0abb468a743e06423d005, type: 3}
+  _partPrefab: {fileID: 8955075975297791689, guid: 85c2ef3909eda0445924ae3755fb10fe, type: 3}
   _partName: Holo Sight
   _description: "+10% damage, \u221230% spread."
   _icon: {fileID: 21300000, guid: ef4588351a22bc34685fea20b40a9024, type: 3}

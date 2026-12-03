@@ -12,20 +12,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0df14922fae22964280e047045b25cb9, type: 3}
   m_Name: Long_Lens
   m_EditorClassIdentifier: Assembly-CSharp::GunScope
-  _partPrefab: {fileID: 1607512650001360, guid: 9ec622eef3cec5242a6b4e8d7985fe11, type: 3}
+  _partPrefab: {fileID: 8369769352133786528, guid: 38700d96d97c90c43b4c45ff9bf194ea, type: 3}
   _partName: Long Lens
   _description: +50% range, +25% bullet speed.
   _icon: {fileID: 21300000, guid: 896af5a5c6928a54a94bb32e53ce53b6, type: 3}
-  rarity: 1
-  statModifiers:
-  - Stat: {fileID: 11400000, guid: 1273e247e399148f4b50c9746f98b743, type: 2}
-    Operation: 1
-    Value: 1.5
-    Duration: 0
-    Permanent: 1
-  - Stat: {fileID: 11400000, guid: 9a1aa751653564c1eb77b30e5ff5fed0, type: 2}
-    Operation: 1
-    Value: 1.25
-    Duration: 0
-    Permanent: 1
-  Zoom: 0
+  _rarity: 1
+  _modifiers:
+  - _stat: {fileID: 11400000, guid: 1273e247e399148f4b50c9746f98b743, type: 2}
+    _operation: 1
+    _value: 1.5
+    _duration: 0
+    _permanent: 1
+  - _stat: {fileID: 11400000, guid: 9a1aa751653564c1eb77b30e5ff5fed0, type: 2}
+    _operation: 1
+    _value: 1.25
+    _duration: 0
+    _permanent: 1
+  _abilityPrefab: {fileID: 0}
+  _zoom: 0

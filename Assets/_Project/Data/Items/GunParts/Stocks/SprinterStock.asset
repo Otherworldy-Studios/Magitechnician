@@ -12,19 +12,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 896fca3b80b3304468a5bcd896dd7a23, type: 3}
   m_Name: SprinterStock
   m_EditorClassIdentifier: Assembly-CSharp::GunStock
-  _partPrefab: {fileID: 1324227005787114, guid: 3e413793ddd9c414b9ad5b0a45d09850, type: 3}
+  _partPrefab: {fileID: 1825169953448836249, guid: 62425a3f71a287e4c8b283111cc380c5, type: 3}
   _partName: Sprinter Stock
   _description: +15% move speed, +15% spread.
   _icon: {fileID: 21300000, guid: 1838e2a7224da034aaafe856b2232099, type: 3}
-  rarity: 1
-  statModifiers:
-  - Stat: {fileID: 11400000, guid: f16290ba96ad143d0acc8b036247bf25, type: 2}
-    Operation: 1
-    Value: 1.15
-    Duration: 0
-    Permanent: 1
-  - Stat: {fileID: 11400000, guid: fba8ede919c57410e968a0ddbbc48867, type: 2}
-    Operation: 1
-    Value: 1.15
-    Duration: 0
-    Permanent: 1
+  _rarity: 1
+  _modifiers:
+  - _stat: {fileID: 11400000, guid: f16290ba96ad143d0acc8b036247bf25, type: 2}
+    _operation: 1
+    _value: 1.15
+    _duration: 0
+    _permanent: 1
+  - _stat: {fileID: 11400000, guid: fba8ede919c57410e968a0ddbbc48867, type: 2}
+    _operation: 1
+    _value: 1.15
+    _duration: 0
+    _permanent: 1
+  _abilityPrefab: {fileID: 0}
