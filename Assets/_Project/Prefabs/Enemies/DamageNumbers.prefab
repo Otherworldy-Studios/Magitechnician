@@ -204,6 +204,6 @@ MonoBehaviour:
   _bigHitThreshold: 30
   _bigHitSizeMultiplier: 1.4
   _bigHitColor: {r: 1, g: 0.6470588, b: 0, a: 1}
-  _massiveHitThreshold: 60
+  _massiveHitThreshold: 80
   _massiveHitSizeMultiplier: 1.8
   _massiveHitColor: {r: 1, g: 0, b: 0, a: 1}

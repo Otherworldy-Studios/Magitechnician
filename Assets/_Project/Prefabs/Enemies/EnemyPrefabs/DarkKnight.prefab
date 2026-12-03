@@ -793,6 +793,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bbc7d3c365d6d684fa3b78373ec5c18a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DamageNumberSpawner
+  _displayMode: 0
   _prefab: {fileID: 3054910434141925556, guid: c6dc48d750de83a4da521c5717539330, type: 3}
   _height: 2
   _mergeWindow: 0.2

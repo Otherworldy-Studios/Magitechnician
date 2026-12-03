@@ -115,9 +115,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bbc7d3c365d6d684fa3b78373ec5c18a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DamageNumberSpawner
+  _displayMode: 0
   _prefab: {fileID: 3054910434141925556, guid: c6dc48d750de83a4da521c5717539330, type: 3}
-  _height: 2
-  _mergeWindow: 0.2
+  _height: 0
+  _mergeWindow: 0.5
+  _impactOffset: 0.5
+  _horizontalVariance: 0.4
+  _verticalVariance: 0.5
 --- !u!1 &4288088230211981986
 GameObject:
   m_ObjectHideFlags: 0
@@ -637,6 +641,7 @@ MonoBehaviour:
   _firePoint: {fileID: 93556951616780810}
   _launchAngle: 55
   _projectileRange: 100
+  _speedMultiplier: 1
   _landingMarkerPrefab: {fileID: 1633645215554383631, guid: 1b83f4168631b9b4aab4073e83a7f479, type: 3}
   _healingPoolPrefab: {fileID: 0}
   _groundLayers:
