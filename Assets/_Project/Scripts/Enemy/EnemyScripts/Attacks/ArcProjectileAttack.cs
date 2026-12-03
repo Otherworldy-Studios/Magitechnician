@@ -14,6 +14,9 @@ public class ArcProjectileAttack : EnemyAttack
     [SerializeField, Range(10f, 85f)] private float _launchAngle = 55f;
     [Tooltip("Meters the cannonball travels before it's destroyed.")]
     [SerializeField] private float _projectileRange = 100f;
+    [Tooltip("How much faster the projectile flies. Gravity is raised to match, so it follows the same arc and lands " +
+             "in the same spot, in less time. 1 is the normal speed.")]
+    [SerializeField, Min(0.1f)] private float _speedMultiplier = 1f;
 
     [Header("Landing")]
     [Tooltip("Shown on the ground at the landing point while the cannonball is in the air. Optional.")]
@@ -38,6 +41,8 @@ public class ArcProjectileAttack : EnemyAttack
         if (velocity.sqrMagnitude < 0.001f)
             return;
 
+        velocity *= _speedMultiplier;
+
         Vector3 direction = velocity.normalized;
         float speed = velocity.magnitude;
 
@@ -51,7 +56,7 @@ public class ArcProjectileAttack : EnemyAttack
             DamageType = DamageType.Physical
         };
 
-        cannonball.Initialize(info, speed, _projectileRange, useGravity: true);
+        cannonball.Initialize(info, speed, _projectileRange, useGravity: true, gravityScale: _speedMultiplier * _speedMultiplier);
 
         GameObject marker = SpawnLandingMarker(targetPoint, velocity);
         HealingPool poolPrefab = _healingPoolPrefab;

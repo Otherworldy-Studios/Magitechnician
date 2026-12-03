@@ -10,7 +10,7 @@ using System.Collections.Generic;
 // GameManager.RegisterPlayer calls LoadInto on the next scene's player.
 public class PersistentProgress
 {
-    // Private setters, so only SaveFrom changes them.
+  
     public int Crystals { get; private set; }
     public List<Charm> OwnedCharms { get; private set; }
     public List<Charm> EquippedCharms { get; private set; }
@@ -34,7 +34,8 @@ public class PersistentProgress
 
     /// <summary>
     /// Puts the saved crystals and charms into an Inventory. Clears its charms first, which also removes their
-    /// modifiers, then adds each owned charm and equips each equipped one, which applies their modifiers again.
+    /// modifiers, then adds each owned charm without equipping it, and equips each saved equipped charm, which applies
+    /// their modifiers again.
     /// </summary>
     /// <param name="inventory">The Inventory of the player that just registered.</param>
     public void LoadInto(Inventory inventory)
@@ -43,7 +44,7 @@ public class PersistentProgress
         inventory.ClearCharms();
         foreach (Charm charm in OwnedCharms)
         {
-            inventory.TryAddItem(charm); // Refused past Inventory.CharmSlots, so a charm past the limit is dropped.
+            inventory.TryAddItem(charm, autoEquip: false); // Refused past Inventory.TotalCharms, so a charm past the limit is dropped.
         }
         foreach (Charm charm in EquippedCharms)
         {

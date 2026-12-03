@@ -20,7 +20,7 @@ MonoBehaviour:
   SequentialOrderHoldLast: 0
   SequentialOrderHoldCooldownDuration: 2
   RandomUnique: 1
-  MinVolume: 0.725
+  MinVolume: 0.8
   MaxVolume: 0.841
   MinPitch: 0.28
   MaxPitch: 1
@@ -106,7 +106,7 @@ MonoBehaviour:
   SoloAllTracks: 0
   AutoUnSoloOnEnd: 0
   PanStereo: 0
-  SpatialBlend: 0
+  SpatialBlend: 1
   AttachToTransform: {fileID: 0}
   BypassEffects: 0
   BypassListenerEffects: 0

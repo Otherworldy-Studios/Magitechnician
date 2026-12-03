@@ -15,10 +15,15 @@ MonoBehaviour:
   _partPrefab: {fileID: 1795125969224640, guid: 635d9aa5cfe9d2c42bba526fe8c6b821, type: 3}
   _partName: Spin Up Barrel
   _description: Auto-Fire, fire rate increases up to 2x based off how long the trigger
-    is held.
+    is held. Slower movement speed
   _icon: {fileID: 21300000, guid: ab2fb0dbb3dfefe4b967b7cb0291fa74, type: 3}
-  _rarity: 2
-  _modifiers: []
+  _rarity: 3
+  _modifiers:
+  - _stat: {fileID: 11400000, guid: f16290ba96ad143d0acc8b036247bf25, type: 2}
+    _operation: 1
+    _value: 0.75
+    _duration: 0
+    _permanent: 1
   _abilityPrefab: {fileID: 8665507336656608042, guid: f1d5d4883072a9a4f84c67952d6abe59, type: 3}
   _fireMode: 2
   _burstCount: 3

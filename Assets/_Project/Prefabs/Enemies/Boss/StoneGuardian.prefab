@@ -389,6 +389,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DamageReceiver
   _health: {fileID: 40525737687421724}
   _shield: {fileID: 0}
+  damageFeedback: {fileID: 0}
 --- !u!114 &7091093756900165589
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -626,7 +627,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ArcProjectileAttack
   _animationState: RockThrow
   _damageMultiplier: 1
-  _windUpMultiplier: 1
+  _windUpMultiplier: 0.6
   _cooldownMultiplier: 1
   _cooldownVariation: 0.2
   _recoveryTime: 0

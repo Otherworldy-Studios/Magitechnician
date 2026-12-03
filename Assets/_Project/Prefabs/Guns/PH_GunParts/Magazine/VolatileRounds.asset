@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: VolatileRounds
   m_EditorClassIdentifier: Assembly-CSharp::GunMagazine
   _partPrefab: {fileID: 1800333811460420, guid: 70209d5991e441344a2e75d3afff9e48, type: 3}
-  _partName: 
+  _partName: Volatile Rounds
   _description: Bullets that hit an enemy explode and damage every enemy within 2
     m.
-  _icon: {fileID: 0}
+  _icon: {fileID: 1963652864535943362, guid: 81e4191bebbffee49a87679d87cdc04e, type: 3}
   _rarity: 0
   _modifiers: []
   _abilityPrefab: {fileID: 1738977935102750422, guid: 82532435844ed4649a54efd00af9f0d3, type: 3}

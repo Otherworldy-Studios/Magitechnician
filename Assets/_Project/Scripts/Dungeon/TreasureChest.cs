@@ -39,6 +39,7 @@ public class TreasureChest : MonoBehaviour, IInteractable
     [SerializeField] private GameObject _closedVisual;
     [Tooltip("Turned on when opened, for example the open lid.")]
     [SerializeField] private GameObject _openVisual;
+    [SerializeField] private GameObject _parent;
 
     [Tooltip("For sounds and effects.")]
     [SerializeField] private UnityEvent _onOpened;
@@ -102,6 +103,7 @@ public class TreasureChest : MonoBehaviour, IInteractable
 
         if (UIManager.HasInstance)
             UIManager.Instance.ShowChestLoot(crystals, consumable, consumableAdded);
+        _parent.SetActive(false);
     }
 
     private Consumable RollConsumable()

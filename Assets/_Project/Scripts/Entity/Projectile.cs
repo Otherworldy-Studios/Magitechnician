@@ -25,7 +25,8 @@ public class Projectile : MonoBehaviour
     private DamageInfo _damageInfo;
     private float _speed;
     private float _range;
-    private bool _useGravity; // True for arcing projectiles, such as the Skeletal Orc's cannonball.
+    private bool _useGravity; // True for arcing projectiles, such as the Stone Guardian's boulder.
+    private float _gravityScale = 1f;
     private Action<GameObject, DamageInfo> _onHit;
     private bool _initialized;
 
@@ -38,13 +39,15 @@ public class Projectile : MonoBehaviour
 
     public event Action<Vector3, Vector3> OnImpact;
 
-    public void Initialize(DamageInfo damageInfo, float speed, float range, Action<GameObject, DamageInfo> onHit = null, bool useGravity = false)
+    public void Initialize(DamageInfo damageInfo, float speed, float range, Action<GameObject, DamageInfo> onHit = null,
+        bool useGravity = false, float gravityScale = 1f)
     {
         _damageInfo = damageInfo;
         _speed = speed;
         _range = range;
         _onHit = onHit;
         _useGravity = useGravity;
+        _gravityScale = gravityScale;
         _initialized = true;
     }
 
@@ -77,8 +80,9 @@ public class Projectile : MonoBehaviour
 
         if (_useGravity)
         {
-            displacement = _velocity * Time.deltaTime + 0.5f * Physics.gravity * Time.deltaTime * Time.deltaTime;
-            _velocity += Physics.gravity * Time.deltaTime;
+            Vector3 gravity = Physics.gravity * _gravityScale;
+            displacement = _velocity * Time.deltaTime + 0.5f * gravity * Time.deltaTime * Time.deltaTime;
+            _velocity += gravity * Time.deltaTime;
         }
         else
         {
