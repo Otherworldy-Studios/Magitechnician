@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cb738f89001c144429d2dfe120ee9b94, type: 3}
   m_Name: Auto_Barrel
   m_EditorClassIdentifier: Assembly-CSharp::GunBarrel
-  _partPrefab: {fileID: 1587890353692718, guid: 8ae350c4d0e488848aaba0a805c34f52, type: 3}
+  _partPrefab: {fileID: 4566637302226152317, guid: 7bb81a96f82c0a444982d838ee5106c6, type: 3}
   _partName: Auto Barrel
   _description: "Full-auto, \u221225% damage, +4 spread"
   _icon: {fileID: 21300000, guid: 77ed7096077f7f44c88a8c1e834056bf, type: 3}
