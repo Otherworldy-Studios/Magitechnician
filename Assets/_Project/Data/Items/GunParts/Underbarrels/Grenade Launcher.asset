@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c24dd7a15e9a8f47adaf5603a314531, type: 3}
   m_Name: Grenade Launcher
   m_EditorClassIdentifier: Assembly-CSharp::GunUnderbarrel
-  _partPrefab: {fileID: 1752579857866178, guid: 399283a9151679848935c9b8bc26375d, type: 3}
+  _partPrefab: {fileID: 4845246158817528750, guid: ea0ce0df2d4a4f84a901c99ae0bd16f9, type: 3}
   _partName: Grenade Launcher
   _description: 'Launches a grenade (cooldown: 15 sec)'
   _icon: {fileID: 21300000, guid: 544b1bfe1c1a14ab8a05fefff6c4c82f, type: 3}

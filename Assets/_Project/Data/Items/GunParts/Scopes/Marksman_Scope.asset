@@ -12,25 +12,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0df14922fae22964280e047045b25cb9, type: 3}
   m_Name: Marksman_Scope
   m_EditorClassIdentifier: Assembly-CSharp::GunScope
-  _partPrefab: {fileID: 1849258591584746, guid: 15cf2af5302f48249a71a58035b6fbfb, type: 3}
+  _partPrefab: {fileID: 2276530631884429178, guid: 259a3600b839eb34db98379ebd98ceaf, type: 3}
   _partName: Marksman
   _description: "+15% damage, +25% range, \u221210% fire rate."
   _icon: {fileID: 21300000, guid: 857fe018d4c9aac4790f480b984d3906, type: 3}
-  rarity: 1
-  statModifiers:
-  - Stat: {fileID: 11400000, guid: 081ad46992a80449e9d2f016fada2b40, type: 2}
-    Operation: 1
-    Value: 1.15
-    Duration: 0
-    Permanent: 1
-  - Stat: {fileID: 11400000, guid: 1273e247e399148f4b50c9746f98b743, type: 2}
-    Operation: 1
-    Value: 1.25
-    Duration: 0
-    Permanent: 1
-  - Stat: {fileID: 11400000, guid: 964752eef65874f81ac81c91bcd219d4, type: 2}
-    Operation: 1
-    Value: 0.9
-    Duration: 0
-    Permanent: 1
-  Zoom: 0
+  _rarity: 1
+  _modifiers:
+  - _stat: {fileID: 11400000, guid: 081ad46992a80449e9d2f016fada2b40, type: 2}
+    _operation: 1
+    _value: 1.15
+    _duration: 0
+    _permanent: 1
+  - _stat: {fileID: 11400000, guid: 1273e247e399148f4b50c9746f98b743, type: 2}
+    _operation: 1
+    _value: 1.25
+    _duration: 0
+    _permanent: 1
+  - _stat: {fileID: 11400000, guid: 964752eef65874f81ac81c91bcd219d4, type: 2}
+    _operation: 1
+    _value: 0.9
+    _duration: 0
+    _permanent: 1
+  _abilityPrefab: {fileID: 0}
+  _zoom: 0

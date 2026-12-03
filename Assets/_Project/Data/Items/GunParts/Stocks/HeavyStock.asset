@@ -12,19 +12,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 896fca3b80b3304468a5bcd896dd7a23, type: 3}
   m_Name: HeavyStock
   m_EditorClassIdentifier: Assembly-CSharp::GunStock
-  _partPrefab: {fileID: 1101563714805938, guid: 62619f39336931149acd96a9aff62ccb, type: 3}
+  _partPrefab: {fileID: 737750199655003640, guid: ed2d7ec170a8fb34f801e9dd909921cf, type: 3}
   _partName: Heavy Stock
   _description: "\u221240% spread, \u221210% move speed."
   _icon: {fileID: 21300000, guid: 2fd33e5013c24ea44b52bb55db8a4e9c, type: 3}
-  rarity: 0
-  statModifiers:
-  - Stat: {fileID: 11400000, guid: fba8ede919c57410e968a0ddbbc48867, type: 2}
-    Operation: 1
-    Value: 0.6
-    Duration: 0
-    Permanent: 1
-  - Stat: {fileID: 11400000, guid: f16290ba96ad143d0acc8b036247bf25, type: 2}
-    Operation: 1
-    Value: 0.9
-    Duration: 0
-    Permanent: 1
+  _rarity: 0
+  _modifiers:
+  - _stat: {fileID: 11400000, guid: fba8ede919c57410e968a0ddbbc48867, type: 2}
+    _operation: 1
+    _value: 0.6
+    _duration: 0
+    _permanent: 1
+  - _stat: {fileID: 11400000, guid: f16290ba96ad143d0acc8b036247bf25, type: 2}
+    _operation: 1
+    _value: 0.9
+    _duration: 0
+    _permanent: 1
+  _abilityPrefab: {fileID: 0}
