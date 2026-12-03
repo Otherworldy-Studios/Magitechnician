@@ -32,7 +32,7 @@ public class CharmScreen : UIScreen
     [SerializeField] private TMP_Text _collectedText;
     [Tooltip("Why the last equip didn't work.")]
     [SerializeField] private TMP_Text _messageText;
-    
+
     [SerializeField] private MMF_Player _errorFeedback;
 
     // Created as needed and reused for each grid. Extra slots are turned off.
@@ -73,9 +73,8 @@ public class CharmScreen : UIScreen
         else
         {
             _inventory.OnInventoryChanged += Refresh;
-            _collectedText.text = (_inventory.OwnedCharms.Count + _inventory.EquippedCharms.Count).ToString() + " Collected";
         }
-       
+
         SetMessage("");
         Refresh();
     }
@@ -108,12 +107,17 @@ public class CharmScreen : UIScreen
                 }
             }
         }
-        _collectedText.text = (owned.Count + equipped.Count).ToString() + " Collected";
+
+        if (_collectedText != null)
+        {
+            _collectedText.text = $"{owned.Count + equipped.Count} Collected";
+        }
+
         FillGrid(_ownedGrid, _ownedSlots, owned);
         FillGrid(_equippedGrid, _equippedSlots, equipped);
 
         ClearSelection();
-        //UpdateSlotsText();
+        UpdateSlotsText();
     }
 
     /// <summary>Puts one charm in each slot, creating slots under the grid as needed, and turns off the rest.</summary>
@@ -187,12 +191,12 @@ public class CharmScreen : UIScreen
         if (_inventory.EquippedCharms.Contains(charm))
         {
             _inventory.UnequipCharm(charm);
-            SoundController.Instance.PlayUI("UI Confirm");
+            PlayUISound("UI Confirm");
             SetMessage("");
         }
         else if (_inventory.EquipCharm(charm))
         {
-            SoundController.Instance.PlayUI("UI Confirm");
+            PlayUISound("UI Confirm");
             SetMessage("");
         }
         else
@@ -226,9 +230,11 @@ public class CharmScreen : UIScreen
 
     private void UpdateSlotsText()
     {
+        if (_slotsText == null) return;
+
         int used = _inventory != null ? _inventory.EquippedCharms.Count : 0;
         int total = _inventory != null ? _inventory.EquippedCharmSlots : 0;
-       // _slotsText.text = $"Slots: {used}/{total}";
+        _slotsText.text = $"Slots: {used}/{total}";
     }
 
     private void SetMessage(string message)
@@ -256,17 +262,21 @@ public class CharmScreen : UIScreen
         PlayerRoot root = GameManager.Instance.Player.GetComponent<PlayerRoot>();
         return root != null ? root.Inventory : null;
     }
-    
-    //Replaces direct editing of the error text with giving the given text in string and handling sound
+
     private void ShowError(string message)
     {
         SetMessage(message);
-
-        SoundController.Instance.PlayUI("UI Error");
+        PlayUISound("UI Error");
 
         if (_errorFeedback != null)
         {
-            _errorFeedback?.PlayFeedbacks();
+            _errorFeedback.PlayFeedbacks();
         }
+    }
+
+    private static void PlayUISound(string soundName)
+    {
+        if (SoundController.HasInstance)
+            SoundController.Instance.PlayUI(soundName);
     }
 }

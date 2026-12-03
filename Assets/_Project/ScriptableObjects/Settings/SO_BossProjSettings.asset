@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6283dda95b5ef9744b2e73447cf352e6, type: 3}
   m_Name: SO_BossProjSettings
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileSettings
-  <Radius>k__BackingField: 1
+  <Radius>k__BackingField: 4
   <BulletCollisionLayer>k__BackingField:
     serializedVersion: 2
     m_Bits: 641

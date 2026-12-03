@@ -1,5 +1,6 @@
 using Sirenix.OdinInspector;
 using UnityEngine;
+using MoreMountains.Feedbacks;
 
 /// <summary>
 /// The IDamageable on a character. Sends each hit to the shield first, and only the leftover reaches health.
@@ -12,12 +13,14 @@ public class DamageReceiver : MonoBehaviour, IDamageable
     [SerializeField] private Health _health;
     [Tooltip("Optional. Found on this object if empty.")]
     [SerializeField] private ShieldSystem _shield;
+    [SerializeField] private MMF_Player damageFeedback;
 
     // Damage over time. TakeDamageOverTime sets these, and Update spreads the total across the duration.
     private DamageInfo _currentDamageOverTime; // The original hit, so each tick keeps its source and type.
     private float _damageTimer;                // Seconds left.
     private float _damageDuration;             // Total seconds.
     private float _damageAccumulator;          // Fractional damage not applied yet, because damage is whole numbers.
+    
 
     /// <summary>Finds Health and ShieldSystem on this object if they aren't assigned.</summary>
     private void Awake()
@@ -62,7 +65,7 @@ public class DamageReceiver : MonoBehaviour, IDamageable
     {
         if (damageInfo.DamageAmount > 0)
             HandleDamage(damageInfo);
-
+        damageFeedback?.PlayFeedbacks();
         switch (damageInfo.DamageType)
         {
             case DamageType.Electric:

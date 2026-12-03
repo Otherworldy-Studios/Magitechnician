@@ -192,6 +192,7 @@ GameObject:
   - component: {fileID: 7091093756900165589}
   - component: {fileID: 359884755532899021}
   - component: {fileID: 8906314310959496525}
+  - component: {fileID: 8873448521181529657}
   m_Layer: 8
   m_Name: StoneGuardian
   m_TagString: Untagged
@@ -388,6 +389,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DamageReceiver
   _health: {fileID: 40525737687421724}
   _shield: {fileID: 0}
+  damageFeedback: {fileID: 0}
 --- !u!114 &7091093756900165589
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -486,6 +488,28 @@ MonoBehaviour:
   _resistancePerPush: 0.3
   _resistanceRecoveryTime: 1.5
   _ignoreWhileAttacking: 1
+  _staggerThreshold: 0
+  _staggerDrainTime: 1.5
+  _staggerDuration: 0.4
+  _staggerCooldown: 3
+--- !u!114 &8873448521181529657
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4654942853611733274}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a76f749500b96247ba60f2e3fef7a34, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyStrafe
+  _strafeAngle: {x: 30, y: 70}
+  _switchDirectionChance: 0.35
+  _pauseBetweenMoves: {x: 0.3, y: 0.8}
+  _strafeSpeedMultiplier: 0.5
+  _rangePadding: 1
+  _maxMoveTime: 2.5
 --- !u!1 &6017891981300505324
 GameObject:
   m_ObjectHideFlags: 0
@@ -603,7 +627,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ArcProjectileAttack
   _animationState: RockThrow
   _damageMultiplier: 1
-  _windUpMultiplier: 1
+  _windUpMultiplier: 0.6
   _cooldownMultiplier: 1
   _cooldownVariation: 0.2
   _recoveryTime: 0

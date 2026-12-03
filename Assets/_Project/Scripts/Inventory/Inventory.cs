@@ -135,12 +135,12 @@ public class Inventory : SerializedMonoBehaviour
     }
 
     /// <summary>
-    /// Adds a charm or consumable. A new charm is equipped automatically if a charm slot is free.
+    /// Adds a charm or consumable. With autoEquip on, a new charm is equipped automatically if a charm slot is free.
     /// Returns false if the item is null or not a charm or consumable, if the charm is already owned or every charm
     /// is owned, or if the consumables are at MaxConsumables. Treasure chests and the shop call this.
     /// </summary>
     /// <param name="item">The item to add.</param>
-    public bool TryAddItem(IInventoryItem item)
+    public bool TryAddItem(IInventoryItem item, bool autoEquip = true)
     {
         switch (item)
         {
@@ -149,7 +149,10 @@ public class Inventory : SerializedMonoBehaviour
                     return false;
 
                 _ownedCharms.Add(charm);
-                EquipCharm(charm);
+
+                if (autoEquip)
+                    EquipCharm(charm);
+
                 break;
 
             case Consumable consumable:
@@ -311,13 +314,12 @@ public class Inventory : SerializedMonoBehaviour
         if (consumable.Duration > 0f && consumable.Modifiers.Count > 0)
             StartCoroutine(RemoveAfter(source, consumable.Duration, consumable));
 
-        if(_consumableUseParticles != null)
+        if (_consumableUseParticles != null)
         {
             ParticleSystem particles = Instantiate(_consumableUseParticles, transform.position, Quaternion.identity);
-            Destroy(particles,0.09f);
+            Destroy(particles.gameObject, 0.09f);
         }
-         
-        
+
         _consumables.RemoveAt(index);
         OnInventoryChanged?.Invoke();
         OnConsumableUsed?.Invoke(consumable);
