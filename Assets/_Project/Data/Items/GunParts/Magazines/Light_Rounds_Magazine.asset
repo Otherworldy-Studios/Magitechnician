@@ -12,25 +12,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef9b75cbeea7e2a4da578a5dc0481fbb, type: 3}
   m_Name: Light_Rounds_Magazine
   m_EditorClassIdentifier: Assembly-CSharp::GunMagazine
-  _partPrefab: {fileID: 1423658251559156, guid: 9bcd9a76fc49e204d8330f55d34414b1, type: 3}
+  _partPrefab: {fileID: 7325502190448475820, guid: cb60ceeb41f5ea146b7f4c122e7cef2d, type: 3}
   _partName: Light Rounds
   _description: "+40% bullet speed, +10% fire rate, \u221210% damage."
   _icon: {fileID: 21300000, guid: 49d905d0dcf7d16428b4c6d944e05792, type: 3}
-  rarity: 0
-  statModifiers:
-  - Stat: {fileID: 11400000, guid: 964752eef65874f81ac81c91bcd219d4, type: 2}
-    Operation: 1
-    Value: 1.1
-    Duration: 0
-    Permanent: 1
-  - Stat: {fileID: 11400000, guid: 081ad46992a80449e9d2f016fada2b40, type: 2}
-    Operation: 1
-    Value: 0.9
-    Duration: 0
-    Permanent: 1
-  - Stat: {fileID: 11400000, guid: 9a1aa751653564c1eb77b30e5ff5fed0, type: 2}
-    Operation: 1
-    Value: 1.4
-    Duration: 0
-    Permanent: 1
-  DamageType: 0
+  _rarity: 0
+  _modifiers:
+  - _stat: {fileID: 11400000, guid: 964752eef65874f81ac81c91bcd219d4, type: 2}
+    _operation: 1
+    _value: 1.1
+    _duration: 0
+    _permanent: 1
+  - _stat: {fileID: 11400000, guid: 081ad46992a80449e9d2f016fada2b40, type: 2}
+    _operation: 1
+    _value: 0.9
+    _duration: 0
+    _permanent: 1
+  - _stat: {fileID: 11400000, guid: 9a1aa751653564c1eb77b30e5ff5fed0, type: 2}
+    _operation: 1
+    _value: 1.4
+    _duration: 0
+    _permanent: 1
+  _abilityPrefab: {fileID: 0}
+  _damageType: 0
