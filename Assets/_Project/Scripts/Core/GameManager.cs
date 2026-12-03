@@ -591,20 +591,19 @@ public class GameManager : MGR<GameManager>
                 EnterHub();
                 if (!returningFromStore)
                 {
-                    SoundController.Instance.PlayMusic(UnityEngine.Random.value < 0.5f ? "Hub1" : "Hub2");
+                    PlayMusic(UnityEngine.Random.value < 0.5f ? "Hub1" : "Hub2");
                 }
                 break;
             case GameState.Playing:
                 EnterPlaying();
-                SoundController.Instance.PlayMusic("FightTheme");
+                PlayMusic(UnityEngine.Random.value < 0.5f ? "FightTheme" : "FightTheme2");
                 break;
             case GameState.Dead:
                 EnterDead();
-                SoundController.Instance.PlayMusic("FightTheme");
+                PlayMusic("FightTheme");
                 break;
             case GameState.Win:
                 EnterWin();
-                SoundController.Instance.PlayMusic("FightTheme");
                 break;
             case GameState.Store:
                 EnterStore();
@@ -614,6 +613,11 @@ public class GameManager : MGR<GameManager>
         OnGameStateChanged?.Invoke(_currentState);
     }
 
+    private static void PlayMusic(string soundName)
+    {
+        if (SoundController.HasInstance)
+            SoundController.Instance.PlayMusic(soundName);
+    }
     // Each Enter method sets the input mode. Gameplay mode turns the Player action map on, and UI mode turns the UI map on.
 
     private void EnterPlaying()

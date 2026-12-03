@@ -93,6 +93,7 @@ MonoBehaviour:
   _openTrigger: Open
   _closedVisual: {fileID: 0}
   _openVisual: {fileID: 0}
+  _parent: {fileID: 7952847965316827973}
   _onOpened:
     m_PersistentCalls:
       m_Calls: []

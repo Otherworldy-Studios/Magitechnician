@@ -125,6 +125,10 @@ MonoBehaviour:
     _soundData: {fileID: 11400000, guid: 715d602d5fbf2f8488f6ccd08a3a3e2f, type: 2}
   - _name: MenuMusic
     _soundData: {fileID: 11400000, guid: 3748c055d9f6d6e4cb77c623d36a61ca, type: 2}
+  - _name: FightTheme2
+    _soundData: {fileID: 11400000, guid: 150ff787710067a4b87a7e7c1f60ec26, type: 2}
+  - _name: BossTheme
+    _soundData: {fileID: 11400000, guid: a1901487cf96a2f4b99c3888882fb9b2, type: 2}
   _uiSounds:
   - _name: UI Click
     _soundData: {fileID: 11400000, guid: befc4c35c172f2249b71636696125fa7, type: 2}
