@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7452016968255605332}
   m_Layer: 0
-  m_Name: RedDot
+  m_Name: RedDotScope
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

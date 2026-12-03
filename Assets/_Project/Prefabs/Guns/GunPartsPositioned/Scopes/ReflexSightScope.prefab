@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5333683655683928579}
   m_Layer: 0
-  m_Name: ReflexSight
+  m_Name: ReflexSightScope
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

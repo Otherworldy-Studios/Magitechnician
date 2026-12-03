@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4102385036587940869}
   m_Layer: 0
-  m_Name: LongLens
+  m_Name: LongLensScope
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

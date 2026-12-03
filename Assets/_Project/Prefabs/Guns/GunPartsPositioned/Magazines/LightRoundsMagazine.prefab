@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4656128638432068700}
   m_Layer: 0
-  m_Name: LightRounds
+  m_Name: LightRoundsMagazine
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
