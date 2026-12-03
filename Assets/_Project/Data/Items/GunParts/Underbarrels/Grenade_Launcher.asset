@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6c24dd7a15e9a8f47adaf5603a314531, type: 3}
-  m_Name: Grenade Launcher
+  m_Name: Grenade_Launcher
   m_EditorClassIdentifier: Assembly-CSharp::GunUnderbarrel
   _partPrefab: {fileID: 4845246158817528750, guid: ea0ce0df2d4a4f84a901c99ae0bd16f9, type: 3}
   _partName: Grenade Launcher

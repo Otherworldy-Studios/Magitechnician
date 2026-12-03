@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: cb738f89001c144429d2dfe120ee9b94, type: 3}
-  m_Name: Spin Up Barrel
+  m_Name: Spin_Up_Barrel
   m_EditorClassIdentifier: Assembly-CSharp::GunBarrel
-  _partPrefab: {fileID: 1795125969224640, guid: 635d9aa5cfe9d2c42bba526fe8c6b821, type: 3}
+  _partPrefab: {fileID: 8926325387898034687, guid: fc52fb6f704dcd44a9bf325f7af3a56d, type: 3}
   _partName: Spin Up Barrel
   _description: Auto-Fire, fire rate increases up to 2x based off how long the trigger
     is held. Slower movement speed
