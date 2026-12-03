@@ -43,7 +43,7 @@ GameObject:
   - component: {fileID: 1877437569982527209}
   - component: {fileID: 4748664178819200246}
   m_Layer: 0
-  m_Name: GunPartPossitioning
+  m_Name: GunPartPositioning
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
