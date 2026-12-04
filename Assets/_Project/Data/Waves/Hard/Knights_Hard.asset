@@ -28,7 +28,7 @@ MonoBehaviour:
   m_Name: Knights_Hard_Wave2_DarkKnight
   m_EditorClassIdentifier: Assembly-CSharp::WaveEntry
   _enemy: {fileID: 6587833776491720439, guid: 61bc41f7cc9fac948b46899c9ecc8a0e, type: 3}
-  count: 4
+  count: 3
 --- !u!114 &-3536238779267534202
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -98,7 +98,7 @@ MonoBehaviour:
   m_Name: Knights_Hard_Wave3_DarkKnight
   m_EditorClassIdentifier: Assembly-CSharp::WaveEntry
   _enemy: {fileID: 6587833776491720439, guid: 61bc41f7cc9fac948b46899c9ecc8a0e, type: 3}
-  count: 5
+  count: 4
 --- !u!114 &5993086509807059436
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -127,4 +127,4 @@ MonoBehaviour:
   m_Name: Knights_Hard_Wave1_DarkKnight
   m_EditorClassIdentifier: Assembly-CSharp::WaveEntry
   _enemy: {fileID: 6587833776491720439, guid: 61bc41f7cc9fac948b46899c9ecc8a0e, type: 3}
-  count: 4
+  count: 2
