@@ -46,5 +46,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DamageNumberSpawner
   _displayMode: 0
   _prefab: {fileID: 3054910434141925556, guid: c6dc48d750de83a4da521c5717539330, type: 3}
-  _height: 2
-  _mergeWindow: 0.5
+  _height: 0
+  _mergeWindow: 4
+  _impactOffset: 0.5
+  _horizontalVariance: 0.8
+  _verticalVariance: 0.5
