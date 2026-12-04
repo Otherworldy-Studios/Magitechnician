@@ -24,7 +24,7 @@ MonoBehaviour:
   MaxPitch: 1
   PlaybackTime: {x: 0, y: 0}
   PlaybackDuration: {x: 0, y: 0}
-  MmSoundManagerTrack: 0
+  MmSoundManagerTrack: 1
   ID: 0
   AudioGroup: {fileID: 0}
   RecycleAudioSource: {fileID: 0}
