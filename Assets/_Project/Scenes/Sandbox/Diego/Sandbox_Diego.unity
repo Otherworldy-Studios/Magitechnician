@@ -53311,7 +53311,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1708253274
 RectTransform:
   m_ObjectHideFlags: 0
@@ -56870,7 +56870,7 @@ MonoBehaviour:
   _settingsButton: {fileID: 1946262171}
   _hubButton: {fileID: 1233343112}
   _pauseImage: {fileID: 0}
-  _pauseText: {fileID: 0}
+  _runTimeText: {fileID: 0}
 --- !u!1 &1828966377
 GameObject:
   m_ObjectHideFlags: 0
@@ -60838,10 +60838,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a4c2bf5405945104db405758151ac725, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CrosshairDot
-  _shoot: {fileID: 0}
-  _camera: {fileID: 1049360924}
-  _dot: {fileID: 1934198448}
-  _combatState: {fileID: 0}
 --- !u!114 &1934198450
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -63506,7 +63502,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &2001066894
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -63540,6 +63536,7 @@ MonoBehaviour:
   _charmScreen: {fileID: 0}
   _chestLootScreen: {fileID: 0}
   _hudScreen: {fileID: 0}
+  _loadingScreen: {fileID: 0}
   _currentState: 0
 --- !u!114 &2001066895
 MonoBehaviour:
@@ -68971,10 +68968,6 @@ PrefabInstance:
     - target: {fileID: 4361185353812026739, guid: afe123071108c9642a5f66b8003c8df0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4902815123796245212, guid: afe123071108c9642a5f66b8003c8df0, type: 3}
-      propertyPath: _pauseText
-      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 4935725704700768541, guid: afe123071108c9642a5f66b8003c8df0, type: 3}
       propertyPath: m_Name
