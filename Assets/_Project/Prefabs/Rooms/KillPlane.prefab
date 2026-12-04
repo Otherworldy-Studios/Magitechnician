@@ -126,3 +126,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 999d8a01d75d8db4fa032708d12779a5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlane
+  _fallDamage: 50
