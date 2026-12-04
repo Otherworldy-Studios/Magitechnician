@@ -48,10 +48,10 @@ MonoBehaviour:
   _offset: {x: 0, y: 0, z: 0}
   _mouseSensitivity: 0.1
   _gamepadSensitivity: 180
-  _minPitch: -60
-  _maxPitch: 70
-  _maxAimPitch: 0.65
-  _minAimPitch: 0.9
+  _minPitch: -75
+  _maxPitch: 75
+  _maxAimPitch: 0.8
+  _minAimPitch: 0.8
 --- !u!1 &440901362479154576
 GameObject:
   m_ObjectHideFlags: 0
@@ -1663,8 +1663,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6520596184316209257}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.633, y: 0.6259999, z: -0.738}
+  m_LocalRotation: {x: 0, y: 0.9868548, z: 0, w: 0.16160944}
+  m_LocalPosition: {x: -0.54280436, y: -13.80828, z: -11.505087}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
