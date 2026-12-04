@@ -893,8 +893,6 @@ MonoBehaviour:
     _weight: 1
   - _room: {fileID: 3871673513574080227, guid: b741838f95d8e844baab716d3a6658c4, type: 3}
     _weight: 1
-  - _room: {fileID: 2316739527869294650, guid: 6bac02d770d7c754a84ce33a972ebb68, type: 3}
-    _weight: 1
   - _room: {fileID: 2617868777696671416, guid: 8f7306ed54d7e56409958c9dc1f5653c, type: 3}
     _weight: 1
   _endRooms:
