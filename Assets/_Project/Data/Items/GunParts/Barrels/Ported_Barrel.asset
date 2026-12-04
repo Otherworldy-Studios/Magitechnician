@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cb738f89001c144429d2dfe120ee9b94, type: 3}
   m_Name: Ported_Barrel
   m_EditorClassIdentifier: Assembly-CSharp::GunBarrel
-  _partPrefab: {fileID: 1596290574103568, guid: 05955e5240287f446805f12a90e1a6ef, type: 3}
+  _partPrefab: {fileID: 8725859876751423268, guid: f60569790404acf44b3464160e5cdfb9, type: 3}
   _partName: Ported Barrel
   _description: "\u221230% spread, +10% fire rate, \u221210% damage."
   _icon: {fileID: 21300000, guid: 7db4771156029cf4b89ceea69016f586, type: 3}
