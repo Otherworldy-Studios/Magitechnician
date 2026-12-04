@@ -6,6 +6,16 @@ using UnityEngine;
 /// </summary>
 public class DamageNumberSpawner : MonoBehaviour
 {
+    public enum DisplayMode
+    {
+        Individual,
+        Accumulated
+    }
+
+    [SerializeField] private DisplayMode _displayMode = DisplayMode.Accumulated;
+
+    private int _accumulatedDamage;
+    
     [SerializeField] private DamageNumbers _prefab;
 
     [Tooltip("Height above the enemy's pivot where numbers appear, in world units.")]
@@ -15,6 +25,11 @@ public class DamageNumberSpawner : MonoBehaviour
              "This keeps damage over time, which ticks every frame, readable.")]
     [SerializeField] private float _mergeWindow = 0.2f;
 
+    [Header("Individual Hit Variation")]
+    [SerializeField] private float _impactOffset = 0.5f;
+    [SerializeField] private float _horizontalVariance = 0.4f;
+    [SerializeField] private float _verticalVariance = 0.5f;
+    
     private Health _health;
     private DamageNumbers _current; // The number the latest hit went into, so quick hits can merge into it.
     private int _currentSerial;     // _current's Serial when it was spawned. A different Serial means it was reused.
@@ -53,18 +68,38 @@ public class DamageNumberSpawner : MonoBehaviour
         int damage = info.DamageAmount;
         if (damage <= 0) return;
 
-        bool canMerge = _current != null
+        bool canMerge = _displayMode == DisplayMode.Accumulated
+                        && _current != null
                         && _current.isActiveAndEnabled
                         && _current.Serial == _currentSerial
                         && _current.Age < _mergeWindow;
 
         if (canMerge)
         {
-            _current.Add(damage);
-            return;
+            _accumulatedDamage += damage;
+            _current.Release();
+        }
+        else
+        {
+            _accumulatedDamage = damage;
         }
 
-        _current = DamageNumbers.Spawn(_prefab, _health.transform.position + Vector3.up * _height, damage);
+        Vector3 position = _health.transform.position + Vector3.up * _height;
+
+        if (_displayMode == DisplayMode.Individual)
+        {
+            position -= info.DamageDirection.normalized * _impactOffset;
+
+            Camera cam = Camera.main;
+
+            if (cam != null)
+            {
+                position += cam.transform.right * Random.Range(-_horizontalVariance, _horizontalVariance);
+                position += cam.transform.up * Random.Range(-_verticalVariance, _verticalVariance);
+            }
+        }
+
+        _current = DamageNumbers.Spawn(_prefab, position, _accumulatedDamage);
         _currentSerial = _current.Serial;
     }
 

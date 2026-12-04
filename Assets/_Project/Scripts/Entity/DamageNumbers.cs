@@ -275,7 +275,7 @@ public class DamageNumbers : MonoBehaviour
         return created;
     }
 
-    private void Release()
+    public void Release()
     {
         gameObject.SetActive(false); // OnDisable takes it out of Active.
 
