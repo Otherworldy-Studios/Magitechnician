@@ -1529,10 +1529,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2370056301021378586, guid: 47628afa3c29cbd41b5bff481482ca25, type: 3}
-      propertyPath: _height
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 3851097459452310459, guid: 47628afa3c29cbd41b5bff481482ca25, type: 3}
       propertyPath: m_Name
       value: DamageNumberSpawner
