@@ -914,7 +914,7 @@ GameObject:
   - component: {fileID: 2222373532046679447}
   - component: {fileID: 8279849883157623458}
   m_Layer: 0
-  m_Name: Cylinder
+  m_Name: FogWall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -930,8 +930,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -24.9, y: 11.37815, z: 15.9}
-  m_LocalScale: {x: 100.8, y: 100.8, z: 100.8}
-  m_ConstrainProportionsScale: 1
+  m_LocalScale: {x: 100.8, y: 15.2, z: 100.8}
+  m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2991485627165750530}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

@@ -449,15 +449,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.4829987
+      value: 1.4829993
       objectReference: {fileID: 0}
     - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.56260383
+      value: 0.56260264
       objectReference: {fileID: 0}
     - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.4879975
+      value: -1.4879992
       objectReference: {fileID: 0}
     - target: {fileID: 5732992565851014402, guid: f7529fa31f785364580e94043da7fd01, type: 3}
       propertyPath: m_LocalRotation.w
@@ -878,7 +878,7 @@ MonoBehaviour:
   _generateSeed: 1
   _baseGenerationChance: 100
   _generationChanceDelta: -10
-  _roomGap: 700
+  _roomGap: 400
   _startRooms:
   - _room: {fileID: 795959530512202279, guid: 182efb794996256469ec8c5f1fe0a8a0, type: 3}
     _weight: 1
