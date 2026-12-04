@@ -10,6 +10,7 @@ public class FollowCameraRotation : MonoBehaviour
     [SerializeField] private float _baseRotationSpeed = 15f;
     [SerializeField] private float _aimingRotationSpeed = 50f;
     [SerializeField] private float _rollingRotationSpeed = 10000f;
+    [SerializeField] private float _combatRotationOffset = 10f;
 
     // INTEGRATION: was a serialized PlayerInput reference. Now InputManager.Instance, set in Awake.
     private InputManager _input;
@@ -38,14 +39,16 @@ public class FollowCameraRotation : MonoBehaviour
     /// </summary>
     private void LateUpdate()
     {
+        PlayerCombatStates state = _combatState.CurrentCombatState;
+
         if (_dash.IsDashing)
         {
             FollowRotation(_rollingRotationSpeed);
         }
-        else if (_cameraController.IsAiming ||
-                 _combatState.CurrentCombatState == PlayerCombatStates.HipFire)
+        else if (state == PlayerCombatStates.Aiming ||
+                 state == PlayerCombatStates.HipFire)
         {
-            FollowRotation(_aimingRotationSpeed);
+            FollowRotation(_aimingRotationSpeed, _combatRotationOffset);
         }
         else if (_input.Move.sqrMagnitude > 0.01f)
         {
@@ -56,12 +59,16 @@ public class FollowCameraRotation : MonoBehaviour
     /// <summary>
     /// Smoothly rotates the player toward the target's horizontal facing direction.
     /// </summary>
-    private void FollowRotation(float rotationSpeed)
+    private void FollowRotation(float rotationSpeed, float offset = 0f)
     {
-        float targetY = _target.eulerAngles.y;
+        float targetY = _target.eulerAngles.y + offset;
 
         Quaternion targetRotation = Quaternion.Euler(0, targetY, 0);
 
-        transform.rotation = Quaternion.Slerp(transform.rotation, targetRotation, rotationSpeed * Time.deltaTime);
+        transform.rotation = Quaternion.Slerp(
+            transform.rotation,
+            targetRotation,
+            rotationSpeed * Time.deltaTime
+        );
     }
 }
