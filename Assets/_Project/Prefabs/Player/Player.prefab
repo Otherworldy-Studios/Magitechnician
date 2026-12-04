@@ -126,6 +126,7 @@ MonoBehaviour:
   _baseRotationSpeed: 15
   _aimingRotationSpeed: 100
   _rollingRotationSpeed: 10000
+  _combatRotationOffset: 23
   _cameraController: {fileID: 8946386472445388545}
   _dash: {fileID: 3441230321980424680}
   _combatState: {fileID: 8879478622747076826}
@@ -2788,15 +2789,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 374356319532637740, guid: b47a7a594e7a2c54eb34b7040de0bcd7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.0001
+      value: -0.000281
       objectReference: {fileID: 0}
     - target: {fileID: 374356319532637740, guid: b47a7a594e7a2c54eb34b7040de0bcd7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.00177
+      value: 0.001199
       objectReference: {fileID: 0}
     - target: {fileID: 374356319532637740, guid: b47a7a594e7a2c54eb34b7040de0bcd7, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.00188
+      value: 0.001781
       objectReference: {fileID: 0}
     - target: {fileID: 374356319532637740, guid: b47a7a594e7a2c54eb34b7040de0bcd7, type: 3}
       propertyPath: m_LocalRotation.w

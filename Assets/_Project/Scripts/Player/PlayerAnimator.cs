@@ -106,7 +106,7 @@ public class PlayerAnimator : MonoBehaviour
         _animator.SetInteger(CombatState, (int)_combatState.CurrentCombatState);
         
         UpdateLayerWeight();
-        HandleIK();
+        HandleIK(moveInput);
     }
     
     /// <summary>Smoothly adjusts the animation layer weight based on combat state.</summary>
@@ -141,13 +141,11 @@ public class PlayerAnimator : MonoBehaviour
         _animator.SetTrigger(DashTrigger);
     }
     
-    private void HandleIK()
+    private void HandleIK(Vector2 move)
     {
-        bool isInCombat =
-            _combatState.CurrentCombatState == PlayerCombatStates.Aiming ||
-            _combatState.CurrentCombatState == PlayerCombatStates.HipFire;
-
-        bool useIK = _playerMovement.IsGrounded && isInCombat;
+        bool combatState = _combatState.CurrentCombatState == PlayerCombatStates.Aiming ||
+                           _combatState.CurrentCombatState == PlayerCombatStates.HipFire;
+        bool useIK = _playerMovement.IsGrounded && move.sqrMagnitude > 0.1f || combatState;
 
         _leftHandIK.SetWeight(useIK ? 1f : 0f);
     }

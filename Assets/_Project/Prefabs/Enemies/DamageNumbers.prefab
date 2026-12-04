@@ -109,7 +109,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 3
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 3cd57b48cb32aa2408ee0460d689be68, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -134,8 +134,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 7.5
-  m_fontSizeBase: 7.5
+  m_fontSize: 10
+  m_fontSizeBase: 10
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -179,7 +179,7 @@ MonoBehaviour:
   _SortingLayer: 0
   _SortingLayerID: 0
   _SortingOrder: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_renderer: {fileID: 5777542937511244966}
   m_maskType: 0
 --- !u!114 &3054910434141925556
@@ -204,6 +204,6 @@ MonoBehaviour:
   _bigHitThreshold: 30
   _bigHitSizeMultiplier: 1.4
   _bigHitColor: {r: 1, g: 0.6470588, b: 0, a: 1}
-  _massiveHitThreshold: 60
+  _massiveHitThreshold: 80
   _massiveHitSizeMultiplier: 1.8
   _massiveHitColor: {r: 1, g: 0, b: 0, a: 1}
