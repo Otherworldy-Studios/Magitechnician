@@ -794,8 +794,6 @@ MonoBehaviour:
   _difficultyScaling: {fileID: 11400000, guid: 5aa6f309598ec464caa3bd5326d39f48, type: 2}
   _wavePool:
   - {fileID: 11400000, guid: ab4aa2454189b22409e3af47c1398b71, type: 2}
-  - {fileID: 11400000, guid: 256601cedf6581545b562bad274b9d74, type: 2}
-  - {fileID: 11400000, guid: 2ad79752d846f2e4d9bbd3301bdf2a2d, type: 2}
   - {fileID: 11400000, guid: c21bbad8c64baec4684301fc301ae0ee, type: 2}
   - {fileID: 11400000, guid: dd8a9ad8e6108fa4f9733875ad97c5c8, type: 2}
   - {fileID: 11400000, guid: dafe5caaca38c62459659725a2e2d0d9, type: 2}
@@ -880,9 +878,9 @@ MonoBehaviour:
   _generationChanceDelta: -10
   _roomGap: 400
   _startRooms:
-  - _room: {fileID: 795959530512202279, guid: 182efb794996256469ec8c5f1fe0a8a0, type: 3}
-    _weight: 1
   - _room: {fileID: 3887432100007733837, guid: 029a591e1b745194392dcd4c774cfee7, type: 3}
+    _weight: 1
+  - _room: {fileID: 795959530512202279, guid: 182efb794996256469ec8c5f1fe0a8a0, type: 3}
     _weight: 1
   _combatRooms:
   - _room: {fileID: 4835977902283562628, guid: 07a30f7210bdb7243a0d1a8e5fbaab8a, type: 3}
@@ -1339,6 +1337,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 999d8a01d75d8db4fa032708d12779a5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlane
+  _fallDamage: 50
 --- !u!64 &2032447264
 MeshCollider:
   m_ObjectHideFlags: 0

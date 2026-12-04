@@ -38,7 +38,8 @@ MonoBehaviour:
     SerializationNodes: []
   _waves:
   - {fileID: -4133951036878366486}
-  _startDelay: 3
+  - {fileID: 4203015458675814595, guid: 2ad79752d846f2e4d9bbd3301bdf2a2d, type: 2}
+  _startDelay: 2
 --- !u!114 &5456666025141634481
 MonoBehaviour:
   m_ObjectHideFlags: 0
